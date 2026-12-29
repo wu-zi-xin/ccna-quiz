@@ -168,6 +168,25 @@
       margin-bottom: 12px;
     }
 
+    .q-meta-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .q-jump {
+      appearance: none;
+      background: var(--card-sub);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
     .meta-actions { display: flex; gap: 6px; }
 
     .badge {
@@ -244,7 +263,7 @@
     .opt-btn.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok-text); }
     .opt-btn.wrong { background: var(--bad-soft); border-color: var(--bad); color: var(--bad-text); }
 
-    /* 拖拉配對 (Tap-to-Match) 專用樣式 */
+    /* 拖拉配對 (Tap-to-Match) */
     .dd-hint {
       font-size: 0.84rem;
       color: var(--muted);
@@ -277,9 +296,7 @@
       background: var(--accent-soft);
     }
 
-    .dd-item.assigned {
-      opacity: 0.85;
-    }
+    .dd-item.assigned { opacity: 0.85; }
 
     .dd-tag {
       font-size: 0.75rem;
@@ -484,8 +501,8 @@
     let state = loadState();
     let loadedTopics = {};
     let multiDraft = [];
-    let ddDraft = {};       // { [itemIdx]: targetIdx }
-    let ddPicking = null;   // 目前點選中的左側項目 index
+    let ddDraft = {};
+    let ddPicking = null;
 
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -628,7 +645,7 @@
         </div>
       ` : "";
 
-      const codeHtml = q.code ? `<pre class="q-code">${escapeHtml(q.code)}</pre>` : "";
+      const codeHtml = (!q.image && q.code) ? `<pre class="q-code">${escapeHtml(q.code)}</pre>` : "";
 
       const expEn = formatSentences(q.explanation_en || q.explanation || "");
       const expZh = formatSentences(q.explanation_zh || "");
@@ -638,7 +655,7 @@
       let answerTitle = "";
 
       if (isDragDrop) {
-        badgeHtml += `<span class="badge drag" style="margin-left:4px;">拖拉配對</span>`;
+        badgeHtml += `<span class="badge drag">拖拉配對</span>`;
         const mapping = record ? record.mapping : ddDraft;
         const placedCount = Object.keys(mapping).length;
 
@@ -689,7 +706,7 @@
         const ansArr = normalizeAnswer(q.answer);
         const isMulti = q.type === "multi" || ansArr.length > 1;
         const recordSelected = record ? normalizeAnswer(record.selected) : [];
-        if (isMulti) badgeHtml += `<span class="badge multi" style="margin-left:4px;">複選 · 選 ${ansArr.length} 項</span>`;
+        if (isMulti) badgeHtml += `<span class="badge multi">複選 · 選 ${ansArr.length} 項</span>`;
 
         const optionsHtml = q.options.map((opt, idx) => {
           let cls = "opt-btn";
@@ -724,11 +741,17 @@
         </div>
       ` : "";
 
+      const jumpOptionsHtml = list.map((item, i) => `
+        <option value="${i}" ${i === state.currentIndex ? "selected" : ""}>
+          ${escapeHtml(item.ref || item.id)} (${i + 1} / ${list.length})
+        </option>
+      `).join("");
+
       card.innerHTML = `
         <div class="q-meta">
-          <div>
+          <div class="q-meta-left">
             ${badgeHtml}
-            <span style="margin-left:6px;">${escapeHtml(q.ref || q.id)} · ${state.currentIndex + 1} / ${list.length}</span>
+            <select id="jumpSelect" class="q-jump">${jumpOptionsHtml}</select>
           </div>
           <div class="meta-actions">
             <button class="mini-btn" id="toggleZhInlineBtn">${state.showZh ? "隱藏中文" : "顯示中文"}</button>
@@ -754,6 +777,13 @@
           document.getElementById("lightbox").classList.add("open");
         });
       }
+
+      document.getElementById("jumpSelect").addEventListener("change", (e) => {
+        clearDrafts();
+        state.currentIndex = Number(e.target.value);
+        saveState();
+        renderQuiz();
+      });
 
       document.getElementById("toggleZhInlineBtn").addEventListener("click", () => {
         state.showZh = !state.showZh;

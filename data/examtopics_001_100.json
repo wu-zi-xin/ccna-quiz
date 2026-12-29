@@ -1,0 +1,2616 @@
+{
+  "id": "examtopics_001_100",
+  "title": "ExamTopics 200-301 (Q1–Q100)",
+  "source": "ExamTopics 200-301 v2024-07-01.pdf",
+  "questions": [
+    {
+      "id": "ET-Q001",
+      "ref": "Q1",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q1.png",
+      "code": "R1#sh ip ro\nGateway of last resort is 10.10.10.18 to network 0.0.0.0\n\n     10.0.0.0/8 is variably subnetted, 4 subnets, 3 masks\nC       10.10.10.0/30 is directly connected, FastEthernet0/1\nO       10.10.13.0/25 [110/6576] via 10.10.10.1, 06:58:21, FastEthernet0/1\nC       10.10.10.16/30 is directly connected, FastEthernet0/24\nO       10.10.13.144/28 [110/110] via 10.10.10.1, 06:58:21, FastEthernet0/1\nB*   0.0.0.0/0 [20/0] via 10.10.10.18, 01:17:58",
+      "question_en": "Refer to the exhibit. Which type of route does R1 use to reach host 10.10.13.10/32?",
+      "question_zh": "參考附圖。R1 使用哪一種類型的路由來到達主機 10.10.13.10/32？",
+      "options": [
+        "A. default route",
+        "B. network route",
+        "C. host route",
+        "D. floating static route"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "The destination host 10.10.13.10/32 falls within the subnet 10.10.13.0/25 (range 10.10.13.0 to 10.10.13.127). Since there is no /32 host route in the routing table, R1 matches the OSPF network route 10.10.13.0/25 via 10.10.10.1.",
+      "explanation_zh": "目的主機 10.10.13.10/32 屬於 10.10.13.0/25 網段（範圍 10.10.13.0 到 10.10.13.127）。由於路由表中沒有精確的 /32 主機路由，R1 會使用 OSPF 學到的網路路由（network route）10.10.13.0/25 進行轉發。",
+      "keywords": [
+        "network route",
+        "host route",
+        "default route",
+        "OSPF"
+      ]
+    },
+    {
+      "id": "ET-Q002",
+      "ref": "Q2",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q2.png",
+      "code": "Router1#show ip route\nGateway of last resort is 10.10.11.2 to network 0.0.0.0\n...\nC       10.10.10.0/28 is directly connected, GigabitEthernet0/0\nC       10.10.11.0/30 is directly connected, FastEthernet2/0\nC       10.10.12.0/30 is directly connected, GigabitEthernet0/1\nO       10.10.13.0/25 [110/2] via 10.10.10.1, 00:00:04, GigabitEthernet0/0\nO       10.10.13.128/28 [110/2] via 10.10.10.1, 00:00:04, GigabitEthernet0/0\nO       10.10.13.144/28 [110/2] via 10.10.10.1, 00:00:04, GigabitEthernet0/0\nO       10.10.13.160/29 [110/2] via 10.10.10.1, 00:00:04, GigabitEthernet0/0\nO       10.10.13.208/29 [110/2] via 10.10.10.1, 00:00:04, GigabitEthernet0/0\nS*   0.0.0.0/0 [1/0] via 10.10.11.2",
+      "question_en": "Refer to the exhibit. Which prefix does Router1 use for traffic to Host A (10.10.13.214)?",
+      "question_zh": "參考附圖。Router1 會使用哪一個前綴（prefix）來轉發前往 Host A（10.10.13.214）的流量？",
+      "options": [
+        "A. 10.10.10.0/28",
+        "B. 10.10.13.0/25",
+        "C. 10.10.13.144/28",
+        "D. 10.10.13.208/29"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Routers always select the route with the longest prefix match. Host A (10.10.13.214) falls in the 10.10.13.208/29 subnet (range 10.10.13.208 to 10.10.13.215), which is the most specific (/29) match in the routing table.",
+      "explanation_zh": "路由器會永遠選擇「最長前綴匹配」（longest prefix match）。Host A（10.10.13.214）位於 10.10.13.208/29 網段內（範圍 .208 ~ .215），是路由表中遮罩最長（/29）且符合的路由。",
+      "keywords": [
+        "longest prefix match",
+        "show ip route",
+        "subnetting"
+      ]
+    },
+    {
+      "id": "ET-Q003",
+      "ref": "Q3 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "Network Fundamentals",
+      "question_en": "Drag and drop the descriptions of file-transfer protocols from the left onto the correct protocols on the right.",
+      "question_zh": "將左側的檔案傳輸協定描述配對到右側正確的協定（FTP / TFTP）。",
+      "items": [
+        "provides reliability when loading an IOS image upon boot up",
+        "does not require user authentication",
+        "uses port 69",
+        "uses ports 20 and 21",
+        "uses TCP",
+        "uses UDP"
+      ],
+      "targets": [
+        "FTP",
+        "TFTP"
+      ],
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "explanation_en": "FTP uses TCP ports 20 and 21 and provides reliability when loading an IOS image. TFTP uses UDP port 69 and does not require user authentication.",
+      "explanation_zh": "FTP 使用 TCP 連接埠 20 與 21，並能在開機載入 IOS 映像檔時提供可靠傳輸。TFTP 則使用 UDP 連接埠 69，且不需要使用者身分驗證。",
+      "keywords": [
+        "FTP",
+        "TFTP",
+        "TCP",
+        "UDP",
+        "port 69",
+        "ports 20 and 21"
+      ]
+    },
+    {
+      "id": "ET-Q004",
+      "ref": "Q4",
+      "type": "multi",
+      "category": "Layer 1 Troubleshooting",
+      "question_en": "A frame that enters a switch fails the Frame Check Sequence. Which two interface counters are incremented? (Choose two.)",
+      "question_zh": "進入交換器的訊框未通過 Frame Check Sequence (FCS) 檢查。哪兩個介面計數器會增加？（選兩項）",
+      "options": [
+        "A. input errors",
+        "B. frame",
+        "C. giants",
+        "D. CRC",
+        "E. runts"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation_en": "When a frame fails the FCS error detection logic in the Ethernet trailer, the receiving switch discards the frame and increments both Input Errors and CRC (Cyclic Redundancy Check) counters.",
+      "explanation_zh": "當訊框在乙太網路標尾的 FCS 錯誤偵測失敗時，接收端交換器會丟棄該訊框，並同時增加 Input Errors 與 CRC（循環冗餘校驗）計數器。",
+      "keywords": [
+        "FCS",
+        "input errors",
+        "CRC",
+        "show interface"
+      ]
+    },
+    {
+      "id": "ET-Q005",
+      "ref": "Q5 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "IPv4 Subnetting",
+      "question_en": "Drag and drop the IPv4 network subnets from the left onto the correct usable host ranges on the right.",
+      "question_zh": "將左側的 IPv4 子網路配對到右側正確的可用主機範圍。",
+      "items": [
+        "172.28.228.144/18",
+        "172.28.228.144/21",
+        "172.28.228.144/23",
+        "172.28.228.144/25",
+        "172.28.228.144/29"
+      ],
+      "targets": [
+        "172.28.228.1 - 172.28.229.254",
+        "172.28.224.1 - 172.28.231.254",
+        "172.28.228.129 - 172.28.228.254",
+        "172.28.228.145 - 172.28.228.150",
+        "172.28.192.1 - 172.28.255.254"
+      ],
+      "answer": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 2,
+        "4": 3
+      },
+      "explanation_en": "Find the increment and network address for each mask. /18 (inc 64 in 3rd octet): 172.28.192.0 -> .192.1 to .255.254. /21 (inc 8 in 3rd): 172.28.224.0 -> .224.1 to .231.254. /23 (inc 2 in 3rd): 172.28.228.0 -> .228.1 to .229.254. /25 (inc 128 in 4th): 172.28.228.128 -> .129 to .254. /29 (inc 8 in 4th): 172.28.228.144 -> .145 to .150.",
+      "explanation_zh": "找出每個遮罩的增量與網路位址：/18（第三組增量 64）為 172.28.192.0，可用範圍 .192.1~.255.254。/21（第三組增量 8）為 172.28.224.0，可用範圍 .224.1~.231.254。/23（第三組增量 2）為 172.28.228.0，可用範圍 .228.1~.229.254。/25（第四組增量 128）為 172.28.228.128，可用範圍 .129~.254。/29（第四組增量 8）為 172.28.228.144，可用範圍 .145~.150。",
+      "keywords": [
+        "subnetting",
+        "usable host range",
+        "increment",
+        "CIDR"
+      ]
+    },
+    {
+      "id": "ET-Q006",
+      "ref": "Q6",
+      "type": "single",
+      "category": "Transport Layer",
+      "question_en": "How do TCP and UDP differ in the way that they establish a connection between two endpoints?",
+      "question_zh": "TCP 與 UDP 在兩個端點之間建立連線的方式有何不同？",
+      "options": [
+        "A. TCP uses the three-way handshake, and UDP does not guarantee message delivery.",
+        "B. TCP uses synchronization packets, and UDP uses acknowledgment packets.",
+        "C. UDP provides reliable message transfer, and TCP is a connectionless protocol.",
+        "D. UDP uses SYN, SYN ACK, and FIN bits in the frame header while TCP uses SYN, SYN ACK, and ACK bits."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "TCP is connection-oriented and establishes sessions using the three-way handshake (SYN, SYN-ACK, ACK). UDP is connectionless and does not guarantee message delivery.",
+      "explanation_zh": "TCP 是連線導向協定，使用三向交握（three-way handshake）建立連線。UDP 是非連線導向協定，不保證訊息送達。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "three-way handshake"
+      ]
+    },
+    {
+      "id": "ET-Q007",
+      "ref": "Q7",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "Which 802.11 frame type is Association Response?",
+      "question_zh": "Association Response 屬於哪一種 802.11 訊框類型？",
+      "options": [
+        "A. management",
+        "B. protected frame",
+        "C. action",
+        "D. control"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "There are three main 802.11 frame types: Data, Management, and Control. Association Response (sent in reply to an Association Request) belongs to Management frames.",
+      "explanation_zh": "802.11 主要分為三種訊框：資料（Data）、管理（Management）與控制（Control）。Association Response 是用來回應 Association Request 的管理訊框。",
+      "keywords": [
+        "802.11",
+        "management frame",
+        "Association Response"
+      ]
+    },
+    {
+      "id": "ET-Q008",
+      "ref": "Q8",
+      "type": "single",
+      "category": "Network Architecture",
+      "question_en": "In which way does a spine-and-leaf architecture allow for scalability in a network when additional access ports are required?",
+      "question_zh": "當需要額外的存取連接埠（access ports）時，spine-and-leaf 架構如何提供網路擴充性？",
+      "options": [
+        "A. A spine switch and a leaf switch can be added with redundant connections between them.",
+        "B. A spine switch can be added with at least 40 GB uplinks.",
+        "C. A leaf switch can be added with connections to every spine switch.",
+        "D. A leaf switch can be added with a single connection to a core spine switch."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "In spine-and-leaf architecture, leaf switches provide access ports for end devices. When more access ports are needed, you add a new leaf switch and connect it to every spine switch (full mesh between leaf and spine). Leaves never connect to leaves, and spines never connect to spines.",
+      "explanation_zh": "在 spine-and-leaf 架構中，leaf 交換器負責提供終端設備的存取埠。需要更多連接埠時，只需新增一台 leaf 交換器並連接到每一台 spine 交換器即可。Leaf 之間、spine 之間都不互連。",
+      "keywords": [
+        "spine-and-leaf",
+        "scalability",
+        "full mesh"
+      ]
+    },
+    {
+      "id": "ET-Q009",
+      "ref": "Q9",
+      "type": "single",
+      "category": "Virtualization",
+      "question_en": "What identifies the functionality of virtual machines?",
+      "question_zh": "以下哪一項描述了虛擬機（Virtual Machines）的運作功能？",
+      "options": [
+        "A. The hypervisor communicates on Layer 3 without the need for additional resources.",
+        "B. Each hypervisor supports a single virtual machine and a single software switch.",
+        "C. The hypervisor virtualizes physical components including CPU, memory, and storage.",
+        "D. Virtualized servers run efficiently when physically connected to a switch that is separate from the hypervisor."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "A hypervisor abstracts and virtualizes physical hardware components such as CPU, memory, and storage so that multiple independent virtual machines can run on a single physical host.",
+      "explanation_zh": "Hypervisor 會將實體硬體元件（包括 CPU、記憶體與儲存空間）虛擬化，讓多台獨立的虛擬機可以同時運行於單一實體主機上。",
+      "keywords": [
+        "hypervisor",
+        "virtual machines",
+        "CPU",
+        "memory",
+        "storage"
+      ]
+    },
+    {
+      "id": "ET-Q010",
+      "ref": "Q10",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "Which command automatically generates an IPv6 address from a specified IPv6 prefix and MAC address of an interface?",
+      "question_zh": "哪一個指令會從指定的 IPv6 前綴與介面 MAC 位址自動產生 IPv6 位址？",
+      "options": [
+        "A. ipv6 address dhcp",
+        "B. ipv6 address 2001:DB8:5:112::/64 eui-64",
+        "C. ipv6 address autoconfig",
+        "D. ipv6 address 2001:DB8:5:112::2/64 link-local"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists C as the official key (community vote leans B 65% vs C 31%). 'ipv6 address autoconfig' uses SLAAC to learn the prefix via Router Advertisements (RA) and appends an EUI-64 interface ID. Option B explicitly configures a specified prefix with the eui-64 keyword.",
+      "explanation_zh": "註：題庫官方答案為 C（社群投票 B 占 65%、C 占 31%）。ipv6 address autoconfig 透過 SLAAC 接收 RA 取得前綴並加上 EUI-64 介面 ID；而選項 B 則是手動指定前綴並加上 eui-64 關鍵字。",
+      "keywords": [
+        "IPv6",
+        "eui-64",
+        "autoconfig",
+        "SLAAC"
+      ]
+    },
+    {
+      "id": "ET-Q011",
+      "ref": "Q11",
+      "type": "multi",
+      "category": "IPv6",
+      "question_en": "When configuring IPv6 on an interface, which two IPv6 multicast groups are joined? (Choose two.)",
+      "question_zh": "在介面上設定 IPv6 時（路由器介面），會加入哪兩個 IPv6 多播群組？（選兩項）",
+      "options": [
+        "A. 2000::/3",
+        "B. 2002::5",
+        "C. FC00::/7",
+        "D. FF02::1",
+        "E. FF02::2"
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation_en": "When IPv6 is enabled on a router interface, it joins the all-nodes multicast group (FF02::1) and the all-routers multicast group (FF02::2).",
+      "explanation_zh": "在路由器介面啟用 IPv6 時，會加入所有節點多播群組（FF02::1）與所有路由器多播群組（FF02::2）。",
+      "keywords": [
+        "IPv6 multicast",
+        "FF02::1",
+        "FF02::2"
+      ]
+    },
+    {
+      "id": "ET-Q012",
+      "ref": "Q12 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "Linux & Networking",
+      "code": "[root@HostTest ~]# ip route\ndefault via 192.168.1.193 dev eth1 proto static metric 1\n192.168.1.0/26 dev eth1 proto kernel scope link src 192.168.1.200\n[root@HostTest ~]# ip addr show eth1\neth1:\n  link/ether 00:0C:22:83:79:A3 brd ff:ff:ff:ff:ff:ff\n  inet 192.168.1.200/26 brd 192.168.1.255 scope global eth1",
+      "question_en": "Refer to the exhibit. Drag and drop the networking parameters from the left onto the correct values on the right.",
+      "question_zh": "參考附圖的 Linux 指令輸出。將左側的網路參數配對到右側正確的數值。",
+      "items": [
+        "default gateway",
+        "host IP address",
+        "NIC MAC address",
+        "NIC vendor OUI",
+        "subnet mask"
+      ],
+      "targets": [
+        "00:0C:22",
+        "00:0C:22:83:79:A3",
+        "192.168.1.193",
+        "192.168.1.200",
+        "255.255.255.192"
+      ],
+      "answer": {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 0,
+        "4": 4
+      },
+      "explanation_en": "'ip route' shows the default gateway (192.168.1.193). 'ip addr show eth1' shows the host IP (192.168.1.200), prefix /26 (255.255.255.192), full NIC MAC address (00:0C:22:83:79:A3), and the vendor OUI which is the first 3 bytes (00:0C:22).",
+      "explanation_zh": "ip route 顯示預設閘道（192.168.1.193）。ip addr show eth1 顯示主機 IP（192.168.1.200）、遮罩 /26（255.255.255.192）、完整 MAC 位址（00:0C:22:83:79:A3），而廠商 OUI 為 MAC 的前 3 個位元組（00:0C:22）。",
+      "keywords": [
+        "OUI",
+        "ip route",
+        "ip addr show",
+        "MAC address",
+        "default gateway"
+      ]
+    },
+    {
+      "id": "ET-Q013",
+      "ref": "Q13",
+      "type": "single",
+      "category": "Layer 2 Switching",
+      "question_en": "What is the default behavior of a Layer 2 switch when a frame with an unknown destination MAC address is received?",
+      "question_zh": "當 Layer 2 交換器收到目的 MAC 位址未知的訊框時，預設行為是什麼？",
+      "options": [
+        "A. The Layer 2 switch forwards the packet and adds the destination MAC address to its MAC address table.",
+        "B. The Layer 2 switch sends a copy of a packet to CPU for destination MAC address learning.",
+        "C. The Layer 2 switch floods packets to all ports except the receiving port in the given VLAN.",
+        "D. The Layer 2 switch drops the received frame."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "If the destination MAC address is not in the CAM table, the switch floods the frame out all other ports in the same VLAN except the incoming port.",
+      "explanation_zh": "如果目的 MAC 位址不在 CAM 表中，交換器會執行泛洪（flooding），將訊框送到同一 VLAN 內除了來源埠以外的所有連接埠。",
+      "keywords": [
+        "CAM table",
+        "flooding",
+        "unknown destination MAC"
+      ]
+    },
+    {
+      "id": "ET-Q014",
+      "ref": "Q14",
+      "type": "single",
+      "category": "IPv4 Subnetting",
+      "question_en": "An engineer must configure a /30 subnet between two routers. Which usable IP address and subnet mask combination meets this criteria?",
+      "question_zh": "工程師必須在兩台路由器之間設定 /30 網段。哪一組可用 IP 位址與遮罩符合需求？",
+      "options": [
+        "A. ip address 10.2.1.3 255.255.255.252",
+        "B. ip address 192.168.1.1 255.255.255.248",
+        "C. ip address 172.16.1.4 255.255.255.248",
+        "D. ip address 209.165.201.2 255.255.255.252"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "A /30 subnet mask is 255.255.255.252 (block size 4). In 10.2.1.0/30, 10.2.1.3 is the broadcast address. 209.165.201.2 is a valid usable host address in 209.165.201.0/30.",
+      "explanation_zh": "/30 的子網遮罩是 255.255.255.252（增量為 4）。選項 A 的 10.2.1.3 是廣播位址不可用；選項 D 的 209.165.201.2 才是 209.165.201.0/30 網段內的合法可用 IP。",
+      "keywords": [
+        "/30",
+        "255.255.255.252",
+        "usable host address"
+      ]
+    },
+    {
+      "id": "ET-Q015",
+      "ref": "Q15",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "Which network allows devices to communicate without the need to access the Internet?",
+      "question_zh": "哪一個網路屬於私有 IP 位址範圍，允許設備在不需要存取網際網路的情況下通訊？",
+      "options": [
+        "A. 172.9.0.0/16",
+        "B. 172.28.0.0/16",
+        "C. 192.0.0.0/8",
+        "D. 209.165.201.0/24"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "RFC 1918 private IPv4 ranges are: 10.0.0.0/8, 172.16.0.0/12 (172.16.0.0 - 172.31.255.255), and 192.168.0.0/16. Only 172.28.0.0/16 falls within these ranges.",
+      "explanation_zh": "RFC 1918 私有 IPv4 範圍為：10.0.0.0/8、172.16.0.0 - 172.31.255.255、192.168.0.0/16。選項中只有 172.28.0.0/16 屬於私有位址。",
+      "keywords": [
+        "RFC 1918",
+        "private IPv4",
+        "172.16.0.0/12"
+      ]
+    },
+    {
+      "id": "ET-Q016",
+      "ref": "Q16",
+      "type": "single",
+      "category": "IPv4 Subnetting",
+      "code": "Router(config)#interface GigabitEthernet 1/0/1\nRouter(config-if)#ip address 192.168.16.143 255.255.255.240\nBad mask /28 for address 192.168.16.143",
+      "question_en": "Refer to the exhibit. Which statement explains the configuration error message that is received?",
+      "question_zh": "參考附圖。哪一項敘述解釋了收到的設定錯誤訊息？",
+      "options": [
+        "A. It belongs to a private IP address range.",
+        "B. The router does not support /28 mask.",
+        "C. It is a network IP address.",
+        "D. It is a broadcast IP address."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "A /28 mask (255.255.255.240) has a block size of 16. The subnet 192.168.16.128/28 runs from .128 to .143, so 192.168.16.143 is the broadcast address and cannot be assigned to an interface.",
+      "explanation_zh": "/28 遮罩（255.255.255.240）增量為 16。網段 192.168.16.128/28 的範圍是 .128 到 .143，因此 192.168.16.143 是廣播位址，無法指派給介面。",
+      "keywords": [
+        "Bad mask",
+        "/28",
+        "broadcast address"
+      ]
+    },
+    {
+      "id": "ET-Q017",
+      "ref": "Q17",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "Which IPv6 address type provides communication between subnets and cannot route on the Internet?",
+      "question_zh": "哪一種 IPv6 位址類型提供子網路之間的通訊，且無法在網際網路上路由？",
+      "options": [
+        "A. link-local",
+        "B. unique local",
+        "C. multicast",
+        "D. global unicast"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Unique Local Addresses (ULA, FC00::/7) are the IPv6 equivalent of IPv4 private addresses. They can be routed between internal subnets but are not routable on the global Internet.",
+      "explanation_zh": "Unique Local Address（FC00::/7）相當於 IPv4 的私有位址，可以在內部子網路之間路由，但不會在網際網路上路由。",
+      "keywords": [
+        "unique local",
+        "FC00::/7",
+        "IPv6"
+      ]
+    },
+    {
+      "id": "ET-Q018",
+      "ref": "Q18",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "Which IPv6 address block sends packets to a group address rather than a single address?",
+      "question_zh": "哪一個 IPv6 位址區塊會將封包發送到群組位址，而非單一位址？",
+      "options": [
+        "A. 2000::/3",
+        "B. FC00::/7",
+        "C. FE80::/10",
+        "D. FF00::/8"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "FF00::/8 is reserved for IPv6 multicast addressing, which sends packets to a group of interfaces.",
+      "explanation_zh": "FF00::/8 保留用於 IPv6 多播（multicast）位址，可將封包送往群組位址。",
+      "keywords": [
+        "FF00::/8",
+        "IPv6 multicast"
+      ]
+    },
+    {
+      "id": "ET-Q019",
+      "ref": "Q19",
+      "type": "multi",
+      "category": "Layer 1 Troubleshooting",
+      "question_en": "What are two reasons that cause late collisions to increment on an Ethernet interface? (Choose two.)",
+      "question_zh": "哪兩個原因會導致乙太網路介面的晚期碰撞（late collisions）計數器增加？（選兩項）",
+      "options": [
+        "A. when Carrier Sense Multiple Access/Collision Detection is used",
+        "B. when one side of the connection is configured for half-duplex",
+        "C. when the sending device waits 15 seconds before sending the frame again",
+        "D. when a collision occurs after the 32nd byte of a frame has been transmitted",
+        "E. when the cable length limits are exceeded"
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation_en": "Late collisions occur after the first 64 bytes (512 bits) of a frame have been transmitted. The two primary causes are a duplex mismatch (one side half-duplex) and exceeding Ethernet cable length limits.",
+      "explanation_zh": "Late Collision 發生在訊框已傳送超過前 64 Bytes（512 bits）之後。兩大主因是：一端設為半雙工（half-duplex）導致雙工不匹配，以及線纜長度超過規範限制。",
+      "keywords": [
+        "late collisions",
+        "half-duplex",
+        "cable length"
+      ]
+    },
+    {
+      "id": "ET-Q020",
+      "ref": "Q20",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a benefit of using a Cisco Wireless LAN Controller?",
+      "question_zh": "使用 Cisco 無線區域網路控制器（WLC）有什麼好處？",
+      "options": [
+        "A. It eliminates the need to configure each access point individually.",
+        "B. Central AP management requires more complex configurations.",
+        "C. Unique SSIDs cannot use the same authentication method.",
+        "D. It supports autonomous and lightweight APs."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "A Cisco WLC centralizes wireless management, eliminating the need for administrators to configure each lightweight access point individually.",
+      "explanation_zh": "Cisco WLC 提供集中式無線管理，不需要管理員逐一單獨設定每一台無線基地台（AP）。",
+      "keywords": [
+        "WLC",
+        "centralized management",
+        "lightweight AP"
+      ]
+    },
+    {
+      "id": "ET-Q021",
+      "ref": "Q21",
+      "type": "single",
+      "category": "Layer 1 PoE",
+      "question_en": "Which action is taken by a switch port enabled for PoE power classification override?",
+      "question_zh": "啟用 PoE power classification override 的交換器連接埠會採取什麼動作？",
+      "options": [
+        "A. If a monitored port exceeds the maximum administrative value for power, the port is shutdown and err-disabled.",
+        "B. When a powered device begins drawing power from a PoE switch port, a syslog message is generated.",
+        "C. As power usage on a PoE switch port is checked, data flow to the connected device is temporarily paused.",
+        "D. If a switch determines that a device is using less than the minimum configured power, it assumes the device has failed and disconnects it."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "When PoE policing / power classification override detects power draw exceeding the configured administrative maximum, it issues a syslog message, shuts down the port (err-disabled), and frees the allocated power.",
+      "explanation_zh": "當受監控的 PoE 連接埠耗電超過管理員設定的最大上限時，系統會發出 syslog 訊息、關閉該埠並置於 err-disabled 狀態，同時釋放分配的電力。",
+      "keywords": [
+        "PoE",
+        "power classification override",
+        "err-disabled"
+      ]
+    },
+    {
+      "id": "ET-Q022",
+      "ref": "Q22",
+      "type": "single",
+      "category": "Layer 2 Switching",
+      "question_en": "What occurs to frames during the process of frame flooding?",
+      "question_zh": "在訊框泛洪（frame flooding）過程中，訊框會發生什麼事？",
+      "options": [
+        "A. Frames are sent to all ports, including those that are assigned to other VLANs.",
+        "B. Frames are sent to every port on the switch that has a matching entry in MAC address table.",
+        "C. Frames are sent to every port on the switch in the same VLAN except from the originating port.",
+        "D. Frames are sent to every port on the switch in the same VLAN."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "During frame flooding, the switch forwards the frame out every port in the same VLAN except the originating (incoming) port.",
+      "explanation_zh": "訊框泛洪時，交換器會將訊框轉發給同一 VLAN 內除了來源埠以外的所有連接埠。",
+      "keywords": [
+        "frame flooding",
+        "VLAN",
+        "originating port"
+      ]
+    },
+    {
+      "id": "ET-Q023",
+      "ref": "Q23",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "Which function does the range of private IPv4 addresses perform?",
+      "question_zh": "私有 IPv4 位址範圍提供什麼功能？",
+      "options": [
+        "A. allows multiple companies to each use the same addresses without conflicts",
+        "B. provides a direct connection for hosts from outside of the enterprise network",
+        "C. ensures that NAT is not required to reach the Internet with private range addressing",
+        "D. enables secure communications to the Internet for all external hosts"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Private IPv4 addresses are not globally routable, allowing multiple separate organizations to reuse the exact same internal address space without causing conflicts.",
+      "explanation_zh": "私有 IPv4 位址不會在全球網際網路上路由，因此允許多家不同企業各自重複使用相同的內部 IP 範圍而不會發生衝突。",
+      "keywords": [
+        "private IPv4",
+        "address reuse",
+        "no conflicts"
+      ]
+    },
+    {
+      "id": "ET-Q024",
+      "ref": "Q24",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "Which action must be taken to assign a global unicast IPv6 address on an interface that is derived from the MAC address of that interface?",
+      "question_zh": "若要在介面上自動指派一個由該介面 MAC 位址衍生的 IPv6 全球單播位址，必須採取什麼動作？",
+      "options": [
+        "A. explicitly assign a link-local address",
+        "B. disable the EUI-64 bit process",
+        "C. enable SLAAC on an interface",
+        "D. configure a stateful DHCPv6 server on the network"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Enabling SLAAC (Stateless Address Autoconfiguration) lets the interface learn the IPv6 prefix from a Router Advertisement and generate its host ID from its MAC address using EUI-64.",
+      "explanation_zh": "在介面上啟用 SLAAC（無狀態位址自動設定），可從路由器公告（RA）取得 IPv6 前綴，並透過 EUI-64 由 MAC 位址產生介面識別碼。",
+      "keywords": [
+        "SLAAC",
+        "global unicast",
+        "EUI-64"
+      ]
+    },
+    {
+      "id": "ET-Q025",
+      "ref": "Q25",
+      "type": "multi",
+      "category": "Wireless",
+      "question_en": "Several new coverage cells are required to improve the Wi-Fi network of an organization. Which two standard designs are recommended? (Choose two.)",
+      "question_zh": "組織需要新增多個無線覆蓋範圍（cells）來改善 Wi-Fi 網路。推薦哪兩個標準設計？（選兩項）",
+      "options": [
+        "A. 5GHz provides increased network capacity with up to 23 nonoverlapping channels.",
+        "B. 5GHz channel selection requires an autonomous access point.",
+        "C. Cells that overlap one another are configured to use nonoverlapping channels.",
+        "D. Adjacent cells with overlapping channels use a repeater access point.",
+        "E. For maximum throughput, the WLC is configured to dynamically set adjacent access points to the channel."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists C & E as the key, while the community leans slightly A & C (54% vs 44%). Technically, overlapping cells must use nonoverlapping channels (C), and 5 GHz provides increased capacity with up to 23 nonoverlapping channels (A). Setting adjacent APs to the *same* channel causes co-channel interference.",
+      "explanation_zh": "註：題庫答案標示為 CE，但社群投票多數支持 AC（54% 對 44%）。實務上，重疊的無線覆蓋範圍必須設定「非重疊頻道」（C），且 5 GHz 提供高達 23 個非重疊頻道以增加容量（A）。",
+      "keywords": [
+        "nonoverlapping channels",
+        "5 GHz",
+        "23 channels",
+        "co-channel"
+      ]
+    },
+    {
+      "id": "ET-Q026",
+      "ref": "Q26",
+      "type": "single",
+      "category": "Transport Layer",
+      "question_en": "How do TCP and UDP differ in the way they provide reliability for delivery of packets?",
+      "question_zh": "TCP 與 UDP 在提供封包傳輸可靠性方面有何不同？",
+      "options": [
+        "A. TCP does not guarantee delivery or error checking to ensure that there is no corruption of data, UDP provides message acknowledgement and retransmits data if lost.",
+        "B. TCP provides flow control to avoid overwhelming a receiver by sending too many packets at once, UDP sends packets to the receiver in a continuous stream without checking.",
+        "C. TCP is a connectionless protocol that does not provide reliable delivery of data; UDP is a connection-oriented protocol that uses sequencing to provide reliable delivery.",
+        "D. TCP uses windowing to deliver packets reliably; UDP provides reliable message transfer between hosts by establishing a three-way handshake."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "TCP provides flow control (windowing) so a sender does not overwhelm a receiver with too many packets at once. UDP sends packets continuously without flow control or delivery acknowledgments.",
+      "explanation_zh": "TCP 提供流量控制（flow control），避免發送端一次送出過多封包而塞爆接收端。UDP 則不進行檢查或確認，直接持續發送封包。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "flow control",
+        "reliability"
+      ]
+    },
+    {
+      "id": "ET-Q027",
+      "ref": "Q27",
+      "type": "multi",
+      "category": "Layer 1 Physical",
+      "question_en": "What are two differences between optical-fiber cabling and copper cabling? (Choose two.)",
+      "question_zh": "光纖纜線與銅纜線有哪兩個差異？（選兩項）",
+      "options": [
+        "A. A BNC connector is used for fiber connections",
+        "B. The glass core component is encased in a cladding",
+        "C. The data can pass through the cladding",
+        "D. Light is transmitted through the core of the fiber",
+        "E. Fiber connects to physical interfaces using RJ-45 connections"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation_en": "Optical fiber transmits light pulses through an inner glass core encased by cladding, which reflects the light inward. RJ-45 and BNC are copper connectors, and data does not pass through the cladding.",
+      "explanation_zh": "光纖透過內部的玻璃纖芯（glass core）以光脈衝傳輸資料，外部包覆纖殼（cladding）以產生全反射（資料不會穿過纖殼）。RJ-45 與 BNC 屬於銅纜接頭。",
+      "keywords": [
+        "optical fiber",
+        "glass core",
+        "cladding",
+        "copper cabling"
+      ]
+    },
+    {
+      "id": "ET-Q028",
+      "ref": "Q28",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "How does CAPWAP communicate between an access point in local mode and a WLC?",
+      "question_zh": "處於 local mode 的無線基地台（AP）與 WLC 之間如何透過 CAPWAP 進行通訊？",
+      "options": [
+        "A. The access point must not be connected to the wired network, as it would create a loop",
+        "B. The access point must be connected to the same switch as the WLC",
+        "C. The access point must directly connect to the WLC using a copper cable",
+        "D. The access point has the ability to link to any switch in the network, assuming connectivity to the WLC"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "CAPWAP tunnels traffic over Layer 3 (IP) between the lightweight AP and the WLC. Therefore, the AP can connect to any switch in the network as long as it has IP reachability to the WLC.",
+      "explanation_zh": "CAPWAP 是在 Layer 3（IP）上建立通道來連接輕量型 AP 與 WLC。因此只要網路連通、能連到 WLC，AP 可以接在網路中的任何交換器上。",
+      "keywords": [
+        "CAPWAP",
+        "local mode",
+        "WLC",
+        "lightweight AP"
+      ]
+    },
+    {
+      "id": "ET-Q029",
+      "ref": "Q29",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "Which IPv6 address block forwards packets to a multicast address rather than a unicast address?",
+      "question_zh": "哪一個 IPv6 位址區塊會將封包轉發至多播位址（multicast address）而非單播位址？",
+      "options": [
+        "A. 2000::/3",
+        "B. FC00::/7",
+        "C. FE80::/10",
+        "D. FF00::/12"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "IPv6 multicast addresses always begin with FF (FF00::/8). Among the given options, FF00::/12 falls within the multicast range. (2000::/3 = Global Unicast, FC00::/7 = Unique Local, FE80::/10 = Link-Local.)",
+      "explanation_zh": "IPv6 多播位址固定以 FF 開頭（FF00::/8）。選項中 FF00::/12 屬於多播範圍。（2000::/3 為全球單播、FC00::/7 為唯一區域、FE80::/10 為鏈路本地。）",
+      "keywords": [
+        "IPv6 multicast",
+        "FF00::/8",
+        "unicast"
+      ]
+    },
+    {
+      "id": "ET-Q030",
+      "ref": "Q30",
+      "type": "single",
+      "category": "Transport Layer",
+      "question_en": "What is the difference regarding reliability and communication type between TCP and UDP?",
+      "question_zh": "TCP 與 UDP 在可靠性與通訊類型上有何差異？",
+      "options": [
+        "A. TCP is reliable and is a connectionless protocol; UDP is not reliable and is a connection-oriented protocol.",
+        "B. TCP is not reliable and is a connectionless protocol; UDP is reliable and is a connection-oriented protocol.",
+        "C. TCP is not reliable and is a connection-oriented protocol; UDP is reliable and is a connectionless protocol.",
+        "D. TCP is reliable and is a connection-oriented protocol; UDP is not reliable and is a connectionless protocol."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "TCP is reliable and connection-oriented (uses a three-way handshake, sequencing, and acknowledgments). UDP is unreliable (best-effort) and connectionless.",
+      "explanation_zh": "TCP 是可靠且連線導向（connection-oriented）的協定。UDP 是不可靠（盡力而為）且非連線導向（connectionless）的協定。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "connection-oriented",
+        "connectionless"
+      ]
+    },
+    {
+      "id": "ET-Q031",
+      "ref": "Q31",
+      "type": "multi",
+      "category": "Network Architecture",
+      "question_en": "What are two descriptions of three-tier network topologies? (Choose two.)",
+      "question_zh": "以下哪兩個是三層式（three-tier）網路拓撲的正確描述？（選兩項）",
+      "options": [
+        "A. The distribution layer runs Layer 2 and Layer 3 technologies",
+        "B. The network core is designed to maintain continuous connectivity when devices fail",
+        "C. The access layer manages routing between devices in different domains",
+        "D. The core layer maintains wired connections for each host",
+        "E. The core and distribution layers perform the same functions"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation_en": "In a three-tier campus architecture, the distribution layer bridges Layer 2 and Layer 3 (policy, routing, aggregation). The core layer provides high-speed backbone transport and redundancy to maintain continuous connectivity when devices fail.",
+      "explanation_zh": "在三層式架構中，彙聚層（distribution layer）同時運行 Layer 2 與 Layer 3 技術。核心層（core layer）則負責高速骨幹轉發與備援，確保設備故障時維持連線不中斷。",
+      "keywords": [
+        "three-tier",
+        "distribution layer",
+        "core layer"
+      ]
+    },
+    {
+      "id": "ET-Q032",
+      "ref": "Q32",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "Which type of IPv6 address is publicly routable in the same way as IPv4 public addresses?",
+      "question_zh": "哪一種類型的 IPv6 位址可以像 IPv4 公有位址一樣在網際網路上公開路由？",
+      "options": [
+        "A. multicast",
+        "B. unique local",
+        "C. link-local",
+        "D. global unicast"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Global Unicast Addresses (GUA, currently 2000::/3) are globally unique and publicly routable on the Internet, just like IPv4 public addresses.",
+      "explanation_zh": "全球單播位址（Global Unicast Address，目前為 2000::/3）在全球唯一且可在網際網路上路由，對應 IPv4 的公有位址。",
+      "keywords": [
+        "global unicast",
+        "IPv6",
+        "publicly routable"
+      ]
+    },
+    {
+      "id": "ET-Q033",
+      "ref": "Q33",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "What is the expected outcome when an EUI-64 address is generated?",
+      "question_zh": "當產生 EUI-64 位址時，預期的結果是什麼？",
+      "options": [
+        "A. The interface ID is configured as a random 64-bit value",
+        "B. The characters FE80 are inserted at the beginning of the MAC address of the interface",
+        "C. The seventh bit of the original MAC address of the interface is inverted",
+        "D. The MAC address of the interface is used as the interface ID without modification"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "EUI-64 converts a 48-bit MAC address into a 64-bit interface ID by inserting FFFE in the middle and inverting (flipping) the 7th bit (the U/L bit) of the original MAC address.",
+      "explanation_zh": "EUI-64 會將 48-bit MAC 位址轉換成 64-bit 介面識別碼：在正中間插入 FFFE，並將原始 MAC 位址的第 7 個位元（bit）反轉（0 變 1、1 變 0）。",
+      "keywords": [
+        "EUI-64",
+        "seventh bit",
+        "inverted",
+        "FFFE"
+      ]
+    },
+    {
+      "id": "ET-Q034",
+      "ref": "Q34",
+      "type": "single",
+      "category": "IPv4 Subnetting",
+      "question_en": "A corporate office uses four floors in a building. Floor 1 has 24 users. Floor 2 has 29 users. Floor 3 has 28 users. Floor 4 has 22 users. Which subnet summarizes and gives the most efficient distribution of IP addresses for the router configuration?",
+      "question_zh": "企業辦公室共有 4 層樓：1 樓 24 人、2 樓 29 人、3 樓 28 人、4 樓 22 人。哪一個子網路彙總與分配最有效率？",
+      "options": [
+        "A. 192.168.0.0/24 as summary and 192.168.0.0/28 for each floor",
+        "B. 192.168.0.0/23 as summary and 192.168.0.0/25 for each floor",
+        "C. 192.168.0.0/25 as summary and 192.168.0.0/27 for each floor",
+        "D. 192.168.0.0/26 as summary and 192.168.0.0/29 for each floor"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "The largest floor needs 29 hosts, which fits in a /27 subnet (32 total, 30 usable hosts). Four contiguous /27 subnets (4 × 32 = 128 addresses) summarize cleanly into a single /25 subnet (192.168.0.0/25).",
+      "explanation_zh": "人數最多的樓層有 29 人，因此每層樓使用 /27（32 個位址，30 個可用）最省空間。4 個連續的 /27 網段（4 × 32 = 128 個位址）剛好可以彙總成一個 192.168.0.0/25。",
+      "keywords": [
+        "subnet summarization",
+        "/25",
+        "/27",
+        "VLSM"
+      ]
+    },
+    {
+      "id": "ET-Q035",
+      "ref": "Q35",
+      "type": "single",
+      "category": "IPv4 Subnetting",
+      "image": "images/q35.png",
+      "question_en": "Refer to the exhibit. An engineer must add a subnet for a new office that will add 20 users to the network. Which IPv4 network and subnet mask combination does the engineer assign to minimize wasting addresses?",
+      "question_zh": "參考附圖。工程師必須為新辦公室新增一個容納 20 位使用者的子網路。應指派哪一組 IPv4 網路與子網路遮罩以減少位址浪費？",
+      "options": [
+        "A. 10.10.225.48 255.255.255.240",
+        "B. 10.10.225.32 255.255.255.240",
+        "C. 10.10.225.48 255.255.255.224",
+        "D. 10.10.225.32 255.255.255.224"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "20 hosts require a /27 mask (255.255.255.224, block size 32, 30 usable hosts). Existing subnets occupy 10.10.225.0–.15, .16–.31, and .64–.127. The only available aligned /27 block in between is 10.10.225.32/27.",
+      "explanation_zh": "20 位使用者需要 /27 遮罩（255.255.255.224，增量 32，可用 30 個）。現有網段已佔用 .0–.15、.16–.31 與 .64–.127，因此唯一不重疊且符合邊界的 /27 網段是 10.10.225.32/27。",
+      "keywords": [
+        "VLSM",
+        "/27",
+        "255.255.255.224"
+      ]
+    },
+    {
+      "id": "ET-Q036",
+      "ref": "Q36",
+      "type": "single",
+      "category": "Network Architecture",
+      "question_en": "What is a characteristic of spine-and-leaf architecture?",
+      "question_zh": "spine-and-leaf 架構的特徵是什麼？",
+      "options": [
+        "A. Each link between leaf switches allows for higher bandwidth.",
+        "B. It provides greater predictability on STP blocked ports.",
+        "C. It provides variable latency.",
+        "D. Each device is separated by the same number of hops."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "In a spine-and-leaf topology, every leaf switch connects to every spine switch. Traffic between any two devices on different leaves traverses the exact same number of hops (leaf → spine → leaf), giving predictable latency.",
+      "explanation_zh": "在 spine-and-leaf 拓撲中，每台 leaf 都連接到每台 spine。任何兩台不同 leaf 下的設備通訊都經過完全相同的跳數（leaf → spine → leaf），延遲可預測且一致。",
+      "keywords": [
+        "spine-and-leaf",
+        "same number of hops",
+        "predictable latency"
+      ]
+    },
+    {
+      "id": "ET-Q037",
+      "ref": "Q37",
+      "type": "single",
+      "category": "IPv4 Subnetting",
+      "question_en": "An office has 8 floors with approximately 30-40 users per floor. One subnet must be used. Which command must be configured on the router Switched Virtual Interface to use address space efficiently?",
+      "question_zh": "辦公室有 8 層樓，每層約 30–40 位使用者，必須使用「單一子網路」。應在 SVI 設定哪一個指令以有效利用位址空間？",
+      "options": [
+        "A. ip address 192.168.0.0 255.255.0.0",
+        "B. ip address 192.168.0.0 255.255.254.0",
+        "C. ip address 192.168.0.0 255.255.255.128",
+        "D. ip address 192.168.0.0 255.255.255.224"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "8 floors × 40 users = 320 users total. A single /23 subnet (255.255.254.0) supports 510 usable hosts, which is the smallest mask that fits 320 users without wasting a /16 block.",
+      "explanation_zh": "8 層樓 × 40 人 = 320 位使用者。單一 /23 網段（255.255.254.0）可提供 510 個可用 IP，是能容納 320 人且最不浪費空間的遮罩。",
+      "keywords": [
+        "/23",
+        "255.255.254.0",
+        "510 hosts"
+      ]
+    },
+    {
+      "id": "ET-Q038",
+      "ref": "Q38 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "Transport Layer",
+      "question_en": "Drag and drop the descriptions of IP protocol transmissions from the left onto the IP traffic types on the right.",
+      "question_zh": "將左側的 IP 協定傳輸描述配對到右側正確的協定類型（TCP / UDP）。",
+      "items": [
+        "sends transmissions in sequence",
+        "transmissions include an 8-byte header",
+        "transmits packets as a stream",
+        "transmits packets individually",
+        "uses a higher transmission rate to support latency-sensitive applications",
+        "uses a lower transmission rate to ensure reliability"
+      ],
+      "targets": [
+        "TCP",
+        "UDP"
+      ],
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "explanation_en": "TCP transmits data as a reliable, sequenced byte stream at a lower rate to ensure reliability. UDP uses a lightweight 8-byte header, sends packets individually, and achieves higher rates for latency-sensitive traffic.",
+      "explanation_zh": "TCP 以有順序的串流（stream）傳送資料，並以較低速率確保可靠性。UDP 標頭僅 8 bytes，個別傳送封包，適合對延遲敏感的高速率應用。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "8-byte header",
+        "sequence",
+        "stream"
+      ]
+    },
+    {
+      "id": "ET-Q039",
+      "ref": "Q39",
+      "type": "single",
+      "category": "Layer 1 Troubleshooting",
+      "question_en": "A device detects two stations transmitting frames at the same time. This condition occurs after the first 64 bytes of the frame is received. Which interface counter increments?",
+      "question_zh": "設備偵測到兩台主機同時傳送訊框，且此狀況發生在訊框前 64 bytes 之後。哪一個介面計數器會增加？",
+      "options": [
+        "A. runt",
+        "B. collision",
+        "C. late collision",
+        "D. CRC"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "A collision occurring after the first 64 bytes (512 bits) of a frame have been transmitted is defined as a Late Collision.",
+      "explanation_zh": "只要碰撞發生在訊框前 64 bytes（512 bits）傳送之後，就定義為晚期碰撞（late collision）。",
+      "keywords": [
+        "late collision",
+        "64 bytes",
+        "duplex mismatch"
+      ]
+    },
+    {
+      "id": "ET-Q040",
+      "ref": "Q40",
+      "type": "single",
+      "category": "Layer 2 Switching",
+      "image": "images/q40.jpeg",
+      "question_en": "Refer to the exhibit. Which outcome is expected when PC_A sends data to PC_B after their initial communication?",
+      "question_zh": "參考附圖。PC_A 與 PC_B 完成初次通訊後，當 PC_A 再度傳送資料給 PC_B 時，預期會發生什麼結果？",
+      "options": [
+        "A. The source MAC address is changed.",
+        "B. The destination MAC address is replaced with ffff.ffff.ffff.",
+        "C. The source and destination MAC addresses remain the same.",
+        "D. The switch rewrites the source and destination MAC addresses with its own."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "PC_A and PC_B are in the same VLAN (VLAN 200) connected via a Layer 2 switch. During Layer 2 switching within the same VLAN, both source and destination MAC addresses remain unchanged.",
+      "explanation_zh": "PC_A 與 PC_B 在同一個 VLAN（VLAN 200）內透過 Layer 2 交換器通訊。在同一個 VLAN 轉發時，來源與目的 MAC 位址皆保持不變。",
+      "keywords": [
+        "Layer 2 switching",
+        "same VLAN",
+        "MAC unchanged"
+      ]
+    },
+    {
+      "id": "ET-Q041",
+      "ref": "Q41",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "Using direct sequence spread spectrum, which three 2.4-GHz channels are used to limit collisions?",
+      "question_zh": "在使用直接序列展頻（DSSS）的 2.4 GHz 頻段中，哪三個頻道可以用來減少碰撞？",
+      "options": [
+        "A. 5, 6, 7",
+        "B. 1, 2, 3",
+        "C. 1, 6, 11",
+        "D. 1, 5, 10"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Channels 1, 6, and 11 are the three nonoverlapping channels in the 2.4 GHz band (US/DSSS standard).",
+      "explanation_zh": "在 2.4 GHz 頻段（美國標準 / DSSS）中，僅有 Channel 1、6、11 三個頻道互不重疊。",
+      "keywords": [
+        "2.4 GHz",
+        "DSSS",
+        "1, 6, 11",
+        "nonoverlapping"
+      ]
+    },
+    {
+      "id": "ET-Q042",
+      "ref": "Q42",
+      "type": "single",
+      "category": "Transport Layer",
+      "question_en": "How do TCP and UDP differ in the way they guarantee packet delivery?",
+      "question_zh": "TCP 與 UDP 在保證封包送達的方式上有何不同？",
+      "options": [
+        "A. TCP uses retransmissions, acknowledgment, and parity checks, and UDP uses cyclic redundancy checks only",
+        "B. TCP uses two-dimensional parity checks, checksums, and cyclic redundancy checks, and UDP uses retransmissions only",
+        "C. TCP uses checksum, acknowledgements, and retransmissions, and UDP uses checksums only",
+        "D. TCP uses checksum, parity checks, and retransmissions, and UDP uses acknowledgements only"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "TCP guarantees delivery using checksums, acknowledgments (ACKs), and retransmissions of lost segments. UDP only uses a checksum for basic integrity checking and does not retransmit lost packets.",
+      "explanation_zh": "TCP 使用校驗和（checksum）、確認（acknowledgments）與重傳（retransmissions）來保證送達。UDP 僅使用校驗和（checksum）做基本檢查，不會重傳遺失封包。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "checksum",
+        "acknowledgments",
+        "retransmissions"
+      ]
+    },
+    {
+      "id": "ET-Q043",
+      "ref": "Q43",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "A wireless administrator has configured a WLAN; however, the clients need access to a less congested 5-GHz network for their voice quality. Which action must be taken to meet the requirement?",
+      "question_zh": "無線網路管理員希望讓用戶端優先連線到較不擁擠的 5 GHz 網路以確保語音品質。必須啟用哪一項功能？",
+      "options": [
+        "A. enable Band Select",
+        "B. enable DTIM",
+        "C. enable RX-SOP",
+        "D. enable AAA override"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Band Select steers dual-band capable clients away from the congested 2.4 GHz band onto the cleaner 5 GHz band.",
+      "explanation_zh": "啟用 Band Select（頻段選擇）可將支援雙頻的用戶端導引至較不擁擠的 5 GHz 頻段。",
+      "keywords": [
+        "Band Select",
+        "5 GHz",
+        "WLC"
+      ]
+    },
+    {
+      "id": "ET-Q044",
+      "ref": "Q44 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "Transport Layer",
+      "question_en": "Drag and drop the application protocols from the left onto the transport protocols that it uses on the right.",
+      "question_zh": "將左側的應用層協定配對到右側使用的傳輸層協定（TCP / UDP）。",
+      "items": [
+        "DHCP",
+        "FTP",
+        "SMTP",
+        "SSH",
+        "SNMP",
+        "TFTP"
+      ],
+      "targets": [
+        "TCP",
+        "UDP"
+      ],
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "explanation_en": "TCP is used by FTP (20/21), SMTP (25), and SSH (22). UDP is used by DHCP (67/68), SNMP (161/162), and TFTP (69).",
+      "explanation_zh": "使用 TCP 的協定：FTP（20/21）、SMTP（25）、SSH（22）。使用 UDP 的協定：DHCP（67/68）、SNMP（161/162）、TFTP（69）。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "DHCP",
+        "FTP",
+        "SMTP",
+        "SSH",
+        "SNMP",
+        "TFTP"
+      ]
+    },
+    {
+      "id": "ET-Q045",
+      "ref": "Q45",
+      "type": "single",
+      "category": "Layer 2 Switching",
+      "question_en": "What is the destination MAC address of a broadcast frame?",
+      "question_zh": "廣播訊框（broadcast frame）的目的 MAC 位址是什麼？",
+      "options": [
+        "A. 00:00:0c:07:ac:01",
+        "B. ff:ff:ff:ff:ff:ff",
+        "C. 43:2e:08:00:00:0c",
+        "D. 00:00:0c:43:2e:08",
+        "E. 00:00:0c:ff:ff:ff"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "The Layer 2 Ethernet broadcast MAC address is all binary 1s, written in hexadecimal as ff:ff:ff:ff:ff:ff.",
+      "explanation_zh": "Layer 2 乙太網路廣播 MAC 位址為全部二進位 1，以十六進位表示即為 ff:ff:ff:ff:ff:ff。",
+      "keywords": [
+        "broadcast",
+        "MAC address",
+        "ff:ff:ff:ff:ff:ff"
+      ]
+    },
+    {
+      "id": "ET-Q046",
+      "ref": "Q46",
+      "type": "multi",
+      "category": "Layer 2 Switching",
+      "question_en": "For what two purposes does the Ethernet protocol use physical addresses? (Choose two.)",
+      "question_zh": "乙太網路協定使用實體位址（MAC）的兩個主要目的是什麼？（選兩項）",
+      "options": [
+        "A. to uniquely identify devices at Layer 2",
+        "B. to allow communication with devices on a different network",
+        "C. to differentiate a Layer 2 frame from a Layer 3 packet",
+        "D. to establish a priority system to determine which device gets to transmit first",
+        "E. to allow communication between different devices on the same network",
+        "F. to allow detection of a remote device when its physical address is unknown"
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation_en": "MAC (physical) addresses uniquely identify devices at Layer 2 and enable communication between devices on the same local network (LAN).",
+      "explanation_zh": "實體位址（MAC）用于在 Layer 2 唯一識別設備，並讓同一個區域網路（LAN）內的不同設備能互相通訊。",
+      "keywords": [
+        "physical address",
+        "MAC address",
+        "Layer 2"
+      ]
+    },
+    {
+      "id": "ET-Q047",
+      "ref": "Q47 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "Transport Layer",
+      "question_en": "Drag and drop the networking protocols from the left onto the correct connection type on the right.",
+      "question_zh": "將左側的網路協定配對到右側正確的連線類型（連線導向 / 非連線導向）。",
+      "items": [
+        "SMTP",
+        "SNMP",
+        "TFTP",
+        "VoIP",
+        "SSH",
+        "FTP"
+      ],
+      "targets": [
+        "Connection Oriented",
+        "Connectionless"
+      ],
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "explanation_en": "Connection-oriented (TCP) protocols include SMTP, SSH, and FTP. Connectionless (UDP) protocols include SNMP, TFTP, and VoIP.",
+      "explanation_zh": "連線導向（TCP）協定包含：SMTP、SSH、FTP。非連線導向（UDP）協定包含：SNMP、TFTP、VoIP。",
+      "keywords": [
+        "Connection Oriented",
+        "Connectionless",
+        "TCP",
+        "UDP"
+      ]
+    },
+    {
+      "id": "ET-Q048",
+      "ref": "Q48",
+      "type": "single",
+      "category": "Layer 2 Switching",
+      "question_en": "Which component of an Ethernet frame is used to notify a host that traffic is coming?",
+      "question_zh": "乙太網路訊框中的哪一個欄位用來通知主機「有資料即將到來」？",
+      "options": [
+        "A. start of frame delimiter",
+        "B. Type field",
+        "C. preamble",
+        "D. Data field"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "The 7-byte Preamble field synchronizes the receiver's clock and alerts the receiving host that an Ethernet frame is arriving (not random line noise).",
+      "explanation_zh": "7-Byte 的 Preamble（前導碼）用於同步接收端時脈，並通知主機即將收到合法的乙太網路訊框（而非雜訊）。",
+      "keywords": [
+        "preamble",
+        "Ethernet frame",
+        "7 bytes"
+      ]
+    },
+    {
+      "id": "ET-Q049",
+      "ref": "Q49",
+      "type": "single",
+      "category": "IP Addressing",
+      "question_en": "You are configuring your edge router's interface with a public IP address for Internet connectivity. The router needs to obtain the IP address from the service provider dynamically. Which command is needed on interface FastEthernet 0/0 to accomplish this?",
+      "question_zh": "在設定邊界路由器連接 ISP 時，若要讓 FastEthernet 0/0 介面動態向服務供應商取得公有 IP 位址，需要下哪個指令？",
+      "options": [
+        "A. ip default-gateway",
+        "B. ip route",
+        "C. ip default-network",
+        "D. ip address dhcp",
+        "E. ip address dynamic"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "The interface-level command 'ip address dhcp' instructs a Cisco router interface to request and dynamically obtain its IPv4 address from a DHCP server.",
+      "explanation_zh": "在介面模式下輸入 ip address dhcp，即可讓路由器介面自動透過 DHCP 向 ISP 取得 IPv4 位址。",
+      "keywords": [
+        "ip address dhcp",
+        "dynamic IP",
+        "ISP"
+      ]
+    },
+    {
+      "id": "ET-Q050",
+      "ref": "Q50",
+      "type": "multi",
+      "category": "Network Fundamentals",
+      "question_en": "Which two statements about the purpose of the OSI model are accurate? (Choose two.)",
+      "question_zh": "關於 OSI 模型的目的，以下哪兩個敘述是正確的？（選兩項）",
+      "options": [
+        "A. Defines the network functions that occur at each layer",
+        "B. Facilitates an understanding of how information travels throughout a network",
+        "C. Changes in one layer do not impact other layer",
+        "D. Ensures reliable data delivery through its layered approach"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation_en": "The OSI model defines the specific networking functions occurring at each layer and helps engineers understand how data travels through a network. Reliability is handled by specific protocols like TCP, not the model itself.",
+      "explanation_zh": "OSI 模型定義了每一層所負責的網路功能，並幫助工程師理解資訊如何在網路中傳輸。資料傳輸可靠性是由特定協定（如 TCP）提供，而非模型本身。",
+      "keywords": [
+        "OSI model",
+        "layered model"
+      ]
+    },
+    {
+      "id": "ET-Q051",
+      "ref": "Q51",
+      "type": "multi",
+      "category": "Layer 2 Switching",
+      "question_en": "Which three statements about MAC addresses are correct? (Choose three.)",
+      "question_zh": "關於 MAC 位址，以下哪三個敘述是正確的？（選三項）",
+      "options": [
+        "A. To communicate with other devices on a network, a network device must have a unique MAC address",
+        "B. The MAC address is also referred to as the IP address",
+        "C. The MAC address of a device must be configured in the Cisco IOS CLI by a user with administrative privileges",
+        "D. A MAC address contains two main components, the first of which identifies the manufacturer of the hardware and the second of which uniquely identifies the hardware",
+        "E. An example of a MAC address is 0A:26:B8:D6:65:90",
+        "F. A MAC address contains two main components, the first of which identifies the network on which the host resides and the second of which uniquely identifies the host on the network"
+      ],
+      "answer": [
+        0,
+        3,
+        4
+      ],
+      "explanation_en": "Every network device needs a unique MAC address for Layer 2 communication. A MAC address consists of the OUI (manufacturer) and a unique hardware identifier. It is written as 12 hex digits, such as 0A:26:B8:D6:65:90.",
+      "explanation_zh": "網路設備需要唯一的 MAC 位址進行 Layer 2 通訊。MAC 位址包含兩部分：前半部識別硬體製造商（OUI），後半部唯一識別該硬體。格式範例為 0A:26:B8:D6:65:90。",
+      "keywords": [
+        "MAC address",
+        "OUI",
+        "Layer 2"
+      ]
+    },
+    {
+      "id": "ET-Q052",
+      "ref": "Q52",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "Which technique can you use to route IPv6 traffic over an IPv4 infrastructure?",
+      "question_zh": "可以使用哪一種技術在 IPv4 基礎設施上路由 IPv6 流量？",
+      "options": [
+        "A. NAT",
+        "B. 6 to 4 tunneling",
+        "C. L2TPv3",
+        "D. dual-stack"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "6to4 tunneling encapsulates IPv6 packets inside IPv4 packets so IPv6 traffic can traverse an IPv4-only infrastructure. Dual-stack runs both protocols simultaneously rather than tunneling one inside the other.",
+      "explanation_zh": "6to4 tunneling（穿隧技術）會將 IPv6 封包封裝在 IPv4 封包內，使 IPv6 流量能通過純 IPv4 基礎設施。Dual-stack 則是設備同時運行兩種協定。",
+      "keywords": [
+        "IPv6",
+        "6to4 tunneling",
+        "dual-stack"
+      ]
+    },
+    {
+      "id": "ET-Q053",
+      "ref": "Q53",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q53.png",
+      "question_en": "Refer to the exhibit. A network technician is asked to design a small network with redundancy. The exhibit represents this design, with all hosts configured in the same VLAN. What conclusions can be made about this design?",
+      "question_zh": "參考附圖。網路技術人員設計了一個小型備援網路，所有主機都在同一個 VLAN。關於這個設計可以得出什麼結論？",
+      "options": [
+        "A. This design will function as intended.",
+        "B. Spanning-tree will need to be used.",
+        "C. The router will not accept the addressing scheme.",
+        "D. The connection between switches should be a trunk.",
+        "E. The router interfaces must be encapsulated with the 802.1Q protocol."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Router1 has two interfaces configured in the same subnet (192.168.1.1/24 and 192.168.1.2/24). Each routed interface on a router must belong to a different network, so IOS will reject this overlapping IP configuration.",
+      "explanation_zh": "Router1 的兩個介面被設定在同一個網段（192.168.1.1/24 與 192.168.1.2/24）。路由器的每個路由介面必須屬於不同的網段，因此路由器不會接受這個位址規劃。",
+      "keywords": [
+        "overlapping subnet",
+        "router interface",
+        "IP addressing"
+      ]
+    },
+    {
+      "id": "ET-Q054",
+      "ref": "Q54",
+      "type": "multi",
+      "category": "IP Routing",
+      "question_en": "Which two statements are true about the command ip route 172.16.3.0 255.255.255.0 192.168.2.4? (Choose two.)",
+      "question_zh": "關於指令 ip route 172.16.3.0 255.255.255.0 192.168.2.4，哪兩個敘述是正確的？（選兩項）",
+      "options": [
+        "A. It establishes a static route to the 172.16.3.0 network.",
+        "B. It establishes a static route to the 192.168.2.0 network.",
+        "C. It configures the router to send any traffic for an unknown destination to the 172.16.3.0 network.",
+        "D. It configures the router to send any traffic for an unknown destination out the interface with the address 192.168.2.4.",
+        "E. It uses the default administrative distance.",
+        "F. It is a route that would be used last if other routes to the same destination exist."
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation_en": "This command creates a static route to the 172.16.3.0/24 network using 192.168.2.4 as the next hop. Because no custom AD is specified at the end, it uses the default static administrative distance of 1.",
+      "explanation_zh": "這個指令建立了一條前往 172.16.3.0/24 網段的靜態路由（下一跳為 192.168.2.4）。因為指令最後沒有自訂管理距離（AD），所以使用靜態路由預設的 AD（1）。",
+      "keywords": [
+        "static route",
+        "administrative distance",
+        "next hop"
+      ]
+    },
+    {
+      "id": "ET-Q055",
+      "ref": "Q55",
+      "type": "multi",
+      "category": "IPv4 Addressing",
+      "question_en": "What are two benefits of private IPv4 IP addresses? (Choose two.)",
+      "question_zh": "私有 IPv4 位址有哪兩個好處？（選兩項）",
+      "options": [
+        "A. They are routed the same as public IP addresses.",
+        "B. They are less costly than public IP addresses.",
+        "C. They can be assigned to devices without Internet connections.",
+        "D. They eliminate the necessity for NAT policies.",
+        "E. They eliminate duplicate IP conflicts."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation_en": "Private IPv4 addresses are free to use internally (less costly than leasing public IPs) and can be assigned to internal devices that do not need direct Internet connectivity.",
+      "explanation_zh": "私有 IPv4 位址在內部可免費使用（比租用公有 IP 成本低），且可直接指派給不需要連線至網際網路的設備。",
+      "keywords": [
+        "private IPv4",
+        "cost",
+        "RFC 1918"
+      ]
+    },
+    {
+      "id": "ET-Q056",
+      "ref": "Q56",
+      "type": "multi",
+      "category": "Transport Layer",
+      "question_en": "What are two benefits that the UDP protocol provides for application traffic? (Choose two.)",
+      "question_zh": "UDP 協定為應用程式流量提供哪兩個好處？（選兩項）",
+      "options": [
+        "A. UDP traffic has lower overhead than TCP traffic",
+        "B. UDP provides a built-in recovery mechanism to retransmit lost packets",
+        "C. The CTL field in the UDP packet header enables a three-way handshake to establish the connection",
+        "D. UDP maintains the connection state to provide more stable connections than TCP",
+        "E. The application can use checksums to verify the integrity of application data"
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation_en": "UDP has lower header overhead (8 bytes vs TCP's 20 bytes) and includes a checksum field that applications can use to verify data integrity. It does not perform handshakes, track state, or retransmit lost packets.",
+      "explanation_zh": "UDP 標頭開銷比 TCP 低（8 bytes vs. 20 bytes），且提供校驗和（checksum）讓應用程式驗證資料完整性。它不進行交握、不維護連線狀態，也不重傳遺失封包。",
+      "keywords": [
+        "UDP",
+        "lower overhead",
+        "checksum"
+      ]
+    },
+    {
+      "id": "ET-Q057",
+      "ref": "Q57",
+      "type": "multi",
+      "category": "IPv4 Addressing",
+      "question_en": "Which two goals are reasons to implement private IPv4 addressing on your network? (Choose two.)",
+      "question_zh": "在網路上實施私有 IPv4 位址的兩個目標原因為何？（選兩項）",
+      "options": [
+        "A. Comply with PCI regulations",
+        "B. Conserve IPv4 address",
+        "C. Reduce the size of the forwarding table on network routers",
+        "D. Reduce the risk of a network security breach",
+        "E. Comply with local law"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation_en": "Private IPv4 addressing conserves limited public IPv4 address space and helps reduce external exposure (security breach risk) because private addresses are not directly routable on the Internet.",
+      "explanation_zh": "私有 IPv4 位址可以節省有限的公有 IPv4 位址空間，同時因為無法在網際網路上直接路由，能降低外部直接攻擊的資安風險。",
+      "keywords": [
+        "private IPv4",
+        "conserve IPv4",
+        "security"
+      ]
+    },
+    {
+      "id": "ET-Q058",
+      "ref": "Q58",
+      "type": "single",
+      "category": "Network Architecture",
+      "question_en": "Which WAN access technology is preferred for a small office / home office architecture?",
+      "question_zh": "哪一種 WAN 存取技術最適合小型辦公室／居家辦公（SOHO）架構？",
+      "options": [
+        "A. broadband cable access",
+        "B. frame-relay packet switching",
+        "C. dedicated point-to-point leased line",
+        "D. Integrated Services Digital Network switching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Broadband services (such as cable, DSL, or satellite) are the preferred, cost-effective WAN access method for SOHO environments.",
+      "explanation_zh": "寬頻服務（如 Cable、DSL 或衛星網路）是 SOHO 架構最常採用且具成本效益的 WAN 存取方式。",
+      "keywords": [
+        "SOHO",
+        "broadband cable",
+        "WAN"
+      ]
+    },
+    {
+      "id": "ET-Q059",
+      "ref": "Q59",
+      "type": "multi",
+      "category": "Network Architecture",
+      "question_en": "Which two WAN architecture options help a business scalability and reliability for the network? (Choose two.)",
+      "question_zh": "哪兩個 WAN 架構選項有助於提升企業網路的擴充性與可靠性？（選兩項）",
+      "options": [
+        "A. asynchronous routing",
+        "B. single-homed branches",
+        "C. dual-homed branches",
+        "D. static routing",
+        "E. dynamic routing"
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation_en": "Dual-homed branches provide redundant ISP connections for reliability, and dynamic routing allows automatic failover and scales much better than static routing.",
+      "explanation_zh": "雙歸屬分支（dual-homed branches）提供備援線路以提高可靠性；動態路由（dynamic routing）能自動切換路徑，並具備比靜態路由更好的擴充性。",
+      "keywords": [
+        "dual-homed",
+        "dynamic routing",
+        "WAN",
+        "reliability"
+      ]
+    },
+    {
+      "id": "ET-Q060",
+      "ref": "Q60",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "What is the binary pattern of an IPv6 unique local address?",
+      "question_zh": "IPv6 唯一區域位址（Unique Local Address）的二進位前綴模式是什麼？",
+      "options": [
+        "A. 00000000",
+        "B. 11111100",
+        "C. 11111111",
+        "D. 11111101"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "IPv6 Unique Local Addresses use the FC00::/7 block. In binary, hex 'F' is 1111 and hex 'C' is 1100, giving 11111100 (the first 7 bits are 1111110).",
+      "explanation_zh": "IPv6 Unique Local Address 的位址區塊為 FC00::/7。十六進位的 F 是 1111、C 是 1100，合起來即為 11111100（前 7 個 bit 為 1111110）。",
+      "keywords": [
+        "IPv6",
+        "FC00::/7",
+        "unique local",
+        "binary"
+      ]
+    },
+    {
+      "id": "ET-Q061",
+      "ref": "Q61",
+      "type": "multi",
+      "category": "IPv4 Addressing",
+      "question_en": "Which two options are the best reasons to use an IPv4 private IP space? (Choose two.)",
+      "question_zh": "使用 IPv4 私有 IP 位址空間的兩個最佳理由為何？（選兩項）",
+      "options": [
+        "A. to enable intra-enterprise communication",
+        "B. to implement NAT",
+        "C. to connect applications",
+        "D. to conserve global address space",
+        "E. to manage routing overhead"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation_en": "Private IPv4 space enables internal (intra-enterprise) communication and conserves the limited global public IPv4 address space.",
+      "explanation_zh": "私有 IPv4 空間可用於企業內部通訊，並節省全球公有 IPv4 位址空間。",
+      "keywords": [
+        "private IPv4",
+        "intra-enterprise",
+        "conserve global address space"
+      ]
+    },
+    {
+      "id": "ET-Q062",
+      "ref": "Q62",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q62.png",
+      "question_en": "Refer to the exhibit. When PC1 sends a packet to PC2, the packet has which source and destination IP address when it arrives at interface Gi0/0 on router R2?",
+      "question_zh": "參考附圖。當 PC1 傳送封包給 PC2 時，封包抵達路由器 R2 的 Gi0/0 介面時，其來源與目的 IP 位址為何？",
+      "options": [
+        "A. source 192.168.10.10 and destination 10.10.2.2",
+        "B. source 192.168.20.10 and destination 192.168.20.1",
+        "C. source 192.168.10.10 and destination 192.168.20.10",
+        "D. source 10.10.1.1 and destination 10.10.2.2"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Without NAT, the source and destination IP addresses remain unchanged end-to-end across routers. Only the Layer 2 source and destination MAC addresses change at each hop.",
+      "explanation_zh": "在沒有 NAT 的情況下，封包的來源與目的 IP 位址在整個路由過程中皆保持不變（PC1 到 PC2）；每個跳點只有 Layer 2 的來源與目的 MAC 位址會被替換。",
+      "keywords": [
+        "packet forwarding",
+        "IP unchanged",
+        "MAC rewritten"
+      ]
+    },
+    {
+      "id": "ET-Q063",
+      "ref": "Q63",
+      "type": "single",
+      "category": "Layer 1 Physical",
+      "question_en": "What is the same for both copper and fiber interfaces when using SFP modules?",
+      "question_zh": "當使用 SFP 模組時，銅纜與光纖介面的共同點是什麼？",
+      "options": [
+        "A. They support an inline optical attenuator to enhance signal strength",
+        "B. They accommodate single-mode and multi-mode in a single module",
+        "C. They provide minimal interruption to services by being hot-swappable",
+        "D. They offer reliable bandwidth up to 100 Mbps in half duplex mode"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Both copper and fiber SFP transceiver modules are hot-swappable, allowing replacement without powering down the device and minimizing service interruption.",
+      "explanation_zh": "銅纜與光纖 SFP 收發器模組皆支援熱插拔（hot-swappable），可在不關機的情況下更換，將服務中斷降至最低。",
+      "keywords": [
+        "SFP",
+        "hot-swappable",
+        "minimal interruption"
+      ]
+    },
+    {
+      "id": "ET-Q064",
+      "ref": "Q64",
+      "type": "multi",
+      "category": "Network Fundamentals",
+      "question_en": "What are two functions of a server on a network? (Choose two.)",
+      "question_zh": "伺服器（server）在網路上有哪兩個功能？（選兩項）",
+      "options": [
+        "A. handles requests from multiple workstations at the same time",
+        "B. achieves redundancy by exclusively using virtual server clustering",
+        "C. housed solely in a data center that is dedicated to a single client",
+        "D. runs the same operating system in order to communicate with other servers",
+        "E. runs applications that send and retrieve data for workstations that make requests"
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation_en": "Servers handle concurrent requests from multiple client workstations and run applications that send, store, and retrieve data on behalf of those clients.",
+      "explanation_zh": "伺服器會同時處理多台工作站的請求，並執行應用程式以替發出請求的工作站傳送與擷取資料。",
+      "keywords": [
+        "server",
+        "workstations",
+        "applications"
+      ]
+    },
+    {
+      "id": "ET-Q065",
+      "ref": "Q65",
+      "type": "single",
+      "category": "Network Architecture",
+      "question_en": "Which function is performed by the collapsed core layer in a two-tier architecture?",
+      "question_zh": "在二層式（two-tier）架構中，壓縮核心層（collapsed core layer）執行什麼功能？",
+      "options": [
+        "A. enforcing routing policies",
+        "B. marking interesting traffic for data policies",
+        "C. applying security policies",
+        "D. attaching users to the edge of the network"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "In a two-tier architecture, the core and distribution layers are combined into a collapsed core, which handles high-speed switching and enforces routing policies.",
+      "explanation_zh": "在二層式架構中，核心層與彙聚層合併為壓縮核心層（collapsed core），負責高速轉發並執行路由原則（routing policies）。",
+      "keywords": [
+        "collapsed core",
+        "two-tier",
+        "routing policies"
+      ]
+    },
+    {
+      "id": "ET-Q066",
+      "ref": "Q66",
+      "type": "single",
+      "category": "IP Routing",
+      "question_en": "What is the primary function of a Layer 3 device?",
+      "question_zh": "Layer 3 設備的主要功能是什麼？",
+      "options": [
+        "A. to transmit wireless traffic between hosts",
+        "B. to analyze traffic and drop unauthorized traffic from the Internet",
+        "C. to forward traffic within the same broadcast domain",
+        "D. to pass traffic between different networks"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "A Layer 3 device (such as a router) forwards packets between different IP networks (subnets) and separates broadcast domains.",
+      "explanation_zh": "Layer 3 設備（如路由器）的主要功能是在不同網路（不同廣播網域）之間轉發封包。",
+      "keywords": [
+        "Layer 3",
+        "router",
+        "different networks"
+      ]
+    },
+    {
+      "id": "ET-Q067",
+      "ref": "Q67",
+      "type": "multi",
+      "category": "Network Architecture",
+      "question_en": "Which two functions are performed by the core layer in a three-tier architecture? (Choose two.)",
+      "question_zh": "在三層式架構中，核心層（core layer）執行哪兩個功能？（選兩項）",
+      "options": [
+        "A. Provide uninterrupted forwarding service",
+        "B. Inspect packets for malicious activity",
+        "C. Ensure timely data transfer between layers",
+        "D. Provide direct connectivity for end user devices",
+        "E. Police traffic that is sent to the edge of the network"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation_en": "The core layer acts as the high-speed backbone: it provides uninterrupted, reliable forwarding and ensures fast, timely data transfer between distribution blocks without doing heavy packet inspection or policing.",
+      "explanation_zh": "核心層作為高速骨幹，負責提供不中斷的轉發服務，並確保各層之間的資料能快速且及時地傳輸。",
+      "keywords": [
+        "core layer",
+        "three-tier",
+        "high-speed backbone"
+      ]
+    },
+    {
+      "id": "ET-Q068",
+      "ref": "Q68",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a recommended approach to avoid co-channel congestion while installing access points that use the 2.4 GHz frequency?",
+      "question_zh": "安裝使用 2.4 GHz 頻段的無線基地台時，避免同頻擁塞（co-channel congestion）的建議做法是什麼？",
+      "options": [
+        "A. different nonoverlapping channels",
+        "B. one overlapping channel",
+        "C. one nonoverlapping channel",
+        "D. different overlapping channels"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Adjacent 2.4 GHz access points should be assigned different nonoverlapping channels (1, 6, or 11) to avoid co-channel congestion.",
+      "explanation_zh": "相鄰的 2.4 GHz AP 應分配「不同的非重疊頻道」（Channel 1、6、11），以避免同頻干擾與擁塞。",
+      "keywords": [
+        "2.4 GHz",
+        "co-channel congestion",
+        "nonoverlapping channels"
+      ]
+    },
+    {
+      "id": "ET-Q069",
+      "ref": "Q69",
+      "type": "single",
+      "category": "Cloud & Virtualization",
+      "question_en": "A manager asks a network engineer to advise which cloud service model should be used so employees do not have to waste their time installing, managing, and updating software that is only used occasionally. Which cloud service model does the engineer recommend?",
+      "question_zh": "主管希望員工不必花時間安裝、管理與更新偶爾才用的軟體，工程師應推薦哪一種雲端服務模型？",
+      "options": [
+        "A. infrastructure-as-a-service",
+        "B. platform-as-a-service",
+        "C. business process as service",
+        "D. software-as-a-service"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Software-as-a-Service (SaaS) delivers ready-to-use software over the Internet so users do not need to install, manage, or update it locally.",
+      "explanation_zh": "軟體即服務（SaaS）透過網際網路直接提供可使用的軟體，使用者不需自行安裝、管理或更新。",
+      "keywords": [
+        "SaaS",
+        "cloud service model"
+      ]
+    },
+    {
+      "id": "ET-Q070",
+      "ref": "Q70",
+      "type": "multi",
+      "category": "Layer 2 Switching",
+      "question_en": "What are two functions of a Layer 2 switch? (Choose two.)",
+      "question_zh": "Layer 2 交換器有哪兩個功能？（選兩項）",
+      "options": [
+        "A. acts as a central point for association and authentication servers",
+        "B. selects the best route between networks on a WAN",
+        "C. moves packets within a VLAN",
+        "D. moves packets between different VLANs",
+        "E. makes forwarding decisions based on the MAC address of a packet"
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation_en": "A Layer 2 switch forwards frames within the same VLAN and makes forwarding decisions based on destination MAC addresses.",
+      "explanation_zh": "Layer 2 交換器負責在同一個 VLAN 內轉發訊框，並依據目的 MAC 位址做轉發決定。",
+      "keywords": [
+        "Layer 2 switch",
+        "VLAN",
+        "MAC address"
+      ]
+    },
+    {
+      "id": "ET-Q071",
+      "ref": "Q71 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "Transport Layer",
+      "question_en": "Drag and drop the TCP/IP protocols from the left onto their primary transmission protocols on the right.",
+      "question_zh": "將左側的 TCP/IP 協定配對到右側主要使用的傳輸層協定（TCP / UDP）。",
+      "items": [
+        "DNS",
+        "HTTP",
+        "RTP",
+        "SMTP",
+        "SNMP",
+        "Telnet"
+      ],
+      "targets": [
+        "TCP",
+        "UDP"
+      ],
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "explanation_en": "TCP is used by HTTP (80), SMTP (25), and Telnet (23). UDP is primarily used by DNS (53), RTP (real-time media), and SNMP (161/162).",
+      "explanation_zh": "使用 TCP：HTTP（80）、SMTP（25）、Telnet（23）。主要使用 UDP：DNS（53）、RTP（即時影音）、SNMP（161/162）。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "DNS",
+        "HTTP",
+        "RTP",
+        "SMTP",
+        "SNMP",
+        "Telnet"
+      ]
+    },
+    {
+      "id": "ET-Q072",
+      "ref": "Q72",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "An engineer observes high usage on the 2.4GHz channels and lower usage on the 5GHz channels. What must be configured to allow clients to preferentially use 5GHz access points?",
+      "question_zh": "工程師觀察到 2.4 GHz 頻道使用率高、5 GHz 使用率低。必須設定什麼功能讓用戶端優先使用 5 GHz？",
+      "options": [
+        "A. Client Band Select",
+        "B. Re-Anchor Roamed Clients",
+        "C. OEAP Split Tunnel",
+        "D. 11ac MU-MIMO"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Client Band Select encourages dual-band wireless clients to associate with the less congested 5 GHz band instead of 2.4 GHz.",
+      "explanation_zh": "Client Band Select 會引導支援雙頻的無線用戶端優先連線到較不擁擠的 5 GHz 頻段。",
+      "keywords": [
+        "Client Band Select",
+        "5 GHz",
+        "2.4 GHz"
+      ]
+    },
+    {
+      "id": "ET-Q073",
+      "ref": "Q73",
+      "type": "single",
+      "category": "Network Architecture",
+      "question_en": "Which networking function occurs on the data plane?",
+      "question_zh": "以下哪一項網路功能發生在資料平面（data plane）？",
+      "options": [
+        "A. processing inbound SSH management traffic",
+        "B. sending and receiving OSPF Hello packets",
+        "C. facilitates spanning-tree elections",
+        "D. forwarding remote client/server traffic"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "The data plane is responsible for forwarding user/client/server traffic. SSH is management plane; OSPF Hello and STP elections are control plane.",
+      "explanation_zh": "資料平面（data plane）負責轉發用戶端／伺服器的實際資料流量。SSH 屬於管理平面；OSPF Hello 與 STP 選舉屬於控制平面。",
+      "keywords": [
+        "data plane",
+        "control plane",
+        "management plane"
+      ]
+    },
+    {
+      "id": "ET-Q074",
+      "ref": "Q74",
+      "type": "single",
+      "category": "Transport Layer",
+      "question_en": "Under which condition is TCP preferred over UDP?",
+      "question_zh": "在什麼情況下，會優先選擇 TCP 而不是 UDP？",
+      "options": [
+        "A. UDP is used when low latency is optimal, and TCP is used when latency is tolerable.",
+        "B. TCP is used when dropped data is more acceptable, and UDP is used when data is accepted out-of-order.",
+        "C. TCP is used when data reliability is critical, and UDP is used when missing packets are acceptable.",
+        "D. UDP is used when data is highly interactive, and TCP is used when data is time-sensitive."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "TCP is preferred when data reliability and guaranteed delivery are critical. UDP is preferred when low latency matters and occasional packet loss is acceptable (e.g., VoIP, streaming).",
+      "explanation_zh": "當資料可靠性與確保送達非常重要時，優先使用 TCP；當可容許少量掉包、且追求低延遲時，使用 UDP。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "reliability",
+        "latency"
+      ]
+    },
+    {
+      "id": "ET-Q075",
+      "ref": "Q75",
+      "type": "single",
+      "category": "Layer 1 Troubleshooting",
+      "code": "SiteA#show interface TenGigabitEthernet0/1/0\n  Full Duplex, 10000Mbps, link type is force-up, media type is SFP-LR\n  reliability 166/255, txload 1/255, rxload 1/255\n\nSiteB#show interface TenGigabitEthernet0/1/0\n  Full Duplex, 10000Mbps, link type is force-up, media type is SFP-LR\n  reliability 255/255, txload 1/255, rxload 1/255",
+      "question_en": "Refer to the exhibit. Shortly after SiteA was connected to SiteB over a new single-mode fiber path, users at SiteA report intermittent connectivity issues with applications hosted at SiteB. What is the cause of the intermittent connectivity issue?",
+      "question_zh": "參考附圖。SiteA 與 SiteB 以新的單模光纖連線後不久，SiteA 使用者回報連線不穩。造成間歇性斷線的原因是什麼？",
+      "options": [
+        "A. Interface errors are incrementing.",
+        "B. High usage is causing high latency.",
+        "C. An incorrect SFP media type was used at SiteA.",
+        "D. The sites were connected with the wrong cable type."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Both ends use the correct SFP-LR transceiver and have very low load (1/255). However, SiteA shows reliability 166/255 (instead of 255/255), which indicates increasing interface errors.",
+      "explanation_zh": "兩端都使用相同的 SFP-LR 且負載極低（1/255），但 SiteA 的 reliability 掉到 166/255（正常應為 255/255），這代表介面錯誤計數（interface errors）正在增加。",
+      "keywords": [
+        "reliability 166/255",
+        "interface errors",
+        "SFP-LR"
+      ]
+    },
+    {
+      "id": "ET-Q076",
+      "ref": "Q76",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "A network engineer must configure the router R1 GigabitEthernet1/1 interface to connect to the router R2 GigabitEthernet1/1 interface. For the configuration to be applied, the engineer must compress the address 2001:0db8:0000:0000:0500:000a:400F:583B. Which command must be issued on the interface?",
+      "question_zh": "工程師必須壓縮 IPv6 位址 2001:0db8:0000:0000:0500:000a:400F:583B 並套用到 R1 介面。應輸入哪一個指令？",
+      "options": [
+        "A. ipv6 address 2001::db8:0000::500:a:400F:583B",
+        "B. ipv6 address 2001:db8:0::500:a:4F:583B",
+        "C. ipv6 address 2001:db8::500:a:400F:583B",
+        "D. ipv6 address 2001:0db8::5:a:4F:583B"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "IPv6 compression rules: drop leading zeros in each hextet (0db8 → db8, 0500 → 500, 000a → a; trailing zeros like 400F stay intact) and replace one consecutive group of all-zero hextets (0000:0000) with '::'.",
+      "explanation_zh": "IPv6 壓縮規則：省略每組前導 0（0db8 → db8、0500 → 500、000a → a，但結尾的 0 如 400F 不可省略），並將一組連續全為 0 的區段（0000:0000）以 :: 取代。",
+      "keywords": [
+        "IPv6 compression",
+        "leading zeros",
+        "double colon"
+      ]
+    },
+    {
+      "id": "ET-Q077",
+      "ref": "Q77",
+      "type": "single",
+      "category": "Security",
+      "question_en": "What is a network appliance that checks the state of a packet to determine whether the packet is legitimate?",
+      "question_zh": "哪一種網路設備會檢查封包的狀態（state），以判斷該封包是否合法？",
+      "options": [
+        "A. Layer 2 switch",
+        "B. LAN controller",
+        "C. load balancer",
+        "D. firewall"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "A stateful firewall inspects packets and tracks active connection states to decide whether traffic is legitimate and permitted.",
+      "explanation_zh": "狀態型防火牆（stateful firewall）會檢查封包並追蹤連線狀態，以決定流量是否合法並允許通過。",
+      "keywords": [
+        "firewall",
+        "stateful inspection"
+      ]
+    },
+    {
+      "id": "ET-Q078",
+      "ref": "Q78",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a role of access points in an enterprise network?",
+      "question_zh": "無線基地台（AP）在企業網路中的角色是什麼？",
+      "options": [
+        "A. integrate with SNMP in preventing DDoS attacks",
+        "B. serve as a first line of defense in an enterprise network",
+        "C. connect wireless devices to a wired network",
+        "D. support secure user logins to devices on the network"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Access points (APs) act as the bridge that connects wireless client devices to the wired LAN infrastructure.",
+      "explanation_zh": "無線基地台（AP）的角色是作為橋接設備，將無線終端設備連接到有線區域網路。",
+      "keywords": [
+        "access point",
+        "wireless",
+        "wired network"
+      ]
+    },
+    {
+      "id": "ET-Q079",
+      "ref": "Q79",
+      "type": "single",
+      "category": "Virtualization",
+      "question_en": "An implementer is preparing hardware for virtualization to create virtual machines on a host. What is needed to provide communication between hardware and virtual machines?",
+      "question_zh": "在主機上準備虛擬化環境以建立虛擬機時，需要什麼元件來提供硬體與虛擬機之間的通訊？",
+      "options": [
+        "A. router",
+        "B. hypervisor",
+        "C. switch",
+        "D. straight cable"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "A hypervisor sits between the physical hardware and virtual machines, managing resource allocation and communication between them.",
+      "explanation_zh": "Hypervisor 位於實體硬體與虛擬機之間，負責管理硬體資源分配並提供兩者之間的通訊。",
+      "keywords": [
+        "hypervisor",
+        "virtualization",
+        "virtual machines"
+      ]
+    },
+    {
+      "id": "ET-Q080",
+      "ref": "Q80",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "How does a Cisco Unified Wireless Network respond to Wi-Fi channel overlap?",
+      "question_zh": "Cisco 統一無線網路（Cisco Unified Wireless Network）如何回應 Wi-Fi 頻道重疊問題？",
+      "options": [
+        "A. It allows the administrator to assign the channels on a per-device or per-interface basis.",
+        "B. It segregates devices from different manufactures onto different channels.",
+        "C. It analyzes client load and background noise and dynamically assigns a channel.",
+        "D. It alternates automatically between 2.4 GHz and 5 GHz on adjacent access points."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Using RRM (Radio Resource Management) and DCA (Dynamic Channel Assignment), the Cisco WLC analyzes client load, interference, and background noise to dynamically assign optimal channels.",
+      "explanation_zh": "透過 RRM（無線資源管理）與 DCA（動態頻道分配），Cisco WLC 會分析用戶端負載與背景雜訊，動態指派最佳頻道。",
+      "keywords": [
+        "RRM",
+        "DCA",
+        "channel overlap",
+        "WLC"
+      ]
+    },
+    {
+      "id": "ET-Q081",
+      "ref": "Q81",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "In which situation is private IPv4 addressing appropriate for a new subnet on the network of an organization?",
+      "question_zh": "在什麼情況下，適合為組織的新子網路採用私有 IPv4 位址？",
+      "options": [
+        "A. The network has multiple endpoint listeners, and it is desired to limit the number of broadcasts.",
+        "B. The ISP requires the new subnet to be advertised to the Internet for web services.",
+        "C. There is limited unique address space, and traffic on the new subnet will stay local within the organization.",
+        "D. Traffic on the subnet must traverse a site-to-site VPN to an outside organization."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Private IPv4 addresses are ideal when public address space is limited and the subnet's traffic remains internal within the organization.",
+      "explanation_zh": "當公有位址空間有限，且新子網路的流量只會在組織內部流動時，最適合使用私有 IPv4 位址。",
+      "keywords": [
+        "private IPv4",
+        "local traffic",
+        "RFC 1918"
+      ]
+    },
+    {
+      "id": "ET-Q082",
+      "ref": "Q82 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "Network Architecture",
+      "question_en": "Drag and drop the characteristics of network architectures from the left onto the type of architecture on the right.",
+      "question_zh": "將左側的網路架構特性配對到右側正確的架構類型（Collapsed Core / Three-Tier）。",
+      "items": [
+        "single device handles the core and the distribution layer",
+        "enhances network availability",
+        "more cost-effective than other options",
+        "most appropriate for small network designs",
+        "separate devices handle the core and the distribution layer"
+      ],
+      "targets": [
+        "Collapsed Core",
+        "Three-Tier"
+      ],
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "explanation_en": "Collapsed Core combines the core and distribution layers into a single device, making it cost-effective and ideal for small networks. Three-Tier uses separate devices for core and distribution to enhance scalability and availability.",
+      "explanation_zh": "Collapsed Core（壓縮核心）由單一設備同時處理核心層與彙聚層，較具成本效益，最適合小型網路。Three-Tier（三層式）將核心層與彙聚層分開在獨立設備上，以提升擴充性與可用性。",
+      "keywords": [
+        "Collapsed Core",
+        "Three-Tier",
+        "network architecture"
+      ]
+    },
+    {
+      "id": "ET-Q083",
+      "ref": "Q83",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "Which 802.11 frame type is indicated by a probe response after a client sends a probe request?",
+      "question_zh": "當用戶端發送 probe request 後，AP 回應的 probe response 屬於哪一種 802.11 訊框類型？",
+      "options": [
+        "A. data",
+        "B. management",
+        "C. control",
+        "D. action"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Probe Request and Probe Response are used for AP discovery and belong to 802.11 Management frames.",
+      "explanation_zh": "Probe Request 與 Probe Response 用於無線網路探測與搜尋，屬於 802.11 管理訊框（management frame）。",
+      "keywords": [
+        "802.11",
+        "management frame",
+        "probe response"
+      ]
+    },
+    {
+      "id": "ET-Q084",
+      "ref": "Q84",
+      "type": "single",
+      "category": "Transport Layer",
+      "question_en": "What is the difference in data transmission delivery and reliability between TCP and UDP?",
+      "question_zh": "TCP 與 UDP 在資料傳輸送達與可靠性上有什麼差異？",
+      "options": [
+        "A. TCP transmits data at a higher rate and ensures packet delivery. UDP retransmits lost data to ensure applications receive the data on the remote end.",
+        "B. TCP requires the connection to be established before transmitting data. UDP transmits data at a higher rate without ensuring packet delivery.",
+        "C. UDP sets up a connection between both devices before transmitting data. TCP uses the three-way handshake to transmit data with a reliable connection.",
+        "D. UDP is used for multicast and broadcast communication. TCP is used for unicast communication and transmits data at a higher rate with error checking."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "TCP must establish a connection before sending data. UDP sends data immediately at a higher rate without guaranteeing delivery (ideal for VoIP, DNS, and streaming).",
+      "explanation_zh": "TCP 在傳輸資料前必須先建立連線。UDP 不建立連線、也不保證送達，因此傳輸速率較高（適合 VoIP、DNS 與即時串流）。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "VoIP",
+        "reliability"
+      ]
+    },
+    {
+      "id": "ET-Q085",
+      "ref": "Q85",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q85.png",
+      "question_en": "Refer to the exhibit. When PC-A sends traffic to PC-B, which network component is in charge of receiving the packet from PC-A, verifying the IP addresses, and forwarding the packet to PC-B?",
+      "question_zh": "參考附圖。當 PC-A 傳送流量給 PC-B 時，哪一個網路元件負責接收封包、驗證 IP 位址並轉發給 PC-B？",
+      "options": [
+        "A. router",
+        "B. Layer 2 switch",
+        "C. load balancer",
+        "D. firewall"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "PC-A (10.10.10.0/24) and PC-B (10.10.100.0/24) are in different subnets. A Layer 3 router is responsible for examining IP addresses and forwarding packets between different networks.",
+      "explanation_zh": "PC-A（10.10.10.0/24）與 PC-B（10.10.100.0/24）位於不同子網路。跨網段通訊必須由路由器（router）檢查目的 IP 位址並負責轉發。",
+      "keywords": [
+        "router",
+        "inter-subnet routing",
+        "Layer 3"
+      ]
+    },
+    {
+      "id": "ET-Q086",
+      "ref": "Q86",
+      "type": "single",
+      "category": "Layer 1 WAN",
+      "question_en": "What is the maximum bandwidth of a T1 point-to-point connection?",
+      "question_zh": "T1 點對點專線的最大頻寬是多少？",
+      "options": [
+        "A. 1.544 Mbps",
+        "B. 2.048 Mbps",
+        "C. 34.368 Mbps",
+        "D. 43.7 Mbps"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "A T1 leased line provides a maximum bandwidth of 1.544 Mbps. (For comparison, a European E1 line provides 2.048 Mbps.)",
+      "explanation_zh": "T1 專線的最大傳輸頻寬為 1.544 Mbps。（補充：歐洲 E1 標準為 2.048 Mbps。）",
+      "keywords": [
+        "T1",
+        "1.544 Mbps",
+        "E1",
+        "WAN"
+      ]
+    },
+    {
+      "id": "ET-Q087",
+      "ref": "Q87",
+      "type": "multi",
+      "category": "Layer 1 Physical",
+      "question_en": "What are two similarities between UTP Cat 5e and Cat 6a cabling? (Choose two.)",
+      "question_zh": "UTP Cat 5e 與 Cat 6a 網路線有哪兩個相似之處？（選兩項）",
+      "options": [
+        "A. Both support speeds up to 10 Gigabit.",
+        "B. Both support speeds of at least 1 Gigabit.",
+        "C. Both support runs of up to 55 meters.",
+        "D. Both support runs of up to 100 meters.",
+        "E. Both operate at a frequency of 500 MHz."
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation_en": "Both Cat 5e and Cat 6a support speeds of at least 1 Gbps and maximum cable runs of up to 100 meters. (Only Cat 6a supports 10 Gbps and 500 MHz.)",
+      "explanation_zh": "Cat 5e 與 Cat 6a 兩者皆支援至少 1 Gbps 的速度，以及最長 100 公尺的佈線距離。（僅 Cat 6a 支援 10 Gbps 與 500 MHz。）",
+      "keywords": [
+        "Cat 5e",
+        "Cat 6a",
+        "1 Gbps",
+        "100 meters"
+      ]
+    },
+    {
+      "id": "ET-Q088",
+      "ref": "Q88",
+      "type": "single",
+      "category": "Cloud & Virtualization",
+      "question_en": "What is a characteristic of cloud-based network topology?",
+      "question_zh": "雲端型（cloud-based）網路拓撲的特徵是什麼？",
+      "options": [
+        "A. onsite network services are provided with physical Layer 2 and Layer 3 components",
+        "B. wireless connections provide the sole access method to services",
+        "C. physical workstations are configured to share resources",
+        "D. services are provided by a public, private, or hybrid deployment"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Cloud-based networks deliver services through public, private, or hybrid deployment models.",
+      "explanation_zh": "雲端型網路架構的特徵是透過公有雲（public）、私有雲（private）或混合雲（hybrid）部署方式提供服務。",
+      "keywords": [
+        "cloud-based",
+        "public",
+        "private",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "ET-Q089",
+      "ref": "Q89",
+      "type": "single",
+      "category": "Network Architecture",
+      "question_en": "Which network action occurs within the data plane?",
+      "question_zh": "哪一個網路動作發生在資料平面（data plane）？",
+      "options": [
+        "A. reply to an incoming ICMP echo request",
+        "B. make a configuration change from an incoming NETCONF RPC",
+        "C. run routing protocols (OSPF, EIGRP, RIP, BGP)",
+        "D. compare the destination IP address to the IP routing table"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Comparing the destination IP address against the routing/forwarding table (CEF/FIB) to forward packets is a data plane operation. Running routing protocols is control plane; NETCONF and ICMP replies to the router itself are management/control plane.",
+      "explanation_zh": "將目的 IP 位址與路由轉發表記錄比對以轉發封包，屬於資料平面（data plane）。執行路由協定屬於控制平面；NETCONF 與回應給路由器自身的 ICMP 則屬於管理／控制平面。",
+      "keywords": [
+        "data plane",
+        "routing table lookup",
+        "control plane"
+      ]
+    },
+    {
+      "id": "ET-Q090",
+      "ref": "Q90",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q90.png",
+      "question_en": "Refer to the exhibit. R1 has just received a packet from host A that is destined to host B (10.10.13.10/25). Which route in the routing table is used by R1 to reach host B?",
+      "question_zh": "參考附圖。R1 收到來自 Host A、要送往 Host B（10.10.13.10/25）的封包。R1 會使用路由表中的哪一條路由？",
+      "options": [
+        "A. 10.10.13.0/25 [1/0] via 10.10.10.2",
+        "B. 10.10.13.0/25 [108/0] via 10.10.10.10",
+        "C. 10.10.13.0/25 [110/2] via 10.10.10.6",
+        "D. 10.10.13.0/25 [110/2] via 10.10.10.2"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "All three specific static routes match 10.10.13.0/25 (longer than the default route 0.0.0.0/0). Among them, the route via 10.10.10.10 has the lowest Administrative Distance (108), beating 110 (OSPF), 111, and 112.",
+      "explanation_zh": "三條靜態路由的前綴皆為 10.10.13.0/25（優於預設路由 0.0.0.0/0）。比較管理距離（AD），經由 10.10.10.10 的靜態路由 AD 為 108，最低且優於 OSPF（110）、111 與 112。",
+      "keywords": [
+        "administrative distance",
+        "longest prefix match",
+        "static route"
+      ]
+    },
+    {
+      "id": "ET-Q091",
+      "ref": "Q91",
+      "type": "multi",
+      "category": "Network Architecture",
+      "question_en": "Which two network actions occur within the data plane? (Choose two.)",
+      "question_zh": "哪兩個網路動作發生在資料平面（data plane）？（選兩項）",
+      "options": [
+        "A. Run routing protocols.",
+        "B. Make a configuration change from an incoming NETCONF RPC.",
+        "C. Add or remove an 802.1Q trunking header.",
+        "D. Match the destination MAC address to the MAC address table.",
+        "E. Reply to an incoming ICMP echo request."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation_en": "Packet/frame forwarding actions such as adding/removing 802.1Q VLAN tags and matching destination MAC addresses in the CAM table occur in the data plane.",
+      "explanation_zh": "封包／訊框的實際轉發動作（例如加上或移除 802.1Q 標籤、查詢目的 MAC 位址表）皆發生在資料平面（data plane）。",
+      "keywords": [
+        "data plane",
+        "802.1Q",
+        "MAC address table"
+      ]
+    },
+    {
+      "id": "ET-Q092",
+      "ref": "Q92",
+      "type": "single",
+      "category": "Security",
+      "question_en": "What are network endpoints?",
+      "question_zh": "關於網路端點（network endpoints），以下敘述何者正確？",
+      "options": [
+        "A. support inter-VLAN connectivity",
+        "B. a threat to the network if they are compromised",
+        "C. act as routers to connect a user to the service provider network",
+        "D. enforce policies for campus-wide traffic going to the Internet"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Endpoints (PCs, laptops, phones, IoT devices) are often the entry point for attackers and represent a direct threat to the network if compromised.",
+      "explanation_zh": "端點設備（PC、筆電、手機、IoT 等）一旦遭到入侵或感染，便會直接成為威脅整個企業網路的破口。",
+      "keywords": [
+        "endpoints",
+        "security threat",
+        "compromised"
+      ]
+    },
+    {
+      "id": "ET-Q093",
+      "ref": "Q93",
+      "type": "single",
+      "category": "Layer 1 Troubleshooting",
+      "image": "images/q93.png",
+      "question_en": "Refer to the exhibit. The link between PC1 and the switch is up, but it is performing poorly. Which interface condition is causing the performance problem?",
+      "question_zh": "參考附圖。PC1 與交換器之間的連線為 up，但效能極差。是哪一種介面狀況造成效能問題？",
+      "options": [
+        "A. There is an issue with the fiber on the switch interface.",
+        "B. There is a duplex mismatch on the interface.",
+        "C. There is an interface type mismatch.",
+        "D. There is a speed mismatch on the interface."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "PC1 is manually set to 100 Mbps / Full Duplex while the switch port is set to auto-negotiation. When one side is hardcoded full-duplex and the other uses auto, the auto side defaults to half-duplex, causing a duplex mismatch.",
+      "explanation_zh": "PC1 手動固定為 100 Mbps / Full Duplex，而交換器埠為 auto。當一端強制全雙工、另一端為自動協商時，自動協商端會退回半雙工，導致雙工不匹配（duplex mismatch）並造成效能低落。",
+      "keywords": [
+        "duplex mismatch",
+        "full duplex",
+        "auto-negotiation"
+      ]
+    },
+    {
+      "id": "ET-Q094",
+      "ref": "Q94",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "Why was the RFC 1918 address space defined?",
+      "question_zh": "定義 RFC 1918 位址空間的主要原因是什麼？",
+      "options": [
+        "A. conserve public IPv4 addressing",
+        "B. support the NAT protocol",
+        "C. preserve public IPv6 address space",
+        "D. reduce instances of overlapping IP addresses"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "RFC 1918 defined private IPv4 address ranges (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) primarily to conserve scarce public IPv4 addresses.",
+      "explanation_zh": "RFC 1918 定義私有 IPv4 網段，最主要的目的是節省有限的公有 IPv4 位址空間。",
+      "keywords": [
+        "RFC 1918",
+        "conserve public IPv4"
+      ]
+    },
+    {
+      "id": "ET-Q095",
+      "ref": "Q95 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "Transport Layer",
+      "question_en": "Drag and drop the TCP or UDP details from the left onto their corresponding protocols on the right.",
+      "question_zh": "將左側的 TCP 或 UDP 特性配對到右側正確的協定。",
+      "items": [
+        "transmitted based on data contained in the packet without the need for a data channel",
+        "requires the client and the server to establish a connection before sending the packet",
+        "provides best-effort service",
+        "supports reliable data transmission"
+      ],
+      "targets": [
+        "TCP",
+        "UDP"
+      ],
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "TCP requires establishing a connection before sending data and supports reliable transmission. UDP sends data without establishing a channel and provides best-effort service.",
+      "explanation_zh": "TCP 在傳送資料前需建立連線，並支援可靠傳輸。UDP 無需建立資料通道即可傳送封包，提供盡力而為（best-effort）服務。",
+      "keywords": [
+        "TCP",
+        "UDP",
+        "best-effort",
+        "reliable"
+      ]
+    },
+    {
+      "id": "ET-Q096",
+      "ref": "Q96 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "IPv6",
+      "question_en": "Drag and drop the IPv6 addresses from the left onto the corresponding address types on the right.",
+      "question_zh": "將左側的 IPv6 位址配對到右側正確的位址類型（Global Unicast / Unique Local）。",
+      "items": [
+        "2001:db8:600d:cafe::123",
+        "fcba:926a:e8e:7a25:b1:c6d2:1a76:8fdc",
+        "fd6d:c83b:5cef:b6b2::1",
+        "3ffe:e54d:620:a87a::f00d"
+      ],
+      "targets": [
+        "Global Unicast",
+        "Unique Local"
+      ],
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Global Unicast addresses fall in 2000::/3 (starting with 2 or 3), such as 2001:db8:... and 3ffe:.... Unique Local addresses fall in FC00::/7 (starting with fc or fd), such as fcba:... and fd6d:....",
+      "explanation_zh": "全球單播位址（Global Unicast）屬於 2000::/3（以 2 或 3 開頭），如 2001:... 與 3ffe:...。唯一區域位址（Unique Local）屬於 FC00::/7（以 fc 或 fd 開頭），如 fcba:... 與 fd6d:...。",
+      "keywords": [
+        "IPv6",
+        "Global Unicast",
+        "Unique Local",
+        "2000::/3",
+        "FC00::/7"
+      ]
+    },
+    {
+      "id": "ET-Q097",
+      "ref": "Q97",
+      "type": "single",
+      "category": "Network Architecture",
+      "question_en": "Which type of organization should use a collapsed-core architecture?",
+      "question_zh": "哪一種類型的組織最適合採用壓縮核心（collapsed-core）架構？",
+      "options": [
+        "A. small and needs to reduce networking costs",
+        "B. large and must minimize downtime when hardware fails",
+        "C. large and requires a flexible, scalable network design",
+        "D. currently small but is expected to grow dramatically in the near future"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "A collapsed-core (two-tier) architecture eliminates the separate dedicated core layer, making it ideal for small organizations that want to reduce hardware costs and complexity.",
+      "explanation_zh": "壓縮核心（二層式）架構省去了獨立的核心層設備，最適合小型且需要降低網路硬體與維運成本的組織。",
+      "keywords": [
+        "collapsed-core",
+        "small organization",
+        "reduce costs"
+      ]
+    },
+    {
+      "id": "ET-Q098",
+      "ref": "Q98",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "A network administrator is setting up a new IPv6 network using the 64-bit address 2001:0EB8:00C1:2200:0001:0000:0000:0331/64. To simplify the configuration, the administrator has decided to compress the address. Which IP address must the administrator configure?",
+      "question_zh": "管理員要壓縮 IPv6 位址 2001:0EB8:00C1:2200:0001:0000:0000:0331/64，應該設定成哪一個？",
+      "options": [
+        "A. ipv6 address 2001:EB8:C1:22:1::331/64",
+        "B. ipv6 address 21:EB8:C1:2200:1::331/64",
+        "C. ipv6 address 2001:EB8:C1:2200:1:0000:331/64",
+        "D. ipv6 address 2001:EB8:C1:2200:1::331/64"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Drop leading zeros in each hextet (0EB8→EB8, 00C1→C1, 0001→1, 0331→331; keep trailing zeros in 2200) and compress 0000:0000 to '::'. Result: 2001:EB8:C1:2200:1::331/64.",
+      "explanation_zh": "去掉每組前導 0（0EB8→EB8、00C1→C1、0001→1、0331→331，保留 2200 的結尾 0），並將 0000:0000 壓縮為 ::，得到 2001:EB8:C1:2200:1::331/64。",
+      "keywords": [
+        "IPv6 compression",
+        "trailing zeros"
+      ]
+    },
+    {
+      "id": "ET-Q099",
+      "ref": "Q99 (Drag & Drop)",
+      "type": "dragdrop",
+      "category": "IPv6",
+      "question_en": "Drag and drop the IPv6 addresses from the left onto the corresponding address types on the right.",
+      "question_zh": "將左側的 IPv6 位址配對到右側正確的位址類型（Global Unicast / Link-Local / Multicast）。",
+      "items": [
+        "fe80::a00:27ff:feeb:89aa",
+        "3ffe:e54d:620:a87a::f00d",
+        "ff05::1:3",
+        "2001:db8:600d:cafe::123"
+      ],
+      "targets": [
+        "Global Unicast",
+        "Link-Local Unicast",
+        "Multicast"
+      ],
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 0
+      },
+      "explanation_en": "Global Unicast (2000::/3): 3ffe:... and 2001:db8:.... Link-Local (FE80::/10): fe80::.... Multicast (FF00::/8): ff05::1:3.",
+      "explanation_zh": "Global Unicast（2000::/3）：3ffe:... 與 2001:db8:...。Link-Local（FE80::/10）：fe80::...。Multicast（FF00::/8）：ff05::1:3。",
+      "keywords": [
+        "IPv6",
+        "Global Unicast",
+        "Link-Local",
+        "Multicast"
+      ]
+    },
+    {
+      "id": "ET-Q100",
+      "ref": "Q100",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is an appropriate use for private IPv4 addressing?",
+      "question_zh": "以下哪一項是私有 IPv4 位址的適當用途？",
+      "options": [
+        "A. to allow hosts inside to communicate in both directions with hosts outside the organization",
+        "B. on internal hosts that stream data solely to external resources",
+        "C. on the public-facing interface of a firewall",
+        "D. on hosts that communicate only with other internal hosts"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Private IPv4 addresses are intended for hosts that communicate solely with other internal hosts within the organization (unless NAT is used for outbound access).",
+      "explanation_zh": "私有 IPv4 位址適合指派給只需要與其他內部主機通訊的設備。",
+      "keywords": [
+        "private IPv4",
+        "internal hosts"
+      ]
+    }
+  ]
+}
