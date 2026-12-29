@@ -18,7 +18,533 @@
       "answer": 1,
       "explanation_en": "STP (Shielded Twisted Pair) has a metallic shielding layer that protects against EMI and crosstalk. UTP is cheaper and easier to install but lacks that level of EMI protection.",
       "explanation_zh": "STP（屏蔽雙絞線）具有金屬屏蔽層，能有效防止電磁干擾（EMI）與串擾（Crosstalk）。UTP 雖然成本較低且較易佈線，但缺乏同等級的電磁干擾防護。",
-      "keywords": ["STP", "UTP", "EMI", "Crosstalk", "Metallic Shielding"]
+      "keywords": [
+        "STP",
+        "UTP",
+        "EMI",
+        "Crosstalk",
+        "Metallic Shielding"
+      ]
+    },
+    {
+      "id": "L1-Q339",
+      "ref": "Q339",
+      "category": "Copper & Cabling",
+      "question_en": "Which two characteristics are shared by both Cat 5e and Cat 6a Ethernet cables?",
+      "question_zh": "Cat 5e 與 Cat 6a 乙太網路線有哪兩個共同特性？",
+      "options": [
+        "A. Maximum distance of 100 meters and at least 1 Gbps speed",
+        "B. Maximum distance of 500 meters and 10 Gbps speed",
+        "C. Uses a 9-micron glass core",
+        "D. Requires laser transceivers to operate"
+      ],
+      "answer": 0,
+      "explanation_en": "Both Cat 5e and Cat 6a support a maximum transmission distance of 100 meters. Both also support at least 1 Gbps (1 Gigabit) speed. Note that Cat 6a can support up to 10 Gbps at 500 MHz, whereas Cat 5e supports 1 Gbps.",
+      "explanation_zh": "Cat 5e 與 Cat 6a 皆支援最長 100 公尺的傳輸距離，且皆支援至少 1 Gbps（1 Gigabit）的傳輸速率。補充：Cat 6a 可支援至 10 Gbps / 500 MHz，Cat 5e 則為 1 Gbps。",
+      "keywords": [
+        "Cat 5e",
+        "Cat 6a",
+        "100 meters",
+        "1 Gbps",
+        "10 Gbps",
+        "500 MHz"
+      ]
+    },
+    {
+      "id": "L1-Q599",
+      "ref": "Q599",
+      "category": "Copper & Cabling",
+      "question_en": "When connecting two similar devices (e.g., Switch to Switch or Router to Router) without Auto MDI-X, which cable and pinout mapping must be used?",
+      "question_zh": "當連接兩台同類型設備（例如 Switch 接 Switch、Router 接 Router）且不支援 Auto MDI-X 時，必須使用哪種線材與腳位對應？",
+      "options": [
+        "A. Straight-through cable; Pin 1 to Pin 1, Pin 2 to Pin 2",
+        "B. Crossover cable; Pin 1 to Pin 3, Pin 2 to Pin 6",
+        "C. Rollover cable; Pin 1 to Pin 8",
+        "D. Fiber optic patch cord with RJ-45 connectors"
+      ],
+      "answer": 1,
+      "explanation_en": "When connecting two devices of the same type without Auto MDI-X automatic detection, a Crossover cable must be used. Its transmit and receive pinout swaps Pin 1 to Pin 3 and Pin 2 to Pin 6.",
+      "explanation_zh": "當連接兩台同類型設備且不支援 Auto MDI-X 自動跳線偵測時，必須使用跳線（Crossover Cable）。其發送與接收腳位為 Pin 1 對應 Pin 3、Pin 2 對應 Pin 6。",
+      "keywords": [
+        "Straight-through",
+        "Crossover Cable",
+        "Auto MDI-X",
+        "Pin 1 to 3",
+        "Pin 2 to 6"
+      ]
+    },
+    {
+      "id": "L1-Q423",
+      "ref": "Q423",
+      "category": "Copper & Cabling",
+      "question_en": "What do 1000BASE-T and 1000BASE-LX have in common?",
+      "question_zh": "1000BASE-T 與 1000BASE-LX 的共同點是什麼？",
+      "options": [
+        "A. Both use RJ-45 copper cabling",
+        "B. Both use single-mode optical fiber",
+        "C. Both use the same Layer 2 Ethernet header and trailer format",
+        "D. Both require PoE to transmit data"
+      ],
+      "answer": 2,
+      "explanation_en": "Although their physical media differ (1000BASE-T uses copper RJ-45 and 1000BASE-LX uses optical fiber), both are Ethernet standards. Therefore, they use the same Data Link Layer (Layer 2) header and trailer format.",
+      "explanation_zh": "雖然兩者實體媒介不同（1000BASE-T 使用銅纜 RJ-45；1000BASE-LX 使用光纖），但兩者皆屬於乙太網路標準。因此，它們使用相同的資料連結層（Layer 2）標頭與標尾格式。",
+      "keywords": [
+        "1000BASE-T",
+        "1000BASE-LX",
+        "Ethernet",
+        "Layer 2 Header",
+        "Layer 2 Trailer"
+      ]
+    },
+    {
+      "id": "L1-Q77",
+      "ref": "Q77",
+      "category": "Optical Fiber & SFP",
+      "question_en": "How does optical fiber transmit data inside the cable?",
+      "question_zh": "光纖在線纜內部是如何傳輸資料的？",
+      "options": [
+        "A. Through the cladding using electrical pulses",
+        "B. Through the glass core using light pulses reflected by the cladding",
+        "C. Through copper shielding using radio frequency waves",
+        "D. Using RJ-45 or BNC connectors for light reflection"
+      ],
+      "answer": 1,
+      "explanation_en": "Optical fiber transmits data as light pulses through the inner glass core. The outer cladding surrounds the core to create total internal reflection, so data never travels through the cladding. RJ-45 and BNC are copper connectors, not fiber standards.",
+      "explanation_zh": "光纖透過內部的玻璃纖芯（Glass Core）以光脈衝傳輸資料。玻璃纖芯外部包覆著纖殼（Cladding）以產生全反射，資料不會穿過纖殼傳輸。RJ-45 與 BNC 為銅纜接頭，非光纖標準。",
+      "keywords": [
+        "Glass Core",
+        "Cladding",
+        "Light Pulses",
+        "Total Internal Reflection",
+        "RJ-45",
+        "BNC"
+      ]
+    },
+    {
+      "id": "L1-Q315",
+      "ref": "Q315 / Q570 / Q665",
+      "category": "Optical Fiber & SFP",
+      "question_en": "Which set of physical characteristics accurately describes Single-Mode Fiber (SMF)?",
+      "question_zh": "以下哪一組物理特性正確描述單模光纖（SMF）？",
+      "options": [
+        "A. 50/62.5 micron core, LED/VCSEL light source, aqua or orange jacket",
+        "B. 9 micron core, laser light source, single light path, yellow jacket (OS1/OS2, 1000BASE-LX, 10GBASE-LR)",
+        "C. Multiple light paths bouncing at different angles for short data center runs",
+        "D. Standard OM3/OM4 cable using 10GBASE-SR"
+      ],
+      "answer": 1,
+      "explanation_en": "SMF has a narrower core standardized at 9 microns (µm) and uses a high-precision laser as its light source. It allows only a single light path with very low dispersion, making it ideal for long distances (kilometers to tens of kilometers). Common standards include OS1/OS2, 1000BASE-LX, and 10GBASE-LR, typically with a yellow jacket.",
+      "explanation_zh": "單模光纖（SMF）纖芯較細，標準為 9 microns (µm)，並使用高精準度的雷射（Laser）作為光源。它僅允許單一光路直行、色散極低，適合長距離傳輸（數公里至數十公里）。常見標準為 OS1/OS2、1000BASE-LX、10GBASE-LR（常見黃色外皮）。",
+      "keywords": [
+        "Single-Mode Fiber (SMF)",
+        "9 microns",
+        "Laser",
+        "OS1/OS2",
+        "1000BASE-LX",
+        "10GBASE-LR"
+      ]
+    },
+    {
+      "id": "L1-Q583",
+      "ref": "Q583 / Q669",
+      "category": "Optical Fiber & SFP",
+      "question_en": "Which set of physical characteristics accurately describes Multi-Mode Fiber (MMF)?",
+      "question_zh": "以下哪一組物理特性正確描述多模光纖（MMF）？",
+      "options": [
+        "A. 9 micron core, laser light source, yellow jacket",
+        "B. 50 or 62.5 micron core, LED/VCSEL light source, multiple light paths, aqua or orange jacket (OM1-OM4, 1000BASE-SX, 10GBASE-SR)",
+        "C. Single light path for tens of kilometers with minimal dispersion",
+        "D. Uses copper twisted pairs for data transmission"
+      ],
+      "answer": 1,
+      "explanation_en": "MMF has a wider core, commonly 50 microns (OM3/OM4) or 62.5 microns, and uses lower-cost LED or VCSEL light sources. It allows multiple light rays to reflect at different angles, making it suitable for short distances inside buildings or data centers. Common standards include OM1/OM2/OM3/OM4, 1000BASE-SX, and 10GBASE-SR (typically aqua or orange jacket).",
+      "explanation_zh": "多模光纖（MMF）纖芯較粗，常見為 50 microns（OM3/OM4 皆為 50 µm）或 62.5 microns，使用成本較低的 LED 或 VCSEL 作為光源。它允許多條光線以不同角度反射前進，適合大樓內或資料中心短距離傳輸。常見標準為 OM1/OM2/OM3/OM4、1000BASE-SX、10GBASE-SR（常見水藍色或橘色外皮）。",
+      "keywords": [
+        "Multi-Mode Fiber (MMF)",
+        "50 microns",
+        "62.5 microns",
+        "LED/VCSEL",
+        "OM3/OM4",
+        "1000BASE-SX",
+        "10GBASE-SR"
+      ]
+    },
+    {
+      "id": "L1-Q584",
+      "ref": "Q584",
+      "category": "Optical Fiber & SFP",
+      "question_en": "What characteristic is shared by both 10GBASE-SR and 10GBASE-LR?",
+      "question_zh": "10GBASE-SR 與 10GBASE-LR 的共同特性是什麼？",
+      "options": [
+        "A. Both use Cat 6a copper cabling",
+        "B. Both must use optical fiber cable media",
+        "C. Both only support short-distance multi-mode fiber",
+        "D. Both use LED light sources"
+      ],
+      "answer": 1,
+      "explanation_en": "10GBASE-SR (short-range multi-mode) and 10GBASE-LR (long-range single-mode) both require optical fiber cable media for transmission.",
+      "explanation_zh": "10GBASE-SR（短距多模）與 10GBASE-LR（長距單模）兩者皆必須使用光纖線纜媒介（Fiber Cable Media）進行傳輸。",
+      "keywords": [
+        "10GBASE-SR",
+        "10GBASE-LR",
+        "Fiber Cable Media"
+      ]
+    },
+    {
+      "id": "L1-Q238",
+      "ref": "Q238",
+      "category": "Optical Fiber & SFP",
+      "question_en": "What feature is shared by both copper and fiber SFP transceiver modules?",
+      "question_zh": "銅纜與光纖 SFP 收發器模組的共同點是什麼？",
+      "options": [
+        "A. Both are hot-swappable without interrupting device operation",
+        "B. Both support distances up to 10 kilometers",
+        "C. Both require single-mode patch cords",
+        "D. Both are permanently soldered onto the motherboard"
+      ],
+      "answer": 0,
+      "explanation_en": "Whether copper or fiber, both types of SFP transceiver modules are hot-swappable. They can be replaced without interrupting device operation, minimizing service downtime.",
+      "explanation_zh": "無論是銅纜介面或光纖介面的 SFP 收發器模組，兩者皆支援熱插拔（Hot-swappable）功能。這能在不中斷設備運作的情況下進行更換，將服務中斷降至最低。",
+      "keywords": [
+        "SFP Transceiver",
+        "Hot-swappable",
+        "Minimal Downtime"
+      ]
+    },
+    {
+      "id": "L1-Q5",
+      "ref": "Q5 / Q195",
+      "category": "Troubleshooting",
+      "question_en": "The output of 'show interfaces' shows an increasing Late Collisions counter. What are the two most likely causes?",
+      "question_zh": "show interfaces 輸出結果顯示 Late Collisions（晚期碰撞）計數增加，兩大主因為何？",
+      "options": [
+        "A. Cable length exceeds specification (>100m) or a duplex mismatch (half-duplex on one side)",
+        "B. Incorrect VLAN ID or missing default gateway",
+        "C. Speed mismatch or administratively shutdown interface",
+        "D. PoE power budget exceeded"
+      ],
+      "answer": 0,
+      "explanation_en": "A Late Collision occurs when a collision happens after the first 64 bytes of a frame have been transmitted. The two main causes are a cable exceeding specification limits (e.g., UTP > 100m) or one end configured as half-duplex causing a duplex mismatch.",
+      "explanation_zh": "當訊框已傳送超過前 64 Bytes 後才發生碰撞即為 Late Collision。兩大主因：一、線纜長度超過規範限制（如 UTP 超過 100 公尺）；二、連線其中一端被設定為半雙工（Half-Duplex）導致雙工不匹配。",
+      "keywords": [
+        "Late Collisions",
+        "64 Bytes",
+        "Cable Length",
+        "Half-Duplex",
+        "Duplex Mismatch"
+      ]
+    },
+    {
+      "id": "L1-Q148",
+      "ref": "Q148 / Q636",
+      "category": "Troubleshooting",
+      "question_en": "Two switches are connected with a known-good cable, yet the interface status shows down/down (not administratively down). What are the common causes?",
+      "question_zh": "兩台交換器以正常線材相連卻呈現 down/down（非 administratively down），常見原因是什麼？",
+      "options": [
+        "A. Speed mismatch (e.g., 100 Mbps forced on one side, 1000 Mbps on the other) or error-disabled state",
+        "B. Duplex mismatch only",
+        "C. Native VLAN mismatch",
+        "D. DNS server unreachable"
+      ],
+      "answer": 0,
+      "explanation_en": "When two switches are connected with good cabling and show down/down (not administratively down), common causes include a speed mismatch (such as forcing 100 Mbps on one end and 1000 Mbps on the other) or the interface entering an error-disabled state.",
+      "explanation_zh": "兩台交換器以正常線材相連卻呈現 down/down（非 administratively down），常見原因有二：一、兩端速率設定不匹配（Speed Mismatch，例如一端強制 100Mbps、另一端強制 1000Mbps）；二、介面進入 error-disabled 狀態。",
+      "keywords": [
+        "down/down",
+        "Speed Mismatch",
+        "error-disabled"
+      ]
+    },
+    {
+      "id": "L1-Q478",
+      "ref": "Q478 / Q485",
+      "category": "Troubleshooting",
+      "question_en": "An interface shows up/up, but file transfers are extremely slow with frequent collisions and retransmissions. What is the most likely cause?",
+      "question_zh": "介面為 up/up 但傳輸效能極差且伴隨大量碰撞或重傳，最主要的原因是什麼？",
+      "options": [
+        "A. Duplex incompatibility / mismatch (one end Full-Duplex, the other Half-Duplex)",
+        "B. Cable is unplugged",
+        "C. Interface is administratively down",
+        "D. Missing SFP module"
+      ],
+      "answer": 0,
+      "explanation_en": "When the physical link is up/up but file transfers are extremely slow with heavy collisions or retransmissions, the main cause is a duplex mismatch (for example, one end Full-Duplex and the other Half-Duplex).",
+      "explanation_zh": "實體連線正常亮燈（up/up），但檔案傳輸極慢且伴隨大量碰撞或重傳，主因是兩端存在雙工不匹配（Duplex Incompatibility / Mismatch，例如一端 Full-Duplex、另一端 Half-Duplex）。",
+      "keywords": [
+        "up/up",
+        "Duplex Mismatch",
+        "Full-Duplex",
+        "Half-Duplex"
+      ]
+    },
+    {
+      "id": "L1-Q55",
+      "ref": "Q55",
+      "category": "Troubleshooting",
+      "question_en": "When a received frame fails the Frame Check Sequence (FCS) check, which two interface counters increment simultaneously?",
+      "question_zh": "交換器收到的訊框未通過 FCS 循環冗餘校驗時，會同時增加哪兩個介面計數器？",
+      "options": [
+        "A. Output Errors and Drops",
+        "B. Input Errors and CRC",
+        "C. Runts and Giants",
+        "D. Collisions and Late Collisions"
+      ],
+      "answer": 1,
+      "explanation_en": "When a switch receives a frame that fails the FCS (Frame Check Sequence) cyclic redundancy check, both the Input Errors and CRC counters increment simultaneously.",
+      "explanation_zh": "交換器收到的訊框未通過 FCS 循環冗餘校驗時，會同時增加介面計數器中的 Input Errors 與 CRC 計數。",
+      "keywords": [
+        "FCS",
+        "Frame Check Sequence",
+        "Input Errors",
+        "CRC"
+      ]
+    },
+    {
+      "id": "L1-Q320",
+      "ref": "Q320 / Q492 / Q496",
+      "category": "Troubleshooting",
+      "question_en": "A new single-mode fiber link experiences intermittent disconnects WITH increasing CRC and Input errors. What is the cause?",
+      "question_zh": "單模光纖新線路出現間歇性斷線，且介面統計顯示 CRC/Input errors 持續增加，這代表什麼問題？",
+      "options": [
+        "A. Incorrect SFP transceiver media type",
+        "B. Faulty or dirty physical cable connection",
+        "C. Spanning-Tree blocking the port",
+        "D. Half-duplex configured on the fiber link"
+      ],
+      "answer": 1,
+      "explanation_en": "If interface statistics show continuously increasing errors (such as CRC or Input errors) alongside intermittent disconnects, it indicates a dirty or damaged physical cable connection (Faulty cable connection).",
+      "explanation_zh": "若介面統計顯示 Interface errors（如 CRC / Input errors）持續增加並伴隨間歇性斷線，代表實體線纜接頭髒污或損壞（Faulty cable connection）。",
+      "keywords": [
+        "Intermittent Disconnects",
+        "CRC",
+        "Input Errors",
+        "Faulty Cable Connection"
+      ]
+    },
+    {
+      "id": "L1-Q492",
+      "ref": "Q320 / Q492 / Q496",
+      "category": "Troubleshooting",
+      "question_en": "A new single-mode fiber link experiences intermittent disconnects with NO increasing interface errors. What is the most likely cause?",
+      "question_zh": "單模光纖新線路出現間歇性斷線，但「沒有」錯誤計數增加，最可能的原因是什麼？",
+      "options": [
+        "A. Faulty or dirty cable connection",
+        "B. Incorrect SFP transceiver media type (e.g., mixing SMF and MMF SFPs)",
+        "C. Cable length exceeds 100 meters",
+        "D. PoE power mismatch"
+      ],
+      "answer": 1,
+      "explanation_en": "If intermittent disconnects occur on a new fiber link with no increasing error counters, the wrong type of optical transceiver is installed (Incorrect SFP transceiver media type, such as mixing single-mode and multi-mode SFPs).",
+      "explanation_zh": "若無錯誤計數卻發生間歇性斷線，則是兩端插了錯誤類型的光收發器（Incorrect SFP transceiver media type，例如混用單模與多模 SFP）。",
+      "keywords": [
+        "Incorrect SFP",
+        "SMF",
+        "MMF",
+        "Intermittent Disconnects"
+      ]
+    },
+    {
+      "id": "L1-Q507",
+      "ref": "Q507 / Q660",
+      "category": "PoE & WAN",
+      "question_en": "How does PoE Static mode differ from PoE Auto mode on a Cisco switch?",
+      "question_zh": "Cisco 交換器上的 PoE Static 模式與 Auto 模式有何不同？",
+      "options": [
+        "A. Static mode pre-reserves and guarantees maximum rated power once a PD is detected",
+        "B. Static mode skips detecting whether a device is a PD",
+        "C. Auto mode permanently disables CDP negotiation",
+        "D. Static mode only works over optical fiber"
+      ],
+      "answer": 0,
+      "explanation_en": "In Auto mode, the switch detects a Powered Device (PD) and supplies power dynamically. In Static mode, it also detects the PD, but pre-reserves and guarantees the maximum rated power to ensure uninterrupted operation for critical devices such as wireless APs.",
+      "explanation_zh": "Auto 模式會先偵測連接設備是否為受電設備（PD），確認後才動態供電。Static 模式同樣會執行偵測，但一旦偵測到設備即預先保留並保證提供最大額定電力，確保關鍵設備（如無線 AP）電力不中斷。",
+      "keywords": [
+        "PoE",
+        "Auto Mode",
+        "Static Mode",
+        "Powered Device (PD)"
+      ]
+    },
+    {
+      "id": "L1-Q82",
+      "ref": "Q82",
+      "category": "PoE & WAN",
+      "question_en": "What happens when a PD's actual power consumption exceeds the configured maximum on a switch port with Power Classification Override enabled?",
+      "question_zh": "啟用 PoE 電力分類覆寫（Power Classification Override）的交換器埠，當受電設備實際耗電超過上限時會發生什麼事？",
+      "options": [
+        "A. The port reduces link speed to 10 Mbps",
+        "B. The port is shut down and placed in err-disabled state",
+        "C. The switch automatically switches to Static mode",
+        "D. The switch logs a warning and keeps supplying power"
+      ],
+      "answer": 1,
+      "explanation_en": "When Power Classification Override is enabled and a PD's actual power draw exceeds the administrator's configured maximum limit, the switch port immediately shuts down and enters the err-disabled state.",
+      "explanation_zh": "當受電設備的實際耗電量超過系統管理員設定的最大電力上限時，啟用 Power Classification Override 功能的交換器埠會直接將該連接埠關閉並置於 err-disabled 狀態。",
+      "keywords": [
+        "Power Classification Override",
+        "err-disabled",
+        "PoE"
+      ]
+    },
+    {
+      "id": "L1-Q327",
+      "ref": "Q327",
+      "category": "PoE & WAN",
+      "question_en": "Which protocol can a Cisco Access Point use to negotiate its required PoE wattage with a switch?",
+      "question_zh": "Cisco 無線基地台（Access Point）可透過哪個協定與交換器溝通並請求所需的 PoE 瓦數？",
+      "options": [
+        "A. CDP (Cisco Discovery Protocol)",
+        "B. ARP",
+        "C. ICMP",
+        "D. SNMP"
+      ],
+      "answer": 0,
+      "explanation_en": "When connected to a switch, a Cisco Access Point can use CDP (Cisco Discovery Protocol) to communicate with the switch and request the exact PoE wattage required.",
+      "explanation_zh": "Cisco 無線基地台（Access Point）連接至交換器時，可透過 CDP（Cisco Discovery Protocol）與交換器溝通並請求所需的 PoE 電力瓦數。",
+      "keywords": [
+        "CDP",
+        "Cisco Discovery Protocol",
+        "PoE Wattage",
+        "Access Point"
+      ]
+    },
+    {
+      "id": "L1-Q269",
+      "ref": "Q269",
+      "category": "PoE & WAN",
+      "question_en": "What is the maximum bandwidth of a standard T1 point-to-point leased line?",
+      "question_zh": "傳統實體 WAN 專線 T1 的最大傳輸頻寬是多少？",
+      "options": [
+        "A. 1.544 Mbps",
+        "B. 2.048 Mbps",
+        "C. 10 Mbps",
+        "D. 1.024 Mbps"
+      ],
+      "answer": 0,
+      "explanation_en": "A traditional T1 WAN leased line (common in North America and Taiwan) has a maximum bandwidth of 1.544 Mbps. For comparison, the European E1 standard is 2.048 Mbps.",
+      "explanation_zh": "北美與台灣常見的傳統實體 WAN 專線 T1，其最大傳輸頻寬為 1.544 Mbps。補充：歐洲 E1 標準則為 2.048 Mbps。",
+      "keywords": [
+        "T1",
+        "1.544 Mbps",
+        "E1",
+        "2.048 Mbps",
+        "WAN"
+      ]
+    },
+    {
+      "id": "L1-Q47",
+      "ref": "Q47 / Q197 / Q234 / Q257 / Q310 / Q456 / Q615",
+      "category": "Wireless RF",
+      "question_en": "Which three channels are nonoverlapping in the 2.4 GHz band (US/DSSS) to avoid co-channel congestion?",
+      "question_zh": "在 2.4 GHz 頻段（美國標準/DSSS）中，哪三個頻道互不重疊以避免同頻干擾？",
+      "options": [
+        "A. Channels 1, 5, and 9",
+        "B. Channels 1, 6, and 11",
+        "C. Channels 2, 7, and 12",
+        "D. Channels 3, 8, and 13"
+      ],
+      "answer": 1,
+      "explanation_en": "In the 2.4 GHz band (US standard with DSSS), only Channels 1, 6, and 11 do not overlap. Adjacent APs must be assigned different nonoverlapping channels (non-contiguous frequency ranges) to prevent co-channel congestion and poor wireless performance.",
+      "explanation_zh": "在 2.4 GHz 頻段（美國標準）中，採用 DSSS 時僅有 Channel 1、6、11 三個頻道互不重疊。相鄰的 AP 必須分配不同的非重疊頻道（不連續的頻率範圍），若發生頻道重疊（Co-channel congestion），會導致嚴重的同頻干擾與效能低落。",
+      "keywords": [
+        "2.4 GHz",
+        "DSSS",
+        "Nonoverlapping Channels",
+        "1, 6, 11",
+        "Co-channel Congestion"
+      ]
+    },
+    {
+      "id": "L1-Q147",
+      "ref": "Q147 / Q662",
+      "category": "Wireless RF",
+      "question_en": "How many nonoverlapping 20 MHz channels are available in the 5 GHz band total, and how many without using DFS?",
+      "question_zh": "在 5 GHz 頻段中，最多支援幾個非重疊頻道？若不使用 DFS（20 MHz 頻寬）又有幾個可用？",
+      "options": [
+        "A. Up to 11 total; 3 without DFS",
+        "B. Up to 23 total; 9 without DFS",
+        "C. Up to 14 total; 6 without DFS",
+        "D. Up to 9 total; 23 without DFS"
+      ],
+      "answer": 1,
+      "explanation_en": "Compared to 2.4 GHz, the 5 GHz band offers higher capacity with up to 23 nonoverlapping channels. When using 20 MHz channel width without DFS (Dynamic Frequency Selection), 9 nonoverlapping channels are available.",
+      "explanation_zh": "相較於 2.4 GHz，5 GHz 頻段提供更高的網路容量，最多可支援達 23 個非重疊頻道。若在不使用 DFS（動態頻率選擇）的情況下採用 20 MHz 頻寬，則有 9 個非重疊頻道可用。",
+      "keywords": [
+        "5 GHz",
+        "23 nonoverlapping",
+        "DFS",
+        "20 MHz",
+        "9 nonoverlapping"
+      ]
+    },
+    {
+      "id": "L1-Q568",
+      "ref": "Q568",
+      "category": "Wireless RF",
+      "question_en": "Which RF term describes the weakening of a wireless signal as it travels over distance?",
+      "question_zh": "哪一個無線射頻（RF）術語描述訊號隨距離增加而減弱的現象？",
+      "options": [
+        "A. Reflection",
+        "B. Refraction",
+        "C. Attenuation",
+        "D. Absorption"
+      ],
+      "answer": 2,
+      "explanation_en": "Attenuation is the weakening of a signal as distance increases. Reflection occurs when a signal bounces off metal or walls. Refraction occurs when a signal bends through different media. Absorption occurs when a signal is soaked up by materials.",
+      "explanation_zh": "衰減（Attenuation）指訊號隨距離增加而減弱。反射（Reflection）是遇到金屬或牆壁反彈。折射（Refraction）是穿過不同介質產生偏折。吸收（Absorption）則是訊號被物質吸收。",
+      "keywords": [
+        "Attenuation",
+        "Reflection",
+        "Refraction",
+        "Absorption"
+      ]
+    },
+    {
+      "id": "L1-Q307",
+      "ref": "Q307 / Q347 / Q611",
+      "category": "Wireless RF",
+      "question_en": "On a Cisco WLC, if you want to restrict a 2.4 GHz WLAN so that ONLY high-speed (54 Mbps) clients can connect, which Radio Policy should be configured?",
+      "question_zh": "在 Cisco WLC 上限制「僅允許高速 2.4 GHz (54 Mbps) 客戶端連線」時，須將 Radio Policy 設為何者？",
+      "options": [
+        "A. 802.11a Only",
+        "B. 802.11b Only",
+        "C. 802.11g Only",
+        "D. 802.11ac Only"
+      ],
+      "answer": 2,
+      "explanation_en": "802.11g operates in the 2.4 GHz band at up to 54 Mbps, so setting the Radio Policy to 802.11g Only allows only high-speed 2.4 GHz clients. In contrast, 802.11b is limited to 11 Mbps and is prone to microwave interference, while 802.11a and 802.11ac operate strictly in 5 GHz.",
+      "explanation_zh": "802.11g 運作於 2.4 GHz、最高速率 54 Mbps，因此在 WLC 上須將 Radio Policy 設為 802.11g Only。相對地，802.11b 最高僅 11 Mbps 且易受微波爐等設備干擾，而 802.11a 與 802.11ac 僅運作於 5 GHz。",
+      "keywords": [
+        "802.11g Only",
+        "WLC Radio Policy",
+        "54 Mbps",
+        "802.11b",
+        "802.11a"
+      ]
+    },
+    {
+      "id": "L1-Q614",
+      "ref": "Q614",
+      "category": "Wireless RF",
+      "question_en": "Which IEEE 802.11 standard was the FIRST to support both 2.4 GHz and 5 GHz dual-band operation along with MIMO?",
+      "question_zh": "哪一個 IEEE 802.11 標準是第一個同時支援 2.4 GHz 與 5 GHz 雙頻運作及 MIMO 技術的標準？",
+      "options": [
+        "A. 802.11a",
+        "B. 802.11g",
+        "C. 802.11n",
+        "D. 802.11ac"
+      ],
+      "answer": 2,
+      "explanation_en": "802.11n was the first standard to support both 2.4 GHz and 5 GHz dual-band operation as well as MIMO, exceeding 100 Mbps (up to 600 Mbps). By contrast, 802.11ac operates strictly on 5 GHz and supports wider channel bonding and MU-MIMO at Gbps speeds.",
+      "explanation_zh": "802.11n 是第一個同時支援 2.4 GHz 與 5 GHz 雙頻運作及 MIMO 技術的標準，速率可超過 100 Mbps（最高 600 Mbps）。802.11ac 則僅運作於 5 GHz 頻段，支援更寬的頻道綁定與 MU-MIMO（達 Gbps 等級）。",
+      "keywords": [
+        "802.11n",
+        "Dual-band",
+        "MIMO",
+        "600 Mbps",
+        "802.11ac",
+        "MU-MIMO"
+      ]
     }
   ]
 }
