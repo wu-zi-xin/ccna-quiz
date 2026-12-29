@@ -11,17 +11,18 @@
     :root, [data-theme="dark"] {
       --bg: #0f172a;
       --card: #1e293b;
-      --card-sub: rgba(15, 23, 42, 0.58);
+      --card-sub: rgba(15, 23, 42, 0.6);
+      --code-bg: #0b1120;
       --text: #f8fafc;
       --text-sub: #cbd5e1;
       --muted: #94a3b8;
       --accent: #38bdf8;
-      --accent-soft: rgba(56, 189, 248, 0.15);
+      --accent-soft: rgba(56, 189, 248, 0.16);
       --ok: #22c55e;
-      --ok-soft: rgba(34, 197, 94, 0.16);
+      --ok-soft: rgba(34, 197, 94, 0.18);
       --ok-text: #dcfce7;
       --bad: #ef4444;
-      --bad-soft: rgba(239, 68, 68, 0.16);
+      --bad-soft: rgba(239, 68, 68, 0.18);
       --bad-text: #fee2e2;
       --warn: #f59e0b;
       --border: #334155;
@@ -34,6 +35,7 @@
       --bg: #f1f5f9;
       --card: #ffffff;
       --card-sub: #f8fafc;
+      --code-bg: #0f172a;
       --text: #0f172a;
       --text-sub: #334155;
       --muted: #64748b;
@@ -51,10 +53,7 @@
       --kw-text: #0369a1;
     }
 
-    * {
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 
     body {
       margin: 0;
@@ -66,10 +65,7 @@
       transition: background 0.2s, color 0.2s;
     }
 
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-    }
+    .container { max-width: 720px; margin: 0 auto; }
 
     header {
       display: flex;
@@ -80,20 +76,8 @@
       flex-wrap: wrap;
     }
 
-    h1 {
-      font-size: 1.2rem;
-      margin: 0;
-    }
-
-    .subtitle {
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    .header-actions {
-      display: flex;
-      gap: 8px;
-    }
+    h1 { font-size: 1.2rem; margin: 0; }
+    .subtitle { font-size: 0.82rem; color: var(--muted); }
 
     .toolbar {
       display: grid;
@@ -103,9 +87,7 @@
     }
 
     @media (min-width: 560px) {
-      .toolbar {
-        grid-template-columns: 1.7fr 1fr 1fr;
-      }
+      .toolbar { grid-template-columns: 1.7fr 1fr 1fr; }
     }
 
     select, button, .file-btn {
@@ -122,23 +104,10 @@
       text-align: center;
     }
 
-    button:active, .file-btn:active {
-      transform: scale(0.98);
-    }
-
-    button.primary {
-      background: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
-    }
-
-    button.ghost {
-      background: transparent;
-    }
-
-    .file-btn input {
-      display: none;
-    }
+    button:active, .file-btn:active { transform: scale(0.98); }
+    button.primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    button.ghost { background: transparent; }
+    .file-btn input { display: none; }
 
     .stats {
       display: grid;
@@ -155,16 +124,8 @@
       text-align: center;
     }
 
-    .stat-val {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--accent);
-    }
-
-    .stat-label {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
+    .stat-val { font-size: 1.25rem; font-weight: 700; color: var(--accent); }
+    .stat-label { font-size: 0.78rem; color: var(--muted); }
 
     .filter-row {
       display: flex;
@@ -184,11 +145,7 @@
       color: var(--muted);
     }
 
-    .chip.active {
-      background: var(--accent-soft);
-      border-color: var(--accent);
-      color: var(--accent);
-    }
+    .chip.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
 
     .card {
       background: var(--card);
@@ -209,10 +166,7 @@
       margin-bottom: 12px;
     }
 
-    .meta-actions {
-      display: flex;
-      gap: 6px;
-    }
+    .meta-actions { display: flex; gap: 6px; }
 
     .badge {
       display: inline-block;
@@ -224,22 +178,44 @@
       font-size: 0.78rem;
     }
 
-    .mini-btn {
-      padding: 5px 10px;
-      font-size: 0.82rem;
-      border-radius: 8px;
-    }
-
-    .mini-btn.saved {
+    .badge.multi {
+      background: rgba(245, 158, 11, 0.16);
       color: var(--warn);
-      border-color: var(--warn);
     }
 
-    .q-en {
-      font-size: 1.06rem;
-      font-weight: 600;
-      margin: 0 0 12px;
+    .mini-btn { padding: 5px 10px; font-size: 0.82rem; border-radius: 8px; }
+    .mini-btn.saved { color: var(--warn); border-color: var(--warn); }
+
+    .q-img-wrap {
+      margin: 12px 0;
+      text-align: center;
     }
+
+    .q-img {
+      max-width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      cursor: zoom-in;
+    }
+
+    .q-img-hint { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+
+    .q-code {
+      background: var(--code-bg);
+      color: #e2e8f0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      overflow-x: auto;
+      white-space: pre;
+      margin: 12px 0;
+    }
+
+    .q-en { font-size: 1.05rem; font-weight: 600; margin: 0 0 10px; }
 
     .q-zh {
       font-size: 0.94rem;
@@ -251,11 +227,7 @@
       margin-bottom: 14px;
     }
 
-    .options {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .options { display: flex; flex-direction: column; gap: 10px; }
 
     .opt-btn {
       text-align: left;
@@ -267,23 +239,19 @@
       align-items: flex-start;
     }
 
-    .opt-key {
-      min-width: 24px;
-      font-weight: 700;
-      color: var(--accent);
+    .opt-btn.selected {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--text);
     }
 
-    .opt-btn.correct {
-      background: var(--ok-soft);
-      border-color: var(--ok);
-      color: var(--ok-text);
-    }
+    .opt-key { min-width: 24px; font-weight: 700; color: var(--accent); }
 
-    .opt-btn.wrong {
-      background: var(--bad-soft);
-      border-color: var(--bad);
-      color: var(--bad-text);
-    }
+    .opt-btn.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok-text); }
+    .opt-btn.wrong { background: var(--bad-soft); border-color: var(--bad); color: var(--bad-text); }
+
+    .submit-row { margin-top: 12px; }
+    .submit-row button { width: 100%; }
 
     .explain-box {
       margin-top: 16px;
@@ -293,11 +261,7 @@
       border: 1px solid var(--border);
     }
 
-    .explain-title {
-      font-weight: 700;
-      margin-bottom: 8px;
-      font-size: 0.96rem;
-    }
+    .explain-title { font-weight: 700; margin-bottom: 8px; font-size: 0.96rem; }
 
     .explain-block {
       font-size: 0.93rem;
@@ -314,12 +278,7 @@
       margin-bottom: 2px;
     }
 
-    .keywords {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 10px;
-    }
+    .keywords { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 
     .kw {
       font-size: 0.78rem;
@@ -337,18 +296,23 @@
       margin-top: 14px;
     }
 
-    .empty {
-      text-align: center;
-      color: var(--muted);
-      padding: 36px 16px;
-    }
+    .empty { text-align: center; color: var(--muted); padding: 36px 16px; }
+    .footer-note { text-align: center; font-size: 0.78rem; color: var(--muted); margin-top: 18px; }
 
-    .footer-note {
-      text-align: center;
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: 18px;
+    /* 全螢幕圖片放大檢視 */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 999;
+      cursor: zoom-out;
     }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 100%; max-height: 92vh; border-radius: 8px; background: #fff; }
   </style>
 </head>
 <body>
@@ -356,11 +320,9 @@
     <header>
       <div>
         <h1>CCNA (200-301) 互動複習</h1>
-        <div class="subtitle">data/ 資料夾自動載入 · 中英雙語 · 離線自動存檔</div>
+        <div class="subtitle">支援單選 / 複選 / 拓撲圖放大 / CLI 排版 / 自動存檔</div>
       </div>
-      <div class="header-actions">
-        <button id="themeBtn" class="ghost mini-btn">☀️ 亮色</button>
-      </div>
+      <button id="themeBtn" class="ghost mini-btn">☀️ 亮色</button>
     </header>
 
     <div class="toolbar">
@@ -403,18 +365,22 @@
     </div>
   </div>
 
+  <div id="lightbox" class="lightbox">
+    <img id="lightboxImg" src="" alt="放大檢視" />
+  </div>
+
   <script>
-    const STORAGE_KEY = "ccna_study_pwa_v2";
+    const STORAGE_KEY = "ccna_study_pwa_v3";
 
     const defaultState = {
       theme: "dark",
-      showZh: false,      // 預設隱藏中文，可點擊每題「顯示中文」按鈕隨時開關
+      showZh: false,
       mode: "all",
       currentTopicId: "",
       currentIndex: 0,
-      customTopics: {},   // 使用者手動匯入的 JSON
-      answers: {},        // { [qId]: { selected, correct } }
-      bookmarks: {}       // { [qId]: true }
+      customTopics: {},
+      answers: {},   // { [qId]: { selected: number[], correct: boolean } }
+      bookmarks: {}
     };
 
     function loadState() {
@@ -428,7 +394,8 @@
     }
 
     let state = loadState();
-    let loadedTopics = {}; // 合併 data/ 抓到的 + 使用者手動匯入的
+    let loadedTopics = {};
+    let multiDraft = []; // 暫存當前複選題的勾選項目
 
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -436,11 +403,22 @@
 
     function applyTheme() {
       document.documentElement.setAttribute("data-theme", state.theme);
-      const btn = document.getElementById("themeBtn");
-      btn.textContent = state.theme === "dark" ? "☀️ 亮色" : "🌙 暗色";
+      document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️ 亮色" : "🌙 暗色";
     }
 
-    // 句點後自動換行格式化
+    // 相容單選數字 (1) 與陣列 ([1, 3])
+    function normalizeAnswer(ans) {
+      if (Array.isArray(ans)) return [...ans].map(Number).sort((a, b) => a - b);
+      return [Number(ans)];
+    }
+
+    function isSameArray(a, b) {
+      if (a.length !== b.length) return false;
+      const sa = [...a].sort((x, y) => x - y);
+      const sb = [...b].sort((x, y) => x - y);
+      return sa.every((v, i) => v === sb[i]);
+    }
+
     function formatSentences(text) {
       if (!text) return "";
       return text
@@ -449,7 +427,13 @@
         .trim();
     }
 
-    // 從 ./data/topics.json 自動載入主題清單與對應題庫
+    function escapeHtml(str) {
+      return (str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
     async function loadTopicsFromFolder() {
       try {
         const indexRes = await fetch("./data/topics.json?t=" + Date.now());
@@ -468,12 +452,10 @@
           }
         }
       } catch (e) {
-        console.warn("找不到 ./data/topics.json，將僅顯示已匯入的主題。", e);
+        console.warn("找不到 ./data/topics.json", e);
       }
 
-      // 合併手動匯入的主題
       loadedTopics = { ...loadedTopics, ...(state.customTopics || {}) };
-
       const ids = Object.keys(loadedTopics);
       if (ids.length > 0 && (!state.currentTopicId || !loadedTopics[state.currentTopicId])) {
         state.currentTopicId = ids[0];
@@ -532,7 +514,7 @@
       const list = getCurrentQuestions();
 
       if (list.length === 0) {
-        card.innerHTML = `<div class="empty">目前沒有符合條件的題目。<br><br>請確認 <code>data/topics.json</code> 是否已上傳，或點上方「匯入 JSON」。</div>`;
+        card.innerHTML = `<div class="empty">目前沒有符合條件的題目。</div>`;
         return;
       }
 
@@ -540,60 +522,89 @@
       if (state.currentIndex < 0) state.currentIndex = list.length - 1;
 
       const q = list[state.currentIndex];
+      const ansArr = normalizeAnswer(q.answer);
+      const isMulti = q.type === "multi" || ansArr.length > 1;
       const record = state.answers[q.id];
+      const recordSelected = record ? normalizeAnswer(record.selected) : [];
       const isBookmarked = !!state.bookmarks[q.id];
 
       const optionsHtml = q.options.map((opt, idx) => {
         let cls = "opt-btn";
         if (record) {
-          if (idx === q.answer) cls += " correct";
-          else if (idx === record.selected && !record.correct) cls += " wrong";
+          if (ansArr.includes(idx)) cls += " correct";
+          else if (recordSelected.includes(idx)) cls += " wrong";
+        } else if (isMulti && multiDraft.includes(idx)) {
+          cls += " selected";
         }
         const key = opt.slice(0, 2);
-        const text = opt.slice(2).trim();
+        const text = escapeHtml(opt.slice(2).trim());
         return `<button class="${cls}" data-opt="${idx}"><span class="opt-key">${key}</span><span>${text}</span></button>`;
       }).join("");
 
+      const answerLetters = ansArr.map(i => q.options[i].slice(0, 1)).join(", ");
       const expEn = formatSentences(q.explanation_en || q.explanation || "");
       const expZh = formatSentences(q.explanation_zh || "");
 
       const explainHtml = record ? `
         <div class="explain-box">
           <div class="explain-title" style="color:${record.correct ? 'var(--ok)' : 'var(--bad)'}">
-            ${record.correct ? "✅ 答對了！" : "❌ 答錯了"}（正解：${q.options[q.answer].slice(0, 1)}）
+            ${record.correct ? "✅ 答對了！" : "❌ 答錯了"}（正解：${answerLetters}）
           </div>
-          ${expEn ? `<div class="explain-label">EN 解析</div><div class="explain-block">${expEn}</div>` : ""}
-          ${expZh ? `<div class="explain-label">中文解析</div><div class="explain-block">${expZh}</div>` : ""}
+          ${expEn ? `<div class="explain-label">EN 解析</div><div class="explain-block">${escapeHtml(expEn)}</div>` : ""}
+          ${expZh ? `<div class="explain-label">中文解析</div><div class="explain-block">${escapeHtml(expZh)}</div>` : ""}
           <div class="keywords">
-            ${(q.keywords || []).map(k => `<span class="kw">${k}</span>`).join("")}
+            ${(q.keywords || []).map(k => `<span class="kw">${escapeHtml(k)}</span>`).join("")}
           </div>
+        </div>
+      ` : "";
+
+      const imageHtml = q.image ? `
+        <div class="q-img-wrap">
+          <img class="q-img" id="qImg" src="${q.image}" alt="題目附圖" onerror="this.parentElement.style.display='none'" />
+          <div class="q-img-hint">點擊圖片可放大檢視</div>
+        </div>
+      ` : "";
+
+      const codeHtml = q.code ? `<pre class="q-code">${escapeHtml(q.code)}</pre>` : "";
+
+      const submitBtnHtml = isMulti && !record ? `
+        <div class="submit-row">
+          <button id="submitMultiBtn" class="primary">送出答案（已選 ${multiDraft.length} / ${ansArr.length} 項）</button>
         </div>
       ` : "";
 
       card.innerHTML = `
         <div class="q-meta">
           <div>
-            <span class="badge">${q.category || "CCNA"}</span>
-            <span style="margin-left:6px;">${q.ref || q.id} · ${state.currentIndex + 1} / ${list.length}</span>
+            <span class="badge">${escapeHtml(q.category || "CCNA")}</span>
+            ${isMulti ? `<span class="badge multi" style="margin-left:4px;">複選 · 選 ${ansArr.length} 項</span>` : ""}
+            <span style="margin-left:6px;">${escapeHtml(q.ref || q.id)} · ${state.currentIndex + 1} / ${list.length}</span>
           </div>
           <div class="meta-actions">
-            <button class="mini-btn" id="toggleZhInlineBtn">
-              ${state.showZh ? "隱藏中文" : "顯示中文"}
-            </button>
-            <button class="mini-btn ${isBookmarked ? 'saved' : ''}" id="bmBtn">
-              ${isBookmarked ? "★ 已收藏" : "☆ 收藏"}
-            </button>
+            <button class="mini-btn" id="toggleZhInlineBtn">${state.showZh ? "隱藏中文" : "顯示中文"}</button>
+            <button class="mini-btn ${isBookmarked ? 'saved' : ''}" id="bmBtn">${isBookmarked ? "★ 已收藏" : "☆ 收藏"}</button>
           </div>
         </div>
-        <div class="q-en">${q.question_en}</div>
-        ${state.showZh && q.question_zh ? `<div class="q-zh">${q.question_zh}</div>` : ""}
+        <div class="q-en">${escapeHtml(q.question_en)}</div>
+        ${state.showZh && q.question_zh ? `<div class="q-zh">${escapeHtml(q.question_zh)}</div>` : ""}
+        ${imageHtml}
+        ${codeHtml}
         <div class="options">${optionsHtml}</div>
+        ${submitBtnHtml}
         ${explainHtml}
         <div class="nav-row">
           <button id="prevBtn">← 上一題</button>
           <button id="nextBtn" class="primary">下一題 →</button>
         </div>
       `;
+
+      const imgEl = document.getElementById("qImg");
+      if (imgEl) {
+        imgEl.addEventListener("click", () => {
+          document.getElementById("lightboxImg").src = imgEl.src;
+          document.getElementById("lightbox").classList.add("open");
+        });
+      }
 
       document.getElementById("toggleZhInlineBtn").addEventListener("click", () => {
         state.showZh = !state.showZh;
@@ -603,12 +614,39 @@
 
       card.querySelectorAll("[data-opt]").forEach(btn => {
         btn.addEventListener("click", () => {
-          const selected = Number(btn.dataset.opt);
-          state.answers[q.id] = { selected, correct: selected === q.answer };
+          if (record) return;
+          const idx = Number(btn.dataset.opt);
+          if (isMulti) {
+            if (multiDraft.includes(idx)) {
+              multiDraft = multiDraft.filter(v => v !== idx);
+            } else {
+              multiDraft.push(idx);
+            }
+            renderQuiz();
+          } else {
+            state.answers[q.id] = {
+              selected: [idx],
+              correct: isSameArray([idx], ansArr)
+            };
+            saveState();
+            renderQuiz();
+          }
+        });
+      });
+
+      const submitBtn = document.getElementById("submitMultiBtn");
+      if (submitBtn) {
+        submitBtn.addEventListener("click", () => {
+          if (multiDraft.length === 0) return;
+          state.answers[q.id] = {
+            selected: [...multiDraft],
+            correct: isSameArray(multiDraft, ansArr)
+          };
+          multiDraft = [];
           saveState();
           renderQuiz();
         });
-      });
+      }
 
       document.getElementById("bmBtn").addEventListener("click", () => {
         if (state.bookmarks[q.id]) delete state.bookmarks[q.id];
@@ -618,17 +656,23 @@
       });
 
       document.getElementById("prevBtn").addEventListener("click", () => {
+        multiDraft = [];
         state.currentIndex--;
         saveState();
         renderQuiz();
       });
 
       document.getElementById("nextBtn").addEventListener("click", () => {
+        multiDraft = [];
         state.currentIndex++;
         saveState();
         renderQuiz();
       });
     }
+
+    document.getElementById("lightbox").addEventListener("click", () => {
+      document.getElementById("lightbox").classList.remove("open");
+    });
 
     document.getElementById("themeBtn").addEventListener("click", () => {
       state.theme = state.theme === "dark" ? "light" : "dark";
@@ -639,6 +683,7 @@
     document.getElementById("topicSelect").addEventListener("change", (e) => {
       state.currentTopicId = e.target.value;
       state.currentIndex = 0;
+      multiDraft = [];
       saveState();
       renderQuiz();
     });
@@ -649,6 +694,7 @@
         chip.classList.add("active");
         state.mode = chip.dataset.mode;
         state.currentIndex = 0;
+        multiDraft = [];
         saveState();
         renderQuiz();
       });
@@ -668,6 +714,7 @@
         loadedTopics[id] = data;
         state.currentTopicId = id;
         state.currentIndex = 0;
+        multiDraft = [];
         saveState();
         renderTopics();
         renderQuiz();
@@ -682,6 +729,7 @@
       const topic = loadedTopics[state.currentTopicId];
       if (topic) topic.questions.forEach(q => delete state.answers[q.id]);
       state.currentIndex = 0;
+      multiDraft = [];
       saveState();
       renderQuiz();
     });
