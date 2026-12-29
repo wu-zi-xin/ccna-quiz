@@ -1,3 +1,4 @@
 [
-  { "id": "layer1_physical", "file": "layer1.json" }
+  { "id": "layer1_physical", "file": "layer1.json" },
+  { "id": "layer2_datalink", "file": "layer2.json" }
 ]
