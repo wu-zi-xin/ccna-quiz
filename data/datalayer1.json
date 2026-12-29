@@ -1,0 +1,24 @@
+{
+  "id": "layer1_physical",
+  "title": "Layer 1 實體層 (Physical Layer)",
+  "source": "CCNA (200-301) V1.1 整理講義",
+  "questions": [
+    {
+      "id": "L1-Q600",
+      "ref": "Q600",
+      "category": "Copper & Cabling",
+      "question_en": "Which advantage does STP cabling provide compared to UTP cabling?",
+      "question_zh": "與 UTP（非屏蔽雙絞線）相比，STP（屏蔽雙絞線）提供什麼優勢？",
+      "options": [
+        "A. Lower cost and easier installation",
+        "B. Protection against electromagnetic interference (EMI) and crosstalk",
+        "C. Longer maximum cable distance beyond 100 meters",
+        "D. Uses light pulses instead of electrical signals"
+      ],
+      "answer": 1,
+      "explanation_en": "STP (Shielded Twisted Pair) has a metallic shielding layer that protects against EMI and crosstalk. UTP is cheaper and easier to install but lacks that level of EMI protection.",
+      "explanation_zh": "STP（屏蔽雙絞線）具有金屬屏蔽層，能有效防止電磁干擾（EMI）與串擾（Crosstalk）。UTP 雖然成本較低且較易佈線，但缺乏同等級的電磁干擾防護。",
+      "keywords": ["STP", "UTP", "EMI", "Crosstalk", "Metallic Shielding"]
+    }
+  ]
+}

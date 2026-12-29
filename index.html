@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
@@ -8,21 +8,47 @@
   <meta name="apple-mobile-web-app-title" content="CCNA 刷題" />
   <title>CCNA (200-301) 互動複習工具</title>
   <style>
-    :root {
+    :root, [data-theme="dark"] {
       --bg: #0f172a;
       --card: #1e293b;
-      --card-hover: #273549;
+      --card-sub: rgba(15, 23, 42, 0.58);
       --text: #f8fafc;
+      --text-sub: #cbd5e1;
       --muted: #94a3b8;
       --accent: #38bdf8;
       --accent-soft: rgba(56, 189, 248, 0.15);
       --ok: #22c55e;
       --ok-soft: rgba(34, 197, 94, 0.16);
+      --ok-text: #dcfce7;
       --bad: #ef4444;
       --bad-soft: rgba(239, 68, 68, 0.16);
+      --bad-text: #fee2e2;
       --warn: #f59e0b;
       --border: #334155;
+      --kw-bg: #0f172a;
+      --kw-text: #7dd3fc;
       --radius: 14px;
+    }
+
+    [data-theme="light"] {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --card-sub: #f8fafc;
+      --text: #0f172a;
+      --text-sub: #334155;
+      --muted: #64748b;
+      --accent: #0284c7;
+      --accent-soft: rgba(2, 132, 199, 0.12);
+      --ok: #16a34a;
+      --ok-soft: rgba(22, 163, 74, 0.12);
+      --ok-text: #14532d;
+      --bad: #dc2626;
+      --bad-soft: rgba(220, 38, 38, 0.1);
+      --bad-text: #7f1d1d;
+      --warn: #d97706;
+      --border: #cbd5e1;
+      --kw-bg: #e0f2fe;
+      --kw-text: #0369a1;
     }
 
     * {
@@ -35,8 +61,9 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.55;
+      line-height: 1.6;
       padding: calc(16px + env(safe-area-inset-top)) 16px calc(36px + env(safe-area-inset-bottom));
+      transition: background 0.2s, color 0.2s;
     }
 
     .container {
@@ -48,33 +75,36 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 16px;
+      gap: 10px;
+      margin-bottom: 14px;
       flex-wrap: wrap;
     }
 
     h1 {
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       margin: 0;
-      letter-spacing: 0.3px;
     }
 
     .subtitle {
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--muted);
-      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 8px;
     }
 
     .toolbar {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     @media (min-width: 560px) {
       .toolbar {
-        grid-template-columns: 1.6fr 1fr 1fr;
+        grid-template-columns: 1.7fr 1fr 1fr;
       }
     }
 
@@ -84,8 +114,8 @@
       background: var(--card);
       color: var(--text);
       border-radius: 12px;
-      padding: 11px 14px;
-      font-size: 0.95rem;
+      padding: 10px 13px;
+      font-size: 0.92rem;
       font-weight: 600;
       cursor: pointer;
       transition: background 0.15s, border-color 0.15s, transform 0.08s;
@@ -98,7 +128,7 @@
 
     button.primary {
       background: var(--accent);
-      color: #0f172a;
+      color: #ffffff;
       border-color: var(--accent);
     }
 
@@ -114,19 +144,19 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .stat-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 12px;
+      padding: 11px;
       text-align: center;
     }
 
     .stat-val {
-      font-size: 1.3rem;
+      font-size: 1.25rem;
       font-weight: 700;
       color: var(--accent);
     }
@@ -134,7 +164,6 @@
     .stat-label {
       font-size: 0.78rem;
       color: var(--muted);
-      margin-top: 2px;
     }
 
     .filter-row {
@@ -142,12 +171,12 @@
       gap: 8px;
       overflow-x: auto;
       padding-bottom: 8px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .chip {
       white-space: nowrap;
-      padding: 8px 14px;
+      padding: 7px 14px;
       border-radius: 999px;
       font-size: 0.85rem;
       border: 1px solid var(--border);
@@ -174,9 +203,15 @@
       justify-content: space-between;
       align-items: center;
       gap: 8px;
+      flex-wrap: wrap;
       font-size: 0.82rem;
       color: var(--muted);
       margin-bottom: 12px;
+    }
+
+    .meta-actions {
+      display: flex;
+      gap: 6px;
     }
 
     .badge {
@@ -189,29 +224,29 @@
       font-size: 0.78rem;
     }
 
-    .bookmark-btn {
+    .mini-btn {
       padding: 5px 10px;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       border-radius: 8px;
     }
 
-    .bookmark-btn.saved {
+    .mini-btn.saved {
       color: var(--warn);
       border-color: var(--warn);
     }
 
     .q-en {
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       font-weight: 600;
-      margin: 0 0 10px;
+      margin: 0 0 12px;
     }
 
     .q-zh {
       font-size: 0.94rem;
-      color: #cbd5e1;
-      background: rgba(15, 23, 42, 0.55);
+      color: var(--text-sub);
+      background: var(--card-sub);
       border-left: 3px solid var(--accent);
-      padding: 8px 12px;
+      padding: 9px 12px;
       border-radius: 6px;
       margin-bottom: 14px;
     }
@@ -224,7 +259,7 @@
 
     .opt-btn {
       text-align: left;
-      padding: 13px 14px;
+      padding: 12px 14px;
       line-height: 1.45;
       font-weight: 500;
       display: flex;
@@ -241,27 +276,42 @@
     .opt-btn.correct {
       background: var(--ok-soft);
       border-color: var(--ok);
-      color: #dcfce7;
+      color: var(--ok-text);
     }
 
     .opt-btn.wrong {
       background: var(--bad-soft);
       border-color: var(--bad);
-      color: #fee2e2;
+      color: var(--bad-text);
     }
 
     .explain-box {
       margin-top: 16px;
       padding: 14px;
       border-radius: 12px;
-      background: rgba(15, 23, 42, 0.65);
+      background: var(--card-sub);
       border: 1px solid var(--border);
     }
 
     .explain-title {
       font-weight: 700;
-      margin-bottom: 6px;
-      font-size: 0.95rem;
+      margin-bottom: 8px;
+      font-size: 0.96rem;
+    }
+
+    .explain-block {
+      font-size: 0.93rem;
+      color: var(--text-sub);
+      white-space: pre-line;
+      margin-bottom: 10px;
+    }
+
+    .explain-label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 2px;
     }
 
     .keywords {
@@ -275,9 +325,9 @@
       font-size: 0.78rem;
       padding: 3px 8px;
       border-radius: 6px;
-      background: #0f172a;
+      background: var(--kw-bg);
       border: 1px solid var(--border);
-      color: #7dd3fc;
+      color: var(--kw-text);
     }
 
     .nav-row {
@@ -285,10 +335,6 @@
       grid-template-columns: 1fr 1fr;
       gap: 10px;
       margin-top: 14px;
-    }
-
-    .hidden {
-      display: none !important;
     }
 
     .empty {
@@ -310,9 +356,11 @@
     <header>
       <div>
         <h1>CCNA (200-301) 互動複習</h1>
-        <div class="subtitle">支援 JSON 擴充 · 離線自動存檔 · 雙語專有名詞</div>
+        <div class="subtitle">data/ 資料夾自動載入 · 中英雙語 · 離線自動存檔</div>
       </div>
-      <button id="toggleZhBtn" class="ghost" style="padding:8px 12px;font-size:0.85rem;">隱藏中文題意</button>
+      <div class="header-actions">
+        <button id="themeBtn" class="ghost mini-btn">☀️ 亮色</button>
+      </div>
     </header>
 
     <div class="toolbar">
@@ -346,429 +394,106 @@
       <button class="chip" data-mode="unanswered">未作答</button>
     </div>
 
-    <div id="quizCard" class="card"></div>
+    <div id="quizCard" class="card">
+      <div class="empty">載入題庫中...</div>
+    </div>
 
     <div class="footer-note">
-      提示：在 iPhone Safari 點擊「分享」→「加入主畫面」，可獲得近似 App 的全螢幕體驗。所有紀錄皆自動儲存於此裝置。
+      提示：iPhone Safari 點「分享」→「加入主畫面」即可全螢幕使用。所有作答紀錄與主題設定皆自動保存。
     </div>
   </div>
 
   <script>
-    const STORAGE_KEY = "ccna_study_pwa_v1";
-
-    // 內建 Layer 1 預設題庫（也可透過同目錄 layer1.json 或匯入新 JSON 擴充）
-    const BUILTIN_TOPICS = {
-      "layer1_physical": {
-        "title": "Layer 1 實體層 (Physical Layer)",
-        "source": "CCNA (200-301) V1.1 整理講義 (675題掃描)",
-        "questions": [
-          {
-            "id": "L1-Q600",
-            "ref": "Q600",
-            "category": "Copper & Cabling",
-            "question_en": "Which advantage does STP cabling provide compared to UTP cabling?",
-            "question_zh": "與 UTP（非屏蔽雙絞線）相比，STP（屏蔽雙絞線）提供什麼優勢？",
-            "options": [
-              "A. Lower cost and easier installation",
-              "B. Protection against electromagnetic interference (EMI) and crosstalk",
-              "C. Longer maximum cable distance beyond 100 meters",
-              "D. Uses light pulses instead of electrical signals"
-            ],
-            "answer": 1,
-            "explanation": "STP (Shielded Twisted Pair) has a metallic shielding layer that protects against EMI (電磁干擾) and crosstalk (串擾). UTP is cheaper and easier to install but lacks that level of EMI protection.",
-            "keywords": ["STP", "UTP", "EMI", "Crosstalk", "Metallic Shielding"]
-          },
-          {
-            "id": "L1-Q339",
-            "ref": "Q339",
-            "category": "Copper & Cabling",
-            "question_en": "Which two characteristics are shared by both Cat 5e and Cat 6a Ethernet cables?",
-            "question_zh": "Cat 5e 與 Cat 6a 乙太網路線有哪兩個共同特性？",
-            "options": [
-              "A. Maximum distance of 100 meters and at least 1 Gbps speed",
-              "B. Maximum distance of 500 meters and 10 Gbps speed",
-              "C. Uses fiber core with 9-micron diameter",
-              "D. Requires laser transceivers to operate"
-            ],
-            "answer": 0,
-            "explanation": "Both Cat 5e and Cat 6a support a maximum length of 100 meters and at least 1 Gbps bandwidth (Cat 6a further supports up to 10 Gbps / 500 MHz).",
-            "keywords": ["Cat 5e", "Cat 6a", "100 meters", "1 Gbps", "10 Gbps"]
-          },
-          {
-            "id": "L1-Q599",
-            "ref": "Q599",
-            "category": "Copper & Cabling",
-            "question_en": "When connecting two similar devices (e.g., Switch to Switch or Router to Router) without Auto MDI-X, which cable and pinout mapping must be used?",
-            "question_zh": "當連接兩台同類型設備且不支援 Auto MDI-X 時，必須使用哪種線材與腳位對應？",
-            "options": [
-              "A. Straight-through cable; Pin 1 to Pin 1, Pin 2 to Pin 2",
-              "B. Crossover cable; Pin 1 to Pin 3, Pin 2 to Pin 6",
-              "C. Rollover cable; Pin 1 to Pin 8",
-              "D. Fiber optic patch cord with RJ-45 connectors"
-            ],
-            "answer": 1,
-            "explanation": "Without Auto MDI-X, connecting similar devices requires a Crossover cable, swapping transmit and receive pairs (Pin 1 to Pin 3, Pin 2 to Pin 6).",
-            "keywords": ["Crossover Cable", "Straight-through", "Auto MDI-X", "Pinout"]
-          },
-          {
-            "id": "L1-Q423",
-            "ref": "Q423",
-            "category": "Copper & Cabling",
-            "question_en": "What do 1000BASE-T and 1000BASE-LX have in common?",
-            "question_zh": "1000BASE-T 與 1000BASE-LX 的共同點是什麼？",
-            "options": [
-              "A. Both use RJ-45 copper cabling",
-              "B. Both use single-mode optical fiber",
-              "C. Both use the same Layer 2 Ethernet header and trailer format",
-              "D. Both require PoE to transmit data"
-            ],
-            "answer": 2,
-            "explanation": "Although their physical media differ (1000BASE-T uses copper RJ-45; 1000BASE-LX uses optical fiber), both are Ethernet standards and share the same Layer 2 frame header and trailer format.",
-            "keywords": ["1000BASE-T", "1000BASE-LX", "Layer 2 Header/Trailer", "Ethernet"]
-          },
-          {
-            "id": "L1-Q77",
-            "ref": "Q77",
-            "category": "Optical Fiber & SFP",
-            "question_en": "How does optical fiber transmit data inside the cable?",
-            "question_zh": "光纖在線纜內部是如何傳輸資料的？",
-            "options": [
-              "A. Through the cladding using electrical pulses",
-              "B. Through the glass core using light pulses reflected by the cladding",
-              "C. Through copper shielding using RF waves",
-              "D. Using BNC or RJ-45 connectors for reflection"
-            ],
-            "answer": 1,
-            "explanation": "Optical fiber transmits data as light pulses through the inner Glass Core. The outer Cladding causes total internal reflection so data does not travel through the cladding.",
-            "keywords": ["Glass Core", "Cladding", "Light Pulses", "Total Internal Reflection"]
-          },
-          {
-            "id": "L1-Q315",
-            "ref": "Q315 / Q570 / Q665",
-            "category": "Optical Fiber & SFP",
-            "question_en": "Which description accurately matches Single-Mode Fiber (SMF)?",
-            "question_zh": "以下哪一項描述正確符合單模光纖（SMF）？",
-            "options": [
-              "A. 50/62.5 micron core, LED/VCSEL light source, aqua/orange jacket",
-              "B. 9 micron core, laser light source, long-distance transmission (e.g., 1000BASE-LX, 10GBASE-LR)",
-              "C. Multiple light paths bouncing at different angles for short data center runs",
-              "D. Standard OM3/OM4 cable using 10GBASE-SR"
-            ],
-            "answer": 1,
-            "explanation": "SMF has a narrow 9-micron core, uses a precise Laser light source, allows a single light path for minimal dispersion, and is used for long distances (OS1/OS2, 1000BASE-LX, 10GBASE-LR, typically yellow jacket).",
-            "keywords": ["Single-Mode Fiber (SMF)", "9 microns", "Laser", "10GBASE-LR", "OS1/OS2"]
-          },
-          {
-            "id": "L1-Q583",
-            "ref": "Q583 / Q669",
-            "category": "Optical Fiber & SFP",
-            "question_en": "Which description accurately matches Multi-Mode Fiber (MMF)?",
-            "question_zh": "以下哪一項描述正確符合多模光纖（MMF）？",
-            "options": [
-              "A. 9 micron core, laser source, yellow jacket",
-              "B. 50 or 62.5 micron core, LED/VCSEL source, short-distance transmission (e.g., OM3/OM4, 10GBASE-SR)",
-              "C. Supports tens of kilometers without dispersion",
-              "D. Uses copper twisted pairs internally"
-            ],
-            "answer": 1,
-            "explanation": "MMF has a wider core (50 µm for OM3/OM4 or 62.5 µm), uses lower-cost LED or VCSEL light sources, allows multiple light paths, and suits short intra-building/data center distances (1000BASE-SX, 10GBASE-SR).",
-            "keywords": ["Multi-Mode Fiber (MMF)", "50 microns", "LED/VCSEL", "OM3/OM4", "10GBASE-SR"]
-          },
-          {
-            "id": "L1-Q238",
-            "ref": "Q238",
-            "category": "Optical Fiber & SFP",
-            "question_en": "What feature is shared by both copper and fiber SFP transceiver modules?",
-            "question_zh": "銅纜與光纖 SFP 收發器模組的共同功能是什麼？",
-            "options": [
-              "A. Both are hot-swappable without interrupting device operation",
-              "B. Both can transmit signals up to 10 km",
-              "C. Both require single-mode patch cables",
-              "D. Both permanently solder onto the switch motherboard"
-            ],
-            "answer": 0,
-            "explanation": "Both copper and fiber SFP transceiver modules are hot-swappable (熱插拔), allowing replacement without powering down the device and minimizing service disruption.",
-            "keywords": ["SFP Transceiver", "Hot-swappable", "Minimal Downtime"]
-          },
-          {
-            "id": "L1-Q5",
-            "ref": "Q5 / Q195",
-            "category": "Troubleshooting",
-            "question_en": "The output of 'show interfaces' displays an increasing number of Late Collisions. What are the two most likely causes?",
-            "question_zh": "show interfaces 輸出顯示 Late Collisions（晚期碰撞）計數增加，最可能的兩個原因是什麼？",
-            "options": [
-              "A. Cable length exceeds specification (>100m) or a duplex mismatch (half-duplex on one side)",
-              "B. Incorrect VLAN ID or missing default gateway",
-              "C. Speed mismatch or administratively shutdown interface",
-              "D. PoE power budget exceeded"
-            ],
-            "answer": 0,
-            "explanation": "A Late Collision occurs after the first 64 bytes of a frame have been transmitted. Main causes: (1) UTP cable exceeds 100 meters, (2) one end is configured as half-duplex causing a duplex mismatch.",
-            "keywords": ["Late Collisions", "64 Bytes", "Cable Length", "Half-Duplex", "Duplex Mismatch"]
-          },
-          {
-            "id": "L1-Q148",
-            "ref": "Q148 / Q636",
-            "category": "Troubleshooting",
-            "question_en": "Two switches are connected with a known-good cable, yet the interface status shows 'down/down' (not administratively down). What is a common cause?",
-            "question_zh": "兩台交換器以正常線材相連，但介面顯示 down/down（非 administrativley down），常見原因是什麼？",
-            "options": [
-              "A. Speed mismatch (e.g., 100 Mbps forced on one side, 1000 Mbps on the other) or error-disabled state",
-              "B. Duplex mismatch only",
-              "C. Wrong native VLAN",
-              "D. DNS server unreachable"
-            ],
-            "answer": 0,
-            "explanation": "When connected with good cabling and showing down/down, common Layer 1 causes include a Speed Mismatch or the port entering an error-disabled state.",
-            "keywords": ["down/down", "Speed Mismatch", "error-disabled"]
-          },
-          {
-            "id": "L1-Q478",
-            "ref": "Q478 / Q485",
-            "category": "Troubleshooting",
-            "question_en": "An interface shows 'up/up', but file transfers are extremely slow with frequent collisions and retransmissions. What is the most likely issue?",
-            "question_zh": "介面顯示 up/up，但檔案傳輸極慢且伴隨大量碰撞與重傳，最可能的原因是什麼？",
-            "options": [
-              "A. Duplex mismatch (one side Full-Duplex, the other Half-Duplex)",
-              "B. Cable is unplugged",
-              "C. Shutdown command was applied",
-              "D. Missing SFP module"
-            ],
-            "answer": 0,
-            "explanation": "An up/up link with severely degraded throughput and collisions typically indicates Duplex Incompatibility / Mismatch.",
-            "keywords": ["up/up", "Duplex Mismatch", "Full-Duplex", "Half-Duplex"]
-          },
-          {
-            "id": "L1-Q55",
-            "ref": "Q55",
-            "category": "Troubleshooting",
-            "question_en": "When a received frame fails the Frame Check Sequence (FCS) check, which two interface counters increment?",
-            "question_zh": "當交換器收到的訊框未通過 FCS 校驗時，會同時增加哪兩個介面計數器？",
-            "options": [
-              "A. Output Errors and Drops",
-              "B. Input Errors and CRC",
-              "C. Runts and Giants",
-              "D. Collisions and Late Collisions"
-            ],
-            "answer": 1,
-            "explanation": "Failed FCS (cyclic redundancy check) increments both Input Errors and CRC counters on the receiving interface.",
-            "keywords": ["FCS", "CRC", "Input Errors"]
-          },
-          {
-            "id": "L1-Q320",
-            "ref": "Q320 / Q492 / Q496",
-            "category": "Troubleshooting",
-            "question_en": "A new single-mode fiber link experiences intermittent disconnects. If NO interface errors (CRC/Input errors) are increasing, what is the most likely cause?",
-            "question_zh": "單模光纖新線路間歇性斷線，若介面沒有 CRC/Input errors 錯誤計數增加，最可能的原因是什麼？",
-            "options": [
-              "A. Dirty or faulty fiber connector",
-              "B. Incorrect SFP transceiver media type (e.g., mixing SMF and MMF SFPs)",
-              "C. Spanning-Tree blocking the port",
-              "D. Half-duplex configured on the fiber link"
-            ],
-            "answer": 1,
-            "explanation": "Intermittent drops WITH increasing CRC/Input errors point to a faulty/dirty cable connection. Intermittent drops WITHOUT error counters point to an incorrect SFP transceiver media type.",
-            "keywords": ["Intermittent Disconnects", "Incorrect SFP", "Faulty Cable Connection"]
-          },
-          {
-            "id": "L1-Q507",
-            "ref": "Q507 / Q660",
-            "category": "PoE & WAN",
-            "question_en": "How does PoE Static mode differ from PoE Auto mode on a Cisco switch?",
-            "question_zh": "Cisco 交換器上的 PoE Static 模式與 Auto 模式有何不同？",
-            "options": [
-              "A. Static mode pre-allocates and guarantees maximum rated power once a PD is detected",
-              "B. Static mode does not detect whether a device is a PD",
-              "C. Auto mode permanently disables CDP negotiation",
-              "D. Static mode only works over optical fiber"
-            ],
-            "answer": 0,
-            "explanation": "Both modes detect a Powered Device (PD). Auto allocates power dynamically; Static reserves and guarantees maximum rated power to ensure critical devices (like APs) stay powered.",
-            "keywords": ["PoE", "Static Mode", "Auto Mode", "Powered Device (PD)"]
-          },
-          {
-            "id": "L1-Q82",
-            "ref": "Q82",
-            "category": "PoE & WAN",
-            "question_en": "What happens when a PD's actual power consumption exceeds the configured maximum on a port with Power Classification Override enabled?",
-            "question_zh": "啟用 Power Classification Override 的交換器埠，當受電設備實際耗電超過上限時會發生什麼事？",
-            "options": [
-              "A. The port reduces speed to 10 Mbps",
-              "B. The port is immediately shut down and placed in err-disabled state",
-              "C. The switch reboots automatically",
-              "D. The port switches to Static mode"
-            ],
-            "answer": 1,
-            "explanation": "With Power Classification Override enabled, exceeding the configured max wattage causes the switch to shut down the port and put it into err-disabled state.",
-            "keywords": ["Power Classification Override", "err-disabled", "PoE"]
-          },
-          {
-            "id": "L1-Q327",
-            "ref": "Q327",
-            "category": "PoE & WAN",
-            "question_en": "Which protocol can a Cisco Access Point use to negotiate its required PoE wattage with a switch?",
-            "question_zh": "Cisco 無線基地台（AP）可透過哪個協定與交換器協商所需的 PoE 瓦數？",
-            "options": [
-              "A. CDP (Cisco Discovery Protocol)",
-              "B. ARP",
-              "C. ICMP",
-              "D. SNMP"
-            ],
-            "answer": 0,
-            "explanation": "Cisco APs can use CDP (Cisco Discovery Protocol) to communicate with a Cisco switch and request the exact PoE wattage needed.",
-            "keywords": ["CDP", "PoE Negotiation", "Access Point"]
-          },
-          {
-            "id": "L1-Q269",
-            "ref": "Q269",
-            "category": "PoE & WAN",
-            "question_en": "What is the maximum bandwidth of a standard T1 leased line?",
-            "question_zh": "傳統實體 WAN 專線 T1 的最大傳輸頻寬是多少？",
-            "options": [
-              "A. 1.544 Mbps",
-              "B. 2.048 Mbps",
-              "C. 10 Mbps",
-              "D. 1.024 Mbps"
-            ],
-            "answer": 0,
-            "explanation": "T1 (North America/Taiwan) has a max bandwidth of 1.544 Mbps. (E1 in Europe is 2.048 Mbps.)",
-            "keywords": ["T1", "1.544 Mbps", "E1", "2.048 Mbps", "WAN"]
-          },
-          {
-            "id": "L1-Q47",
-            "ref": "Q47 / Q197 / Q234 / Q456",
-            "category": "Wireless RF",
-            "question_en": "Which three channels are nonoverlapping in the 2.4 GHz band (US/DSSS) to avoid co-channel congestion?",
-            "question_zh": "在 2.4 GHz 頻段（美國標準/DSSS）中，哪三個頻道互不重疊以避免同頻干擾？",
-            "options": [
-              "A. Channels 1, 5, and 9",
-              "B. Channels 1, 6, and 11",
-              "C. Channels 2, 7, and 12",
-              "D. Channels 3, 8, and 13"
-            ],
-            "answer": 1,
-            "explanation": "Only Channels 1, 6, and 11 are nonoverlapping in the 2.4 GHz band (requiring non-contiguous frequency ranges). Overlapping channels cause co-channel congestion.",
-            "keywords": ["2.4 GHz", "Nonoverlapping Channels", "1, 6, 11", "Co-channel Congestion"]
-          },
-          {
-            "id": "L1-Q147",
-            "ref": "Q147 / Q662",
-            "category": "Wireless RF",
-            "question_en": "How many nonoverlapping 20 MHz channels are available in the 5 GHz band without using DFS (Dynamic Frequency Selection)?",
-            "question_zh": "在 5 GHz 頻段中，不使用 DFS（動態頻率選擇）並採用 20 MHz 頻寬時，有幾個非重疊頻道可用？",
-            "options": [
-              "A. 3",
-              "B. 9",
-              "C. 23",
-              "D. 11"
-            ],
-            "answer": 1,
-            "explanation": "The 5 GHz band supports up to 23 nonoverlapping channels total, or 9 nonoverlapping 20 MHz channels when DFS is NOT used.",
-            "keywords": ["5 GHz", "DFS", "20 MHz", "9 nonoverlapping", "23 total"]
-          },
-          {
-            "id": "L1-Q568",
-            "ref": "Q568",
-            "category": "Wireless RF",
-            "question_en": "Which RF term describes the weakening of a wireless signal as it travels over distance?",
-            "question_zh": "哪個無線射頻（RF）術語描述訊號隨距離增加而減弱的現象？",
-            "options": [
-              "A. Reflection",
-              "B. Refraction",
-              "C. Attenuation",
-              "D. Absorption"
-            ],
-            "answer": 2,
-            "explanation": "Attenuation = signal weakening over distance; Reflection = bouncing off metal/walls; Refraction = bending through different media; Absorption = signal soaked up by materials.",
-            "keywords": ["Attenuation", "Reflection", "Refraction", "Absorption"]
-          },
-          {
-            "id": "L1-Q307",
-            "ref": "Q307 / Q347 / Q611 / Q614",
-            "category": "Wireless RF",
-            "question_en": "On a Cisco WLC, if you want to restrict a 2.4 GHz WLAN so that ONLY high-speed 54 Mbps clients can connect, which Radio Policy should you select?",
-            "question_zh": "在 Cisco WLC 上限制僅允許高速 2.4 GHz (54 Mbps) 客戶端連線時，須將 Radio Policy 設為何者？",
-            "options": [
-              "A. 802.11a Only",
-              "B. 802.11b Only",
-              "C. 802.11g Only",
-              "D. 802.11ac Only"
-            ],
-            "answer": 2,
-            "explanation": "802.11g operates in 2.4 GHz at up to 54 Mbps (802.11b is only 11 Mbps; 802.11a and 802.11ac are 5 GHz only).",
-            "keywords": ["802.11g Only", "WLC Radio Policy", "54 Mbps", "2.4 GHz"]
-          },
-          {
-            "id": "L1-Q614",
-            "ref": "Q614",
-            "category": "Wireless RF",
-            "question_en": "Which IEEE 802.11 standard was the FIRST to operate in both 2.4 GHz and 5 GHz bands with MIMO support?",
-            "question_zh": "哪一個 IEEE 802.11 標準是第一個同時支援 2.4 GHz 與 5 GHz 雙頻及 MIMO 技術的？",
-            "options": [
-              "A. 802.11a",
-              "B. 802.11g",
-              "C. 802.11n",
-              "D. 802.11ac"
-            ],
-            "answer": 2,
-            "explanation": "802.11n was the first dual-band (2.4 GHz & 5 GHz) standard with MIMO, exceeding 100 Mbps (up to 600 Mbps). 802.11ac is 5 GHz only with MU-MIMO.",
-            "keywords": ["802.11n", "Dual-band", "MIMO", "802.11ac"]
-          }
-        ]
-      }
-    };
+    const STORAGE_KEY = "ccna_study_pwa_v2";
 
     const defaultState = {
-      topics: BUILTIN_TOPICS,
-      currentTopicId: "layer1_physical",
-      showZh: true,
+      theme: "dark",
+      showZh: false,      // 預設隱藏中文，可點擊每題「顯示中文」按鈕隨時開關
       mode: "all",
+      currentTopicId: "",
       currentIndex: 0,
-      answers: {},   // { [qId]: { selected: number, correct: boolean } }
-      bookmarks: {}  // { [qId]: true }
+      customTopics: {},   // 使用者手動匯入的 JSON
+      answers: {},        // { [qId]: { selected, correct } }
+      bookmarks: {}       // { [qId]: true }
     };
 
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (!raw) return structuredClone(defaultState);
-        const parsed = JSON.parse(raw);
-        return {
-          ...structuredClone(defaultState),
-          ...parsed,
-          topics: { ...BUILTIN_TOPICS, ...(parsed.topics || {}) }
-        };
-      } catch (e) {
+        return { ...structuredClone(defaultState), ...JSON.parse(raw) };
+      } catch {
         return structuredClone(defaultState);
       }
     }
 
     let state = loadState();
+    let loadedTopics = {}; // 合併 data/ 抓到的 + 使用者手動匯入的
 
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
     }
 
-    function getCurrentQuestions() {
-      const topic = state.topics[state.currentTopicId];
-      if (!topic) return [];
-      const all = topic.questions || [];
-      if (state.mode === "wrong") {
-        return all.filter(q => state.answers[q.id] && !state.answers[q.id].correct);
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      const btn = document.getElementById("themeBtn");
+      btn.textContent = state.theme === "dark" ? "☀️ 亮色" : "🌙 暗色";
+    }
+
+    // 句點後自動換行格式化
+    function formatSentences(text) {
+      if (!text) return "";
+      return text
+        .replace(/([.!?])\s+(?=[A-Z0-9])/g, "$1\n")
+        .replace(/([。！？])\s*/g, "$1\n")
+        .trim();
+    }
+
+    // 從 ./data/topics.json 自動載入主題清單與對應題庫
+    async function loadTopicsFromFolder() {
+      try {
+        const indexRes = await fetch("./data/topics.json?t=" + Date.now());
+        if (indexRes.ok) {
+          const manifest = await indexRes.json();
+          for (const item of manifest) {
+            try {
+              const res = await fetch(`./data/${item.file}?t=` + Date.now());
+              if (res.ok) {
+                const json = await res.json();
+                loadedTopics[json.id || item.id] = json;
+              }
+            } catch (e) {
+              console.warn("無法載入主題檔：", item.file, e);
+            }
+          }
+        }
+      } catch (e) {
+        console.warn("找不到 ./data/topics.json，將僅顯示已匯入的主題。", e);
       }
-      if (state.mode === "bookmark") {
-        return all.filter(q => !!state.bookmarks[q.id]);
+
+      // 合併手動匯入的主題
+      loadedTopics = { ...loadedTopics, ...(state.customTopics || {}) };
+
+      const ids = Object.keys(loadedTopics);
+      if (ids.length > 0 && (!state.currentTopicId || !loadedTopics[state.currentTopicId])) {
+        state.currentTopicId = ids[0];
+        saveState();
       }
-      if (state.mode === "unanswered") {
-        return all.filter(q => !state.answers[q.id]);
-      }
-      return all;
+      renderTopics();
+      renderQuiz();
     }
 
     function renderTopics() {
       const sel = document.getElementById("topicSelect");
       sel.innerHTML = "";
-      Object.entries(state.topics).forEach(([id, t]) => {
+      const entries = Object.entries(loadedTopics);
+      if (entries.length === 0) {
+        const opt = document.createElement("option");
+        opt.textContent = "尚無主題（請放 data/ 或匯入 JSON）";
+        sel.appendChild(opt);
+        return;
+      }
+      entries.forEach(([id, t]) => {
         const opt = document.createElement("option");
         opt.value = id;
         opt.textContent = t.title;
@@ -777,8 +502,18 @@
       });
     }
 
+    function getCurrentQuestions() {
+      const topic = loadedTopics[state.currentTopicId];
+      if (!topic) return [];
+      const all = topic.questions || [];
+      if (state.mode === "wrong") return all.filter(q => state.answers[q.id] && !state.answers[q.id].correct);
+      if (state.mode === "bookmark") return all.filter(q => !!state.bookmarks[q.id]);
+      if (state.mode === "unanswered") return all.filter(q => !state.answers[q.id]);
+      return all;
+    }
+
     function renderStats() {
-      const topic = state.topics[state.currentTopicId];
+      const topic = loadedTopics[state.currentTopicId];
       const all = topic ? topic.questions : [];
       const total = all.length;
       const done = all.filter(q => state.answers[q.id]).length;
@@ -793,11 +528,11 @@
 
     function renderQuiz() {
       renderStats();
-      const list = getCurrentQuestions();
       const card = document.getElementById("quizCard");
+      const list = getCurrentQuestions();
 
       if (list.length === 0) {
-        card.innerHTML = `<div class="empty">目前篩選條件下沒有題目 🎉<br><br>可以切換上方標籤或匯入新的主題 JSON。</div>`;
+        card.innerHTML = `<div class="empty">目前沒有符合條件的題目。<br><br>請確認 <code>data/topics.json</code> 是否已上傳，或點上方「匯入 JSON」。</div>`;
         return;
       }
 
@@ -819,12 +554,16 @@
         return `<button class="${cls}" data-opt="${idx}"><span class="opt-key">${key}</span><span>${text}</span></button>`;
       }).join("");
 
+      const expEn = formatSentences(q.explanation_en || q.explanation || "");
+      const expZh = formatSentences(q.explanation_zh || "");
+
       const explainHtml = record ? `
         <div class="explain-box">
           <div class="explain-title" style="color:${record.correct ? 'var(--ok)' : 'var(--bad)'}">
             ${record.correct ? "✅ 答對了！" : "❌ 答錯了"}（正解：${q.options[q.answer].slice(0, 1)}）
           </div>
-          <div>${q.explanation}</div>
+          ${expEn ? `<div class="explain-label">EN 解析</div><div class="explain-block">${expEn}</div>` : ""}
+          ${expZh ? `<div class="explain-label">中文解析</div><div class="explain-block">${expZh}</div>` : ""}
           <div class="keywords">
             ${(q.keywords || []).map(k => `<span class="kw">${k}</span>`).join("")}
           </div>
@@ -837,9 +576,14 @@
             <span class="badge">${q.category || "CCNA"}</span>
             <span style="margin-left:6px;">${q.ref || q.id} · ${state.currentIndex + 1} / ${list.length}</span>
           </div>
-          <button class="bookmark-btn ${isBookmarked ? 'saved' : ''}" id="bmBtn">
-            ${isBookmarked ? "★ 已收藏" : "☆ 收藏"}
-          </button>
+          <div class="meta-actions">
+            <button class="mini-btn" id="toggleZhInlineBtn">
+              ${state.showZh ? "隱藏中文" : "顯示中文"}
+            </button>
+            <button class="mini-btn ${isBookmarked ? 'saved' : ''}" id="bmBtn">
+              ${isBookmarked ? "★ 已收藏" : "☆ 收藏"}
+            </button>
+          </div>
         </div>
         <div class="q-en">${q.question_en}</div>
         ${state.showZh && q.question_zh ? `<div class="q-zh">${q.question_zh}</div>` : ""}
@@ -851,13 +595,16 @@
         </div>
       `;
 
+      document.getElementById("toggleZhInlineBtn").addEventListener("click", () => {
+        state.showZh = !state.showZh;
+        saveState();
+        renderQuiz();
+      });
+
       card.querySelectorAll("[data-opt]").forEach(btn => {
         btn.addEventListener("click", () => {
           const selected = Number(btn.dataset.opt);
-          state.answers[q.id] = {
-            selected,
-            correct: selected === q.answer
-          };
+          state.answers[q.id] = { selected, correct: selected === q.answer };
           saveState();
           renderQuiz();
         });
@@ -883,17 +630,15 @@
       });
     }
 
-    // 綁定控制項
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      applyTheme();
+      saveState();
+    });
+
     document.getElementById("topicSelect").addEventListener("change", (e) => {
       state.currentTopicId = e.target.value;
       state.currentIndex = 0;
-      saveState();
-      renderQuiz();
-    });
-
-    document.getElementById("toggleZhBtn").addEventListener("click", (e) => {
-      state.showZh = !state.showZh;
-      e.target.textContent = state.showZh ? "隱藏中文題意" : "顯示中文題意";
       saveState();
       renderQuiz();
     });
@@ -913,47 +658,36 @@
       const file = e.target.files[0];
       if (!file) return;
       try {
-        const text = await file.text();
-        const data = JSON.parse(text);
+        const data = JSON.parse(await file.text());
         const id = data.id || file.name.replace(/\.json$/i, "");
         if (!data.title || !Array.isArray(data.questions)) {
           alert("JSON 格式不符：需要包含 title 與 questions 陣列。");
           return;
         }
-        state.topics[id] = {
-          title: data.title,
-          source: data.source || "匯入題庫",
-          questions: data.questions
-        };
+        state.customTopics[id] = data;
+        loadedTopics[id] = data;
         state.currentTopicId = id;
         state.currentIndex = 0;
         saveState();
         renderTopics();
         renderQuiz();
-        alert(`已成功匯入主題：${data.title}（共 ${data.questions.length} 題）`);
-      } catch (err) {
-        alert("讀取 JSON 失敗，請確認檔案格式正確。");
+      } catch {
+        alert("讀取 JSON 失敗，請確認格式。");
       }
       e.target.value = "";
     });
 
     document.getElementById("resetProgressBtn").addEventListener("click", () => {
-      if (!confirm("確定要清空目前主題的所有作答與錯題紀錄嗎？")) return;
-      const topic = state.topics[state.currentTopicId];
-      if (topic) {
-        topic.questions.forEach(q => {
-          delete state.answers[q.id];
-        });
-      }
+      if (!confirm("確定要清空目前主題的所有作答紀錄嗎？")) return;
+      const topic = loadedTopics[state.currentTopicId];
+      if (topic) topic.questions.forEach(q => delete state.answers[q.id]);
       state.currentIndex = 0;
       saveState();
       renderQuiz();
     });
 
-    // 初始化
-    document.getElementById("toggleZhBtn").textContent = state.showZh ? "隱藏中文題意" : "顯示中文題意";
-    renderTopics();
-    renderQuiz();
+    applyTheme();
+    loadTopicsFromFolder();
   </script>
 </body>
 </html>
