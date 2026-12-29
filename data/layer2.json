@@ -1,0 +1,523 @@
+{
+  "id": "layer2_datalink",
+  "title": "Layer 2 資料連結層 (Data Link Layer)",
+  "source": "CCNA (200-301) V1.1 整理講義",
+  "questions": [
+    {
+      "id": "L2-Q226",
+      "ref": "Q226 / Q272 / Q316 / Q443",
+      "category": "MAC Table & Switching",
+      "question_en": "How does a Layer 2 switch dynamically learn MAC addresses and populate its CAM table?",
+      "question_zh": "Layer 2 交換器是如何動態學習 MAC 位址並寫入 CAM 表的？",
+      "options": [
+        "A. By inspecting the destination MAC address of egress traffic",
+        "B. By inspecting the source MAC address and ingress port of incoming frames",
+        "C. By sending ARP requests for every connected device at boot",
+        "D. By reading the IP header of incoming packets"
+      ],
+      "answer": 1,
+      "explanation_en": "Initially, the switch's CAM (MAC address) table is empty. When a frame arrives on an interface (ingress traffic), the switch reads the source MAC address and the incoming port number, and dynamically writes that mapping into the MAC address table.",
+      "explanation_zh": "交換機初始狀態下 CAM 表為空。當介面收到入向訊框（Ingress Traffic）時，會讀取訊框的來源 MAC 位址（Source MAC）與進入的連接埠編號，並動態寫入 MAC 位址表中。",
+      "keywords": [
+        "CAM Table",
+        "MAC Learning",
+        "Ingress Traffic",
+        "Source MAC"
+      ]
+    },
+    {
+      "id": "L2-Q71",
+      "ref": "Q71 / Q152 / Q263 / Q289 / Q300 / Q516 / Q634 / Q635",
+      "category": "MAC Table & Switching",
+      "question_en": "What action does a switch take when it receives an unknown unicast frame?",
+      "question_zh": "當交換器收到未知單播訊框（Unknown Unicast）時，會採取什麼動作？",
+      "options": [
+        "A. Drops the frame silently",
+        "B. Sends the frame back out the same port it arrived on",
+        "C. Floods the frame out all ports in the same VLAN except the incoming port",
+        "D. Forwards the frame to the default gateway only"
+      ],
+      "answer": 2,
+      "explanation_en": "When a switch looks up the destination MAC address in its MAC table and finds no match (unknown unicast), it performs flooding. It forwards the frame unchanged out every port in the same VLAN except the port on which it was received.",
+      "explanation_zh": "當交換機查詢 MAC 位址表找不到目的 MAC 位址時，會執行泛洪（Flooding）。它會將該訊框原封不動地轉發給同一 VLAN 內除了來源埠以外的所有連接埠。",
+      "keywords": [
+        "Unknown Unicast",
+        "Flooding",
+        "Destination MAC",
+        "Same VLAN"
+      ]
+    },
+    {
+      "id": "L2-Q174",
+      "ref": "Q174 / Q391 / Q400",
+      "category": "MAC Table & Switching",
+      "question_en": "When a switch forwards a known unicast frame within the same Layer 2 VLAN, what happens to the source and destination MAC addresses?",
+      "question_zh": "當交換器在同一個 Layer 2 VLAN 內轉發已知單播訊框時，來源與目的 MAC 位址會有什麼變化？",
+      "options": [
+        "A. Both source and destination MAC addresses are replaced by the switch's MAC",
+        "B. Only the source MAC address is changed",
+        "C. Both source and destination MAC addresses remain unchanged",
+        "D. Only the destination MAC address is changed to the next hop"
+      ],
+      "answer": 2,
+      "explanation_en": "If the destination MAC exists in the CAM table, the switch forwards the frame exclusively out the mapped port. Within the same Layer 2 VLAN, both the source and destination MAC addresses remain unchanged. Only a Layer 3 router changes them when forwarding across subnets.",
+      "explanation_zh": "若目的 MAC 位址已存在於 MAC 表中，交換機僅會將訊框單獨送往該對應連接埠。在同一個二層 VLAN 內轉發時，來源與目的 MAC 位址皆保持不變。唯有經過 Layer 3 路由器跨網段轉發時，才會替換為路由器介面 MAC 與下一跳 MAC。",
+      "keywords": [
+        "Known Unicast",
+        "MAC Unchanged",
+        "Layer 2 Forwarding",
+        "Layer 3 Router"
+      ]
+    },
+    {
+      "id": "L2-Q286",
+      "ref": "Q286 / Q633",
+      "category": "MAC Table & Switching",
+      "question_en": "How does Store-and-Forward switching handle errors and frame contention on an egress interface?",
+      "question_zh": "儲存轉發（Store-and-Forward）交換模式如何處理損壞訊框與介面忙碌時的排隊？",
+      "options": [
+        "A. Forwards the frame after reading the first 6 bytes without checking CRC",
+        "B. Receives the entire frame, checks the CRC to filter errors, and queues new frames if the egress port is busy",
+        "C. Drops new frames immediately whenever the egress port is transmitting",
+        "D. Only checks the IP checksum before forwarding"
+      ],
+      "answer": 1,
+      "explanation_en": "Store-and-Forward switching receives the entire frame and verifies the CRC checksum before forwarding, effectively filtering out corrupted frames. If a new frame arrives while the interface is still transmitting a previous frame, the new frame waits in a queue.",
+      "explanation_zh": "Store-and-Forward 模式會完整接收訊框並檢查 CRC 校驗碼，確認無錯誤後才轉發，有效過濾損壞訊框。若介面正在傳送前一個訊框時又收到新訊框，新訊框會先進入佇列（Queue）排隊等待傳送。",
+      "keywords": [
+        "Store-and-Forward",
+        "CRC",
+        "Queue",
+        "Error Filtering"
+      ]
+    },
+    {
+      "id": "L2-Q239",
+      "ref": "Q239 / Q527 / Q582 / Q597",
+      "category": "VLAN, Trunk & Voice VLAN",
+      "question_en": "Which trunking protocol must be configured when connecting a Cisco switch to a non-Cisco third-party switch?",
+      "question_zh": "當 Cisco 交換器與非 Cisco 第三方交換器對接時，必須使用哪種 Trunk 封裝標準？",
+      "options": [
+        "A. Cisco ISL (Inter-Switch Link)",
+        "B. IEEE 802.1Q (dot1q)",
+        "C. DTP (Dynamic Trunking Protocol)",
+        "D. PAgP"
+      ],
+      "answer": 1,
+      "explanation_en": "IEEE 802.1Q is the open industry standard that inserts a 4-byte VLAN tag into the Ethernet frame to isolate traffic across a trunk link. When connecting to non-Cisco switches, you must use 'switchport trunk encapsulation dot1q' instead of the proprietary Cisco ISL.",
+      "explanation_zh": "交換機透過 VLAN Tagging (802.1Q) 在乙太網路訊框中插入 4-Byte 標籤，使多個 VLAN 流量能共用同一條 Trunk 鏈路並保持隔離。與非 Cisco 第三方交換機對接時，必須使用開放標準 switchport trunk encapsulation dot1q，不可使用 Cisco 專有的 ISL。",
+      "keywords": [
+        "IEEE 802.1Q",
+        "dot1q",
+        "4-Byte Tag",
+        "ISL",
+        "Trunk"
+      ]
+    },
+    {
+      "id": "L2-Q172",
+      "ref": "Q172 / Q279 / Q491 / Q546",
+      "category": "VLAN, Trunk & Voice VLAN",
+      "question_en": "Which command safely adds VLAN 13 to an existing trunk interface without removing currently allowed VLANs?",
+      "question_zh": "在既有的 Trunk 介面上新增允許通過 VLAN 13 時，應使用哪個指令以免覆蓋原有清單？",
+      "options": [
+        "A. switchport trunk allowed vlan 13",
+        "B. switchport trunk allowed vlan add 13",
+        "C. switchport access vlan 13",
+        "D. switchport trunk native vlan 13"
+      ],
+      "answer": 1,
+      "explanation_en": "You must include the 'add' keyword when adding a VLAN to an existing allowed list on a trunk. Omitting 'add' overwrites the entire list and causes an outage for all other VLANs on that trunk.",
+      "explanation_zh": "在既有的 Trunk 介面上新增允許通過的 VLAN 時，務必加上 add 關鍵字（例如 switchport trunk allowed vlan add 13）。否則直接輸入 VLAN 編號會覆蓋原有清單，導致其他業務中斷。",
+      "keywords": [
+        "Allowed VLAN",
+        "add keyword",
+        "Trunk",
+        "Overwrite"
+      ]
+    },
+    {
+      "id": "L2-Q76",
+      "ref": "Q76 / Q81 / Q94 / Q115 / Q270 / Q292",
+      "category": "VLAN, Trunk & Voice VLAN",
+      "question_en": "How does an 802.1Q trunk handle Native VLAN traffic, and what happens if there is a Native VLAN mismatch?",
+      "question_zh": "802.1Q Trunk 如何處理 Native VLAN 流量？若兩端 Native VLAN 不一致會發生什麼事？",
+      "options": [
+        "A. Native VLAN frames are tagged with VLAN 1; a mismatch shuts down the trunk",
+        "B. Native VLAN frames are untagged; a mismatch still allows the trunk to form but merges both Native VLANs into one broadcast domain",
+        "C. Native VLAN frames are encrypted; a mismatch drops all tagged traffic",
+        "D. Native VLAN is only used for management SSH traffic"
+      ],
+      "answer": 1,
+      "explanation_en": "Native VLAN traffic (VLAN 1 by default) travels untagged across an 802.1Q trunk. For security, it should be changed to an unused dedicated VLAN ID. If the two ends have mismatched Native VLANs, the trunk still establishes, but the two Native VLANs merge into a single broadcast domain and cause connectivity issues.",
+      "explanation_zh": "Native VLAN（預設 VLAN 1）的流量在經過 802.1Q Trunk 時不會加上標籤（Untagged）。基於安全考量應改為非預設的專用 VLAN ID。若兩端設定不一致，Trunk 仍會建立，但兩端的 Native VLAN 流量會合併成同一個廣播網域並引發連通異常。",
+      "keywords": [
+        "Native VLAN",
+        "Untagged",
+        "Mismatch",
+        "Broadcast Domain"
+      ]
+    },
+    {
+      "id": "L2-Q6",
+      "ref": "Q6 / Q142 / Q295 / Q321 / Q405 / Q503 / Q508 / Q520",
+      "category": "VLAN, Trunk & Voice VLAN",
+      "question_en": "A switch port connects to a Cisco IP Phone with a PC behind it. How should the port be configured, and how is PC traffic forwarded?",
+      "question_zh": "交換器埠連接 Cisco IP 話機與後方 PC 時，應如何設定？PC 的流量會如何轉發？",
+      "options": [
+        "A. Set as trunk mode; both voice and PC traffic are untagged",
+        "B. Set as access mode with both access vlan and voice vlan; PC untagged traffic is forwarded unchanged into the access VLAN",
+        "C. Set as dynamic auto; voice traffic is dropped",
+        "D. Configure only voice vlan; PC traffic uses VLAN 1"
+      ],
+      "answer": 1,
+      "explanation_en": "The port should be configured in access mode with both 'switchport access vlan' and 'switchport voice vlan'. The IP Phone tags its voice traffic with the Voice VLAN 802.1Q tag, while passing the PC's untagged data traffic unchanged into the access VLAN. Use 'switchport priority extend trust' to trust QoS markings from the phone.",
+      "explanation_zh": "該連接埠應設為 Access 模式，並同時指定資料與語音 VLAN（switchport access vlan X / switchport voice vlan Y）。IP 話機發出的語音流量會帶 Voice VLAN 標籤，而後方 PC 的 Untagged 資料流量會被話機原封不動（Unchanged）轉發進入 Access VLAN。若需信任話機的 QoS 標記，則設定 switchport priority extend trust。",
+      "keywords": [
+        "Voice VLAN",
+        "Access VLAN",
+        "Cisco IP Phone",
+        "Unchanged",
+        "priority extend trust"
+      ]
+    },
+    {
+      "id": "L2-Q96",
+      "ref": "Q96 / Q232 / Q358 / Q376 / Q427",
+      "category": "DTP & VTP",
+      "question_en": "What happens when both sides of a switch link are configured as DTP 'dynamic auto', and what is the security best practice?",
+      "question_zh": "當兩端交換器埠皆設為 DTP dynamic auto 時會形成什麼狀態？安全最佳實務為何？",
+      "options": [
+        "A. Forms a trunk; leave DTP enabled on all ports",
+        "B. Becomes an access port; best practice is to manually set 'switchport mode trunk' and 'switchport nonegotiate'",
+        "C. Enters err-disabled state; use ISL instead",
+        "D. Becomes a routed port; enable VTP"
+      ],
+      "answer": 1,
+      "explanation_en": "Dynamic Desirable actively negotiates a trunk, whereas Dynamic Auto waits passively. If both ends are Dynamic Auto, the link becomes an access port. To prevent Switch-Spoofing VLAN Hopping attacks, manually configure 'switchport mode trunk' and disable DTP with 'switchport nonegotiate'.",
+      "explanation_zh": "Dynamic Desirable 會主動發送 DTP 封包協商建立 Trunk；Dynamic Auto 則被動等待（兩端皆為 Auto 則成為 Access 埠）。為防範 Switch-Spoofing VLAN Hopping 攻擊，最佳實務是手動指定 switchport mode trunk 並下達 switchport nonegotiate 關閉 DTP。",
+      "keywords": [
+        "DTP",
+        "Dynamic Desirable",
+        "Dynamic Auto",
+        "nonegotiate",
+        "VLAN Hopping"
+      ]
+    },
+    {
+      "id": "L2-Q125",
+      "ref": "Q125 / Q308",
+      "category": "DTP & VTP",
+      "question_en": "How does a switch in VTP Transparent mode behave, and how do you prevent an old switch from overwriting the VLAN database?",
+      "question_zh": "處於 VTP Transparent 模式的交換器有何行為？重新加入舊交換器前該如何防範資料庫被覆寫？",
+      "options": [
+        "A. It applies all VTP updates; set the revision number higher before connecting",
+        "B. It ignores VTP updates locally and only forwards them over trunks; reset the old switch's revision number to zero first",
+        "C. It drops all VTP frames; disable trunking",
+        "D. It deletes all VLANs upon receiving an update"
+      ],
+      "answer": 1,
+      "explanation_en": "A VTP Transparent switch does not apply received VTP updates to its local database; it simply forwards them out trunk ports to other switches. Before adding an old switch back into the network, ensure its VTP revision number is lower (or switch it to Transparent and back to Client to reset the revision number to 0).",
+      "explanation_zh": "VTP Transparent（透明模式）交換機不會套用收到的 VTP 更新，僅會將其由 Trunk 埠轉發給其他交換機。將舊交換機重新加入網路前，必須確保其 VTP 修訂版號（Revision Number）較低（或先切至 Transparent 再切回 Client 歸零），以免覆蓋全網 VLAN 資料庫。",
+      "keywords": [
+        "VTP Transparent",
+        "Revision Number",
+        "VLAN Database"
+      ]
+    },
+    {
+      "id": "L2-Q176",
+      "ref": "Q176 / Q182 / Q189 / Q212 / Q223 / Q275 / Q296 / Q318 / Q513",
+      "category": "STP & Rapid PVST+",
+      "question_en": "How is the STP Root Bridge elected, and which command guarantees a switch becomes the Root Bridge for a specific VLAN?",
+      "question_zh": "STP 根橋（Root Bridge）如何選舉？哪個指令可確保某台交換器永遠成為特定 VLAN 的根橋？",
+      "options": [
+        "A. Highest Bridge ID wins; spanning-tree vlan X priority 65535",
+        "B. Lowest Bridge ID (Priority + MAC address) wins; spanning-tree vlan X priority 0",
+        "C. Lowest IP address wins; spanning-tree vlan X root secondary",
+        "D. Highest MAC address wins; no manual command exists"
+      ],
+      "answer": 1,
+      "explanation_en": "STP elects the switch with the lowest Bridge ID (Priority + MAC address) as the Root Bridge. If priorities tie, the lowest MAC address wins. To ensure a switch always becomes the Root Bridge for a VLAN, set its priority to the minimum value using 'spanning-tree vlan X priority 0'.",
+      "explanation_zh": "STP 比較 Bridge ID（優先權 Priority + MAC 位址），數值最小者勝出成為根橋（優先權相同時比較最小 MAC 位址）。若要確保某台交換機永遠成為特定 VLAN 的根橋，應將優先權設為最小值 0：spanning-tree vlan X priority 0。",
+      "keywords": [
+        "Root Bridge",
+        "Bridge ID",
+        "Lowest Priority",
+        "Lowest MAC",
+        "priority 0"
+      ]
+    },
+    {
+      "id": "L2-Q186",
+      "ref": "Q186 / Q598",
+      "category": "STP & Rapid PVST+",
+      "question_en": "On a non-root switch, what is the FIRST tie-breaker used to elect the Root Port?",
+      "question_zh": "在非根橋交換器上選舉 Root Port（根埠）時，第一優先比較的項目是什麼？",
+      "options": [
+        "A. Highest neighbor Port ID",
+        "B. Lowest cumulative path cost to the Root Bridge",
+        "C. Highest neighbor Bridge ID",
+        "D. Lowest local port number"
+      ],
+      "answer": 1,
+      "explanation_en": "The Root Port is the single best path from a non-root switch to the Root Bridge. First, it compares the lowest cumulative path cost to the Root Bridge. If tied, it compares the sender's lowest Bridge ID, and then the sender's lowest Port ID.",
+      "explanation_zh": "Root Port 是非根橋交換機上通往根橋的唯一最佳路徑埠。第一優先比較到達根橋的最低累計路徑成本（Lowest Path Cost）。若成本相同，再依序比較發送端鄰居的最小 Bridge ID、鄰居最小 Port ID。",
+      "keywords": [
+        "Root Port",
+        "Lowest Path Cost",
+        "Bridge ID",
+        "Port ID"
+      ]
+    },
+    {
+      "id": "L2-Q68",
+      "ref": "Q68 / Q252 / Q412 / Q471",
+      "category": "STP & Rapid PVST+",
+      "question_en": "Which three port states are used in Rapid PVST+ (IEEE 802.1w)?",
+      "question_zh": "Rapid PVST+ (802.1w) 將連接埠狀態簡化為哪三種？",
+      "options": [
+        "A. Blocking, Listening, and Learning",
+        "B. Discarding, Learning, and Forwarding",
+        "C. Disabled, Blocking, and Forwarding",
+        "D. Listening, Learning, and Forwarding"
+      ],
+      "answer": 1,
+      "explanation_en": "Cisco's default Rapid PVST+ creates a separate RSTP (802.1w) instance per VLAN. It simplifies port states into three: Discarding, Learning, and Forwarding (eliminating the legacy 802.1D Listening and Blocking states).",
+      "explanation_zh": "Cisco 預設為每個 VLAN 建立獨立的 RSTP 實例（Rapid PVST+）。它將連接埠狀態簡化為三種：Discarding、Learning、Forwarding，捨棄了傳統 802.1D 的 Listening 與 Blocking。",
+      "keywords": [
+        "Rapid PVST+",
+        "802.1w",
+        "Discarding",
+        "Learning",
+        "Forwarding"
+      ]
+    },
+    {
+      "id": "L2-Q127",
+      "ref": "Q127 / Q139 / Q192 / Q253 / Q277 / Q293 / Q303 / Q344 / Q377 / Q404 / Q526",
+      "category": "STP & Rapid PVST+",
+      "question_en": "Where should STP PortFast be enabled, and what is its primary benefit?",
+      "question_zh": "STP PortFast 應該啟用在哪些連接埠？其主要好處與禁忌為何？",
+      "options": [
+        "A. On inter-switch trunk links to double bandwidth",
+        "B. Only on access ports connecting to end devices; it skips Listening/Learning (saves 30s) and does not generate TCNs",
+        "C. On router interfaces to speed up OSPF convergence",
+        "D. On all switch ports including uplinks to prevent loops"
+      ],
+      "answer": 1,
+      "explanation_en": "PortFast is strictly for access ports connected to end devices (PCs/printers). It skips the Listening and Learning states (saving a 30-second delay), transitions immediately to Forwarding, and does not generate Topology Change Notifications (TCNs). Never enable it on inter-switch links, or loops and broadcast storms may occur.",
+      "explanation_zh": "PortFast 僅適用於連接終端設備（PC/印表機）的 Access 埠，會跳過 Listening 與 Learning 狀態（省去 30 秒延遲）直接進入 Forwarding，且不會產生拓撲變更通知（TCN）。切勿啟用在交換機之間的連線，否則可能無法及時偵測迴圈而引發廣播風暴。",
+      "keywords": [
+        "PortFast",
+        "Access Port",
+        "TCN",
+        "30-second delay",
+        "Broadcast Storm"
+      ]
+    },
+    {
+      "id": "L2-Q166",
+      "ref": "Q166 / Q267",
+      "category": "STP & Rapid PVST+",
+      "question_en": "How do BPDU Guard and Root Guard protect an STP topology?",
+      "question_zh": "BPDU Guard 與 Root Guard 分別是如何保護 STP 拓撲的？",
+      "options": [
+        "A. BPDU Guard puts a PortFast port receiving any BPDU into err-disabled; Root Guard prevents a port from accepting a superior BPDU",
+        "B. BPDU Guard blocks all data traffic; Root Guard speeds up port forwarding",
+        "C. Both commands automatically shut down the Root Bridge",
+        "D. BPDU Guard negotiates trunks; Root Guard resets MAC tables"
+      ],
+      "answer": 0,
+      "explanation_en": "If a PortFast-enabled interface with BPDU Guard receives any BPDU, it immediately places the port into err-disabled state. Root Guard prevents an interface from receiving a superior BPDU that could steal the Root Bridge role.",
+      "explanation_zh": "BPDU Guard 在啟用 PortFast 的介面上，一旦收到任何 BPDU 立即將該埠置於 err-disabled 狀態。Root Guard 則是防止介面收到更優越的 BPDU（Superior BPDU）而搶走根橋地位。",
+      "keywords": [
+        "BPDU Guard",
+        "Root Guard",
+        "err-disabled",
+        "Superior BPDU"
+      ]
+    },
+    {
+      "id": "L2-Q10",
+      "ref": "Q10 / Q36 / Q41 / Q250 / Q410 / Q424 / Q430 / Q477 / Q512",
+      "category": "EtherChannel",
+      "question_en": "Which EtherChannel mode combination will successfully form an LACP (IEEE 802.3ad) Port-Channel?",
+      "question_zh": "以下哪一種 EtherChannel 模式組合可以成功建立 LACP (IEEE 802.3ad) 鏈路聚合？",
+      "options": [
+        "A. Passive + Passive",
+        "B. On + Active",
+        "C. Active + Passive (or Active + Active)",
+        "D. Desirable + Auto (this is LACP)"
+      ],
+      "answer": 2,
+      "explanation_en": "LACP (open standard 802.3ad) supports 'active' and 'passive' modes; at least one side must be 'active' to form a channel (Active+Active or Active+Passive). Passive+Passive or mixing 'on' with 'active' will fail. PAgP (Cisco proprietary) uses 'desirable' and 'auto'.",
+      "explanation_zh": "LACP（IEEE 802.3ad 開放標準）支援 active 與 passive，至少一端必須為 active 才能建立（Active+Active 或 Active+Passive）。若兩端皆 Passive 或混用 Mode On 與 Active 則無法建立。PAgP（Cisco 專有）則使用 desirable 與 auto。",
+      "keywords": [
+        "EtherChannel",
+        "LACP",
+        "802.3ad",
+        "Active",
+        "Passive",
+        "PAgP",
+        "Desirable"
+      ]
+    },
+    {
+      "id": "L2-Q17",
+      "ref": "Q17",
+      "category": "EtherChannel",
+      "question_en": "What is required when configuring a Layer 3 EtherChannel?",
+      "question_zh": "設定 Layer 3 EtherChannel 時需要執行哪個關鍵步驟？",
+      "options": [
+        "A. Configure 'switchport mode trunk' on all member ports",
+        "B. Configure 'no switchport' on both the member physical ports and the Port-Channel interface, and assign the IP to interface port-channel X",
+        "C. Assign a separate IP address to every physical member port",
+        "D. Enable PortFast on the Port-Channel interface"
+      ],
+      "answer": 1,
+      "explanation_en": "To create a Layer 3 EtherChannel, both the physical member ports and the logical Port-Channel interface must be converted to routed ports using 'no switchport'. The IP address is then configured directly on 'interface port-channel X'.",
+      "explanation_zh": "建立三層聚合介面時，成員實體埠與 Port-Channel 邏輯介面皆須輸入 no switchport 切換為路由埠模式，並將 IP 位址設定在 interface port-channel X 上。",
+      "keywords": [
+        "Layer 3 EtherChannel",
+        "no switchport",
+        "interface port-channel"
+      ]
+    },
+    {
+      "id": "L2-Q136",
+      "ref": "Q136 / Q216 / Q343",
+      "category": "Layer 2 Security",
+      "question_en": "What is the standard security hardening procedure for unused switch ports?",
+      "question_zh": "針對未使用的交換器連接埠（Unused Ports），標準的安全加固措施是什麼？",
+      "options": [
+        "A. Leave them in VLAN 1 with 'no shutdown'",
+        "B. Administratively shut them down and assign them to an unused Black Hole VLAN as access ports",
+        "C. Configure them as trunk ports with all VLANs allowed",
+        "D. Enable CDP and DTP on them"
+      ],
+      "answer": 1,
+      "explanation_en": "Unused switch ports should be administratively disabled with 'shutdown', set to access mode, and moved out of default VLAN 1 into an unused Black Hole VLAN (e.g., VLAN 99). Exposed office jacks can also use 802.1X authentication.",
+      "explanation_zh": "針對未使用的交換機埠，標準防護措施為：一、使用 shutdown 管理性關閉連接埠；二、將連接埠設為 Access 模式並劃入未使用的黑洞 VLAN（Black Hole VLAN，如 VLAN 99），不可留在預設 VLAN 1。外露辦公區連接埠可搭配 802.1X 驗證。",
+      "keywords": [
+        "Unused Ports",
+        "shutdown",
+        "Black Hole VLAN",
+        "802.1X"
+      ]
+    },
+    {
+      "id": "L2-Q188",
+      "ref": "Q188 / Q220 / Q229 / Q304 / Q631",
+      "category": "Layer 2 Security",
+      "question_en": "Which Port Security violation mode drops unauthorized frames, increments the violation counter, and sends an SNMP trap while keeping the port UP?",
+      "question_zh": "哪一種 Port Security 違規處理模式會丟棄未授權封包、累加違規計數器並發送 SNMP Trap，同時保持介面為 Up 狀態？",
+      "options": [
+        "A. Shutdown",
+        "B. Restrict",
+        "C. Protect",
+        "D. Sticky"
+      ],
+      "answer": 1,
+      "explanation_en": "Port Security has three violation modes: Shutdown (default) puts the port in err-disabled state; Restrict drops unauthorized traffic, increments the security-violation counter, and sends an SNMP trap while keeping the port UP; Protect silently drops traffic without counters or traps.",
+      "explanation_zh": "Port Security 三種違規處理動作：Shutdown（預設）會將埠關閉進入 err-disabled；Restrict 丟棄未授權封包、累加違規計數器並發送 SNMP Trap，但保持介面為 Up；Protect 僅靜默丟棄封包，不累計計數器也不發送通知。",
+      "keywords": [
+        "Port Security",
+        "Restrict",
+        "Shutdown",
+        "Protect",
+        "Sticky MAC"
+      ]
+    },
+    {
+      "id": "L2-Q161",
+      "ref": "Q161 / Q244 / Q245 / Q342 / Q505 / Q621",
+      "category": "Layer 2 Security",
+      "question_en": "After enabling DHCP Snooping, what is the default state of all switch ports, and which command must be applied on the uplink to the legitimate DHCP server?",
+      "question_zh": "啟用 DHCP Snooping 後，所有介面的預設狀態為何？連接合法 DHCP 伺服器的介面必須設定什麼指令？",
+      "options": [
+        "A. Trusted by default; configure 'ip dhcp snooping untrust' on the server port",
+        "B. Untrusted by default; configure 'ip dhcp snooping trust' on the port connected to the legitimate DHCP server or uplink router",
+        "C. Blocked by default; configure 'spanning-tree portfast'",
+        "D. Disabled by default; configure 'no shutdown'"
+      ],
+      "answer": 1,
+      "explanation_en": "DHCP Snooping prevents rogue (spurious) DHCP servers. All ports default to Untrusted (allowing only DHCP requests). Administrators must configure 'ip dhcp snooping trust' on the port facing the legitimate DHCP server or uplink router. Legitimate leases are stored in the DHCP Snooping Binding Database.",
+      "explanation_zh": "DHCP Snooping 用於防範偽冒 DHCP 伺服器。啟用後所有介面預設皆為 Untrusted（僅能發送請求）。管理員必須在連接合法 DHCP 伺服器（或上行路由器）的介面設定 ip dhcp snooping trust。合法租約會記錄於 DHCP Snooping Binding Database 中，並可進行速率限制。",
+      "keywords": [
+        "DHCP Snooping",
+        "Untrusted",
+        "ip dhcp snooping trust",
+        "Binding Database"
+      ]
+    },
+    {
+      "id": "L2-Q27",
+      "ref": "Q27 / Q111 / Q144 / Q198",
+      "category": "Layer 2 Security",
+      "question_en": "Which database does Dynamic ARP Inspection (DAI) reference to validate incoming ARP packets on untrusted ports?",
+      "question_zh": "動態 ARP 檢測（DAI）是比對哪一個資料庫來驗證入向 ARP 封包是否合法？",
+      "options": [
+        "A. The routing table",
+        "B. The MAC address (CAM) table",
+        "C. The DHCP Snooping Binding Database",
+        "D. The VTP database"
+      ],
+      "answer": 2,
+      "explanation_en": "DAI prevents ARP spoofing and Man-in-the-Middle attacks. After enabling 'ip arp inspection vlan X', all ports default to Untrusted. The switch checks incoming ARP packets against the DHCP Snooping Binding Database and drops invalid MAC-to-IP bindings. Uplink ports require 'ip arp inspection trust'.",
+      "explanation_zh": "DAI 用於防範 ARP Spoofing 與中間人攻擊（MITM）。啟用 ip arp inspection vlan X 後，所有介面預設為 Untrusted，交換機會比對入向 ARP 封包與 DHCP Snooping 繫結資料庫，丟棄無效 MAC-to-IP 繫結的封包；上行介面須設為 ip arp inspection trust。",
+      "keywords": [
+        "DAI",
+        "Dynamic ARP Inspection",
+        "ARP Spoofing",
+        "DHCP Snooping Binding Database"
+      ]
+    },
+    {
+      "id": "L2-Q1",
+      "ref": "Q1 / Q97 / Q313 / Q346 / Q445 / Q582",
+      "category": "CDP & LLDP",
+      "question_en": "Which Layer 2 neighbor discovery protocol must be used in a multivendor network environment, and what is its global enable command?",
+      "question_zh": "在多廠牌網路環境（Multivendor Network）中探索鄰居拓撲時，必須使用哪個協定？其全域啟用指令為何？",
+      "options": [
+        "A. CDP; cdp run",
+        "B. LLDP (IEEE 802.1AB); lldp run",
+        "C. DTP; dtp run",
+        "D. SNMP; snmp run"
+      ],
+      "answer": 1,
+      "explanation_en": "CDP is Cisco-proprietary ('cdp run' globally, 'no cdp enable' per interface). LLDP (IEEE 802.1AB) is the vendor-neutral open standard required for neighbor discovery in multivendor networks, enabled globally with 'lldp run'.",
+      "explanation_zh": "CDP 是 Cisco 專有二層協定（全域啟用 cdp run、介面停用 no cdp enable）。LLDP（IEEE 802.1AB）則是跨廠牌開放標準，在多廠牌環境中必須使用，全域啟用指令為 lldp run。",
+      "keywords": [
+        "LLDP",
+        "IEEE 802.1AB",
+        "lldp run",
+        "CDP",
+        "Multivendor"
+      ]
+    },
+    {
+      "id": "L2-Q61",
+      "ref": "Q61 / Q175 / Q455",
+      "category": "CDP & LLDP",
+      "question_en": "Which LLDP command configures how long a receiving switch retains neighbor information before timing out?",
+      "question_zh": "哪一個 LLDP 指令用於設定鄰居資訊保留（刷新逾時）時間？",
+      "options": [
+        "A. lldp timer 180",
+        "B. lldp holdtime 180",
+        "C. lldp reinit 180",
+        "D. lldp port-description"
+      ],
+      "answer": 1,
+      "explanation_en": "'lldp holdtime [seconds]' sets how long neighbor info is retained (e.g., 180s for 3 minutes). 'lldp timer [seconds]' sets the transmission interval (e.g., 60s). 'lldp reinit [seconds]' sets the reinitialization delay on an interface. 'lldp port-description' sends the Port Description TLV.",
+      "explanation_zh": "lldp holdtime [秒數] 設定鄰居資訊保留逾時時間（如 3 分鐘設為 180）。lldp timer [秒數] 設定發送封包週期（如每分鐘設為 60）。lldp reinit [秒數] 設定介面重新初始化延遲。lldp port-description 設定發送連接埠描述 TLV。",
+      "keywords": [
+        "lldp holdtime",
+        "lldp timer",
+        "lldp reinit",
+        "lldp port-description",
+        "TLV"
+      ]
+    }
+  ]
+}
