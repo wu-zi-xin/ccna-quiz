@@ -201,6 +201,7 @@
 
     .badge.multi { background: var(--warn-soft); color: var(--warn); }
     .badge.drag { background: rgba(168, 85, 247, 0.16); color: #c084fc; }
+    .badge.lab { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
 
     .mini-btn { padding: 5px 10px; font-size: 0.82rem; border-radius: 8px; }
     .mini-btn.saved { color: var(--warn); border-color: var(--warn); }
@@ -229,7 +230,7 @@
       margin: 12px 0;
     }
 
-    .q-en { font-size: 1.05rem; font-weight: 600; margin: 0 0 10px; }
+    .q-en { font-size: 1.05rem; font-weight: 600; margin: 0 0 10px; white-space: pre-line; }
 
     .q-zh {
       font-size: 0.94rem;
@@ -239,6 +240,7 @@
       padding: 9px 12px;
       border-radius: 6px;
       margin-bottom: 14px;
+      white-space: pre-line;
     }
 
     .options { display: flex; flex-direction: column; gap: 10px; }
@@ -356,6 +358,43 @@
     .dd-placed.ok { border-color: var(--ok); background: var(--ok-soft); color: var(--ok-text); }
     .dd-placed.bad { border-color: var(--bad); background: var(--bad-soft); color: var(--bad-text); }
 
+    /* Lab 指令模擬終端機 */
+    .lab-term {
+      background: #0b1120;
+      color: #e2e8f0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      margin: 12px 0;
+    }
+    .lab-log { max-height: 240px; overflow-y: auto; margin-bottom: 10px; white-space: pre-wrap; }
+    .lab-log-ok { color: #4ade80; }
+    .lab-log-err { color: #f87171; }
+    .lab-input-row { display: flex; align-items: center; gap: 6px; }
+    .lab-prompt { color: #38bdf8; font-weight: 700; white-space: nowrap; }
+    .lab-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid #334155;
+      color: #f8fafc;
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 4px 2px;
+      outline: none;
+    }
+    .lab-actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+    .lab-hint-box {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.14);
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
     .submit-row { margin-top: 12px; }
     .submit-row button { width: 100%; }
 
@@ -425,7 +464,7 @@
     <header>
       <div>
         <h1>CCNA (200-301) 互動複習</h1>
-        <div class="subtitle">單選 / 複選 / 拖拉配對 / 拓撲圖放大 / CLI 排版 / 自動存檔</div>
+        <div class="subtitle">單選 / 複選 / 拖拉配對 / Lab 模擬 / 拓撲圖放大 / 自動存檔</div>
       </div>
       <button id="themeBtn" class="ghost mini-btn">☀️ 亮色</button>
     </header>
@@ -475,7 +514,7 @@
   </div>
 
   <script>
-    const STORAGE_KEY = "ccna_study_pwa_v4";
+    const STORAGE_KEY = "ccna_study_pwa_v5";
 
     const defaultState = {
       theme: "dark",
@@ -503,6 +542,9 @@
     let multiDraft = [];
     let ddDraft = {};
     let ddPicking = null;
+    let labStepIdx = 0;
+    let labLogs = [];
+    let labShowHint = false;
 
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -618,6 +660,9 @@
       multiDraft = [];
       ddDraft = {};
       ddPicking = null;
+      labStepIdx = 0;
+      labLogs = [];
+      labShowHint = false;
     }
 
     function renderQuiz() {
@@ -634,6 +679,7 @@
       if (state.currentIndex < 0) state.currentIndex = list.length - 1;
 
       const q = list[state.currentIndex];
+      const isLab = q.type === "lab" && Array.isArray(q.steps);
       const isDragDrop = q.type === "dragdrop" && Array.isArray(q.items) && Array.isArray(q.targets);
       const record = state.answers[q.id];
       const isBookmarked = !!state.bookmarks[q.id];
@@ -645,6 +691,7 @@
         </div>
       ` : "";
 
+      // 有圖片時自動隱藏藍色 code 字框，避免畫面重複
       const codeHtml = (!q.image && q.code) ? `<pre class="q-code">${escapeHtml(q.code)}</pre>` : "";
 
       const expEn = formatSentences(q.explanation_en || q.explanation || "");
@@ -654,7 +701,37 @@
       let badgeHtml = `<span class="badge">${escapeHtml(q.category || "CCNA")}</span>`;
       let answerTitle = "";
 
-      if (isDragDrop) {
+      if (isLab) {
+        badgeHtml += `<span class="badge lab">Lab 指令模擬</span>`;
+        const totalSteps = q.steps.length;
+        const doneLab = record || labStepIdx >= totalSteps;
+        const curStep = !doneLab ? q.steps[labStepIdx] : null;
+
+        const logsHtml = labLogs.map(l =>
+          `<div class="${l.ok ? 'lab-log-ok' : 'lab-log-err'}">${escapeHtml(l.text)}</div>`
+        ).join("");
+
+        bodyHtml = `
+          <div style="font-size:0.82rem;color:var(--muted);margin-bottom:6px;">
+            進度：${Math.min(labStepIdx, totalSteps)} / ${totalSteps} 步
+          </div>
+          <div class="lab-term">
+            <div class="lab-log">${logsHtml || `<span style="color:#64748b;">請輸入第一步指令後按 Enter 驗證...</span>`}</div>
+            ${!doneLab ? `
+              <div class="lab-input-row">
+                <span class="lab-prompt">${escapeHtml(curStep.prompt)}</span>
+                <input id="labInput" class="lab-input" type="text" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="輸入指令..." />
+              </div>
+              ${labShowHint ? `<div class="lab-hint-box">💡 提示：${escapeHtml(curStep.hint)}<br>參考指令：<code>${escapeHtml(curStep.cmd)}</code></div>` : ""}
+              <div class="lab-actions">
+                <button id="labHintBtn" class="mini-btn">顯示提示</button>
+                <button id="labEnterBtn" class="mini-btn primary">Enter 驗證</button>
+              </div>
+            ` : `<div style="color:#4ade80;font-weight:700;">✅ 此 Lab 所有步驟皆已完成！</div>`}
+          </div>
+        `;
+        answerTitle = doneLab ? "✅ 已完成 Lab 練習！" : "";
+      } else if (isDragDrop) {
         badgeHtml += `<span class="badge drag">拖拉配對</span>`;
         const mapping = record ? record.mapping : ddDraft;
         const placedCount = Object.keys(mapping).length;
@@ -791,7 +868,46 @@
         renderQuiz();
       });
 
-      if (isDragDrop && !record) {
+      if (isLab) {
+        const inputEl = document.getElementById("labInput");
+        const checkLabCmd = () => {
+          if (!inputEl) return;
+          const val = (inputEl.value || "").trim().toLowerCase().replace(/\s+/g, " ");
+          if (!val) return;
+          const step = q.steps[labStepIdx];
+          const validList = [step.cmd, ...(step.aliases || [])].map(s => s.trim().toLowerCase().replace(/\s+/g, " "));
+          if (validList.includes(val)) {
+            labLogs.push({ ok: true, text: `${step.prompt} ${inputEl.value.trim()}  [OK]` });
+            labStepIdx++;
+            labShowHint = false;
+            if (labStepIdx >= q.steps.length) {
+              state.answers[q.id] = { correct: true, selected: [0] };
+              saveState();
+            }
+          } else {
+            labLogs.push({ ok: false, text: `${step.prompt} ${inputEl.value.trim()}  [錯誤，可按提示]` });
+          }
+          renderQuiz();
+          const nextInput = document.getElementById("labInput");
+          if (nextInput) nextInput.focus();
+        };
+
+        if (inputEl) {
+          inputEl.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") checkLabCmd();
+          });
+        }
+        const enterBtn = document.getElementById("labEnterBtn");
+        if (enterBtn) enterBtn.addEventListener("click", checkLabCmd);
+
+        const hintBtn = document.getElementById("labHintBtn");
+        if (hintBtn) {
+          hintBtn.addEventListener("click", () => {
+            labShowHint = !labShowHint;
+            renderQuiz();
+          });
+        }
+      } else if (isDragDrop && !record) {
         card.querySelectorAll("[data-dd-item]").forEach(btn => {
           btn.addEventListener("click", () => {
             const idx = Number(btn.dataset.ddItem);

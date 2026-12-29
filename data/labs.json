@@ -1,0 +1,44 @@
+{
+  "id": "ccna_labs",
+  "title": "CCNA Lab 實作指令模擬",
+  "source": "ExamTopics 200-301 SIMULATION",
+  "questions": [
+    {
+      "id": "LAB-Q808",
+      "ref": "Q808 (SIMULATION)",
+      "type": "lab",
+      "category": "Trunk & LACP Lab",
+      "image": "images/lab_q808_1.png",
+      "question_en": "Tasks: All ports are pre-configured as 802.1q trunks. VLANs 56 & 77 Allowed, VLAN 99 Untagged.\n1. Configure SW-1 & SW-2 ports e0/1 and e0/2 to permit only the allowed VLANs.\n2. Configure SW-3 & SW-4 port e0/2 to permit only the allowed VLANs.\n3. Configure SW-1 & SW-2 e0/1 ports to send and receive untagged traffic over VLAN 99.\n4. Configure SW-3 & SW-4 ports e0/0 and e0/1 for LACP (immediately negotiate) as Po34.\n5. Permit only the allowed VLANs on the new link (Po34) and save to NVRAM.",
+      "question_zh": "任務說明（所有埠已預設為 802.1q Trunk；允許 VLAN 56、77，Native VLAN 99）：\n1. 在 SW-1 與 SW-2 的 e0/1、e0/2 僅允許 56, 77, 99。\n2. 在 SW-3 與 SW-4 的 e0/2 僅允許 56, 77, 99。\n3. 在 SW-1 與 SW-2 的 e0/1 設定 Native VLAN 為 99。\n4. 在 SW-3 與 SW-4 的 e0/0、e0/1 設定 LACP 主動協商建立 Po34。\n5. 在 Po34 上僅允許 VLAN 56, 77, 99，並儲存設定。",
+      "steps": [
+        { "prompt": "SW-1>", "cmd": "en", "aliases": ["enable"], "hint": "進入特權模式" },
+        { "prompt": "SW-1#", "cmd": "conf t", "aliases": ["config t", "configure terminal"], "hint": "進入全域設定模式" },
+        { "prompt": "SW-1(config)#", "cmd": "int e0/1", "aliases": ["interface e0/1", "interface ethernet0/1"], "hint": "進入 SW-1 介面 e0/1" },
+        { "prompt": "SW-1(config-if)#", "cmd": "switchport trunk allowed vlan 56,77,99", "hint": "設定 Trunk 允許 VLAN 56,77,99" },
+        { "prompt": "SW-1(config-if)#", "cmd": "switchport trunk native vlan 99", "hint": "設定 e0/1 的 Native VLAN 為 99" },
+        { "prompt": "SW-1(config-if)#", "cmd": "int e0/2", "aliases": ["interface e0/2", "interface ethernet0/2"], "hint": "進入 SW-1 介面 e0/2" },
+        { "prompt": "SW-1(config-if)#", "cmd": "switchport trunk allowed vlan 56,77,99", "hint": "設定 e0/2 允許 VLAN 56,77,99" },
+        { "prompt": "SW-1(config-if)#", "cmd": "end", "hint": "回到特權模式" },
+        { "prompt": "SW-1#", "cmd": "wr", "aliases": ["write", "write memory", "copy run start", "copy running-config startup-config"], "hint": "儲存設定到 NVRAM" },
+
+        { "prompt": "SW-3>", "cmd": "en", "aliases": ["enable"], "hint": "進入 SW-3 特權模式" },
+        { "prompt": "SW-3#", "cmd": "conf t", "aliases": ["config t", "configure terminal"], "hint": "進入全域設定模式" },
+        { "prompt": "SW-3(config)#", "cmd": "int range e0/0-1", "aliases": ["int range e0-1", "interface range e0/0-1", "interface range e0/0 - 1"], "hint": "同時選取 e0/0 與 e0/1" },
+        { "prompt": "SW-3(config-if-range)#", "cmd": "channel-group 34 mode active", "hint": "使用開放標準 LACP 並主動協商 (active)" },
+        { "prompt": "SW-3(config-if-range)#", "cmd": "int po34", "aliases": ["interface po34", "interface port-channel 34"], "hint": "進入 Port-channel 34 邏輯介面" },
+        { "prompt": "SW-3(config-if)#", "cmd": "switchport trunk allowed vlan 56,77,99", "hint": "在 Po34 上允許 VLAN 56,77,99" },
+        { "prompt": "SW-3(config-if)#", "cmd": "int e0/2", "aliases": ["interface e0/2"], "hint": "進入 SW-3 介面 e0/2" },
+        { "prompt": "SW-3(config-if)#", "cmd": "switchport trunk allowed vlan 56,77,99", "hint": "設定 e0/2 允許 VLAN 56,77,99" },
+        { "prompt": "SW-3(config-if)#", "cmd": "end", "hint": "回到特權模式" },
+        { "prompt": "SW-3#", "cmd": "wr", "aliases": ["write", "copy run start"], "hint": "儲存 SW-3 設定到 NVRAM" }
+      ],
+      "explanation_en": "Repeat the exact same commands from SW-1 on SW-2, and from SW-3 on SW-4. Always remember to save with 'wr' or 'copy run start' before exiting the lab.",
+      "explanation_zh": "SW-2 的設定與 SW-1 完全相同；SW-4 的設定與 SW-3 完全相同。做完所有設定後記得一定要存檔（wr 或 copy run start）。",
+      "keywords": ["LACP", "channel-group active", "Po34", "native vlan 99", "allowed vlan"]
+    }
+  ]
+}
+```[cite: 307, 308, 309, 310]
+
+---
