@@ -25,6 +25,7 @@
       --bad-soft: rgba(239, 68, 68, 0.18);
       --bad-text: #fee2e2;
       --warn: #f59e0b;
+      --warn-soft: rgba(245, 158, 11, 0.16);
       --border: #334155;
       --kw-bg: #0f172a;
       --kw-text: #7dd3fc;
@@ -48,6 +49,7 @@
       --bad-soft: rgba(220, 38, 38, 0.1);
       --bad-text: #7f1d1d;
       --warn: #d97706;
+      --warn-soft: rgba(217, 119, 6, 0.12);
       --border: #cbd5e1;
       --kw-bg: #e0f2fe;
       --kw-text: #0369a1;
@@ -178,19 +180,13 @@
       font-size: 0.78rem;
     }
 
-    .badge.multi {
-      background: rgba(245, 158, 11, 0.16);
-      color: var(--warn);
-    }
+    .badge.multi { background: var(--warn-soft); color: var(--warn); }
+    .badge.drag { background: rgba(168, 85, 247, 0.16); color: #c084fc; }
 
     .mini-btn { padding: 5px 10px; font-size: 0.82rem; border-radius: 8px; }
     .mini-btn.saved { color: var(--warn); border-color: var(--warn); }
 
-    .q-img-wrap {
-      margin: 12px 0;
-      text-align: center;
-    }
-
+    .q-img-wrap { margin: 12px 0; text-align: center; }
     .q-img {
       max-width: 100%;
       border-radius: 10px;
@@ -198,7 +194,6 @@
       background: #ffffff;
       cursor: zoom-in;
     }
-
     .q-img-hint { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
 
     .q-code {
@@ -246,9 +241,103 @@
     }
 
     .opt-key { min-width: 24px; font-weight: 700; color: var(--accent); }
-
     .opt-btn.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok-text); }
     .opt-btn.wrong { background: var(--bad-soft); border-color: var(--bad); color: var(--bad-text); }
+
+    /* 拖拉配對 (Tap-to-Match) 專用樣式 */
+    .dd-hint {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .dd-pool {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .dd-item {
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      background: var(--card-sub);
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dd-item.picking {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .dd-item.assigned {
+      opacity: 0.85;
+    }
+
+    .dd-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .dd-targets {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 520px) {
+      .dd-targets { grid-template-columns: 1fr 1fr; }
+    }
+
+    .dd-target-box {
+      border: 2px dashed var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      background: var(--card-sub);
+      min-height: 76px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .dd-target-box.ready {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .dd-target-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .dd-placed {
+      font-size: 0.83rem;
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      margin-top: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dd-placed.ok { border-color: var(--ok); background: var(--ok-soft); color: var(--ok-text); }
+    .dd-placed.bad { border-color: var(--bad); background: var(--bad-soft); color: var(--bad-text); }
 
     .submit-row { margin-top: 12px; }
     .submit-row button { width: 100%; }
@@ -299,7 +388,6 @@
     .empty { text-align: center; color: var(--muted); padding: 36px 16px; }
     .footer-note { text-align: center; font-size: 0.78rem; color: var(--muted); margin-top: 18px; }
 
-    /* 全螢幕圖片放大檢視 */
     .lightbox {
       position: fixed;
       inset: 0;
@@ -320,7 +408,7 @@
     <header>
       <div>
         <h1>CCNA (200-301) 互動複習</h1>
-        <div class="subtitle">支援單選 / 複選 / 拓撲圖放大 / CLI 排版 / 自動存檔</div>
+        <div class="subtitle">單選 / 複選 / 拖拉配對 / 拓撲圖放大 / CLI 排版 / 自動存檔</div>
       </div>
       <button id="themeBtn" class="ghost mini-btn">☀️ 亮色</button>
     </header>
@@ -370,7 +458,7 @@
   </div>
 
   <script>
-    const STORAGE_KEY = "ccna_study_pwa_v3";
+    const STORAGE_KEY = "ccna_study_pwa_v4";
 
     const defaultState = {
       theme: "dark",
@@ -379,7 +467,7 @@
       currentTopicId: "",
       currentIndex: 0,
       customTopics: {},
-      answers: {},   // { [qId]: { selected: number[], correct: boolean } }
+      answers: {},
       bookmarks: {}
     };
 
@@ -395,7 +483,9 @@
 
     let state = loadState();
     let loadedTopics = {};
-    let multiDraft = []; // 暫存當前複選題的勾選項目
+    let multiDraft = [];
+    let ddDraft = {};       // { [itemIdx]: targetIdx }
+    let ddPicking = null;   // 目前點選中的左側項目 index
 
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -406,7 +496,6 @@
       document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️ 亮色" : "🌙 暗色";
     }
 
-    // 相容單選數字 (1) 與陣列 ([1, 3])
     function normalizeAnswer(ans) {
       if (Array.isArray(ans)) return [...ans].map(Number).sort((a, b) => a - b);
       return [Number(ans)];
@@ -508,6 +597,12 @@
       document.getElementById("statWrong").textContent = `${wrong}`;
     }
 
+    function clearDrafts() {
+      multiDraft = [];
+      ddDraft = {};
+      ddPicking = null;
+    }
+
     function renderQuiz() {
       renderStats();
       const card = document.getElementById("quizCard");
@@ -522,41 +617,9 @@
       if (state.currentIndex < 0) state.currentIndex = list.length - 1;
 
       const q = list[state.currentIndex];
-      const ansArr = normalizeAnswer(q.answer);
-      const isMulti = q.type === "multi" || ansArr.length > 1;
+      const isDragDrop = q.type === "dragdrop" && Array.isArray(q.items) && Array.isArray(q.targets);
       const record = state.answers[q.id];
-      const recordSelected = record ? normalizeAnswer(record.selected) : [];
       const isBookmarked = !!state.bookmarks[q.id];
-
-      const optionsHtml = q.options.map((opt, idx) => {
-        let cls = "opt-btn";
-        if (record) {
-          if (ansArr.includes(idx)) cls += " correct";
-          else if (recordSelected.includes(idx)) cls += " wrong";
-        } else if (isMulti && multiDraft.includes(idx)) {
-          cls += " selected";
-        }
-        const key = opt.slice(0, 2);
-        const text = escapeHtml(opt.slice(2).trim());
-        return `<button class="${cls}" data-opt="${idx}"><span class="opt-key">${key}</span><span>${text}</span></button>`;
-      }).join("");
-
-      const answerLetters = ansArr.map(i => q.options[i].slice(0, 1)).join(", ");
-      const expEn = formatSentences(q.explanation_en || q.explanation || "");
-      const expZh = formatSentences(q.explanation_zh || "");
-
-      const explainHtml = record ? `
-        <div class="explain-box">
-          <div class="explain-title" style="color:${record.correct ? 'var(--ok)' : 'var(--bad)'}">
-            ${record.correct ? "✅ 答對了！" : "❌ 答錯了"}（正解：${answerLetters}）
-          </div>
-          ${expEn ? `<div class="explain-label">EN 解析</div><div class="explain-block">${escapeHtml(expEn)}</div>` : ""}
-          ${expZh ? `<div class="explain-label">中文解析</div><div class="explain-block">${escapeHtml(expZh)}</div>` : ""}
-          <div class="keywords">
-            ${(q.keywords || []).map(k => `<span class="kw">${escapeHtml(k)}</span>`).join("")}
-          </div>
-        </div>
-      ` : "";
 
       const imageHtml = q.image ? `
         <div class="q-img-wrap">
@@ -567,17 +630,104 @@
 
       const codeHtml = q.code ? `<pre class="q-code">${escapeHtml(q.code)}</pre>` : "";
 
-      const submitBtnHtml = isMulti && !record ? `
-        <div class="submit-row">
-          <button id="submitMultiBtn" class="primary">送出答案（已選 ${multiDraft.length} / ${ansArr.length} 項）</button>
+      const expEn = formatSentences(q.explanation_en || q.explanation || "");
+      const expZh = formatSentences(q.explanation_zh || "");
+
+      let bodyHtml = "";
+      let badgeHtml = `<span class="badge">${escapeHtml(q.category || "CCNA")}</span>`;
+      let answerTitle = "";
+
+      if (isDragDrop) {
+        badgeHtml += `<span class="badge drag" style="margin-left:4px;">拖拉配對</span>`;
+        const mapping = record ? record.mapping : ddDraft;
+        const placedCount = Object.keys(mapping).length;
+
+        const poolHtml = q.items.map((item, idx) => {
+          const targetIdx = mapping[idx];
+          const isPicked = ddPicking === idx;
+          const tag = targetIdx !== undefined ? `<span class="dd-tag">${escapeHtml(q.targets[targetIdx])}</span>` : "";
+          return `
+            <button class="dd-item ${isPicked ? 'picking' : ''} ${targetIdx !== undefined ? 'assigned' : ''}" data-dd-item="${idx}">
+              <span>${escapeHtml(item)}</span>
+              ${tag}
+            </button>
+          `;
+        }).join("");
+
+        const targetsHtml = q.targets.map((tName, tIdx) => {
+          const placedItems = q.items
+            .map((label, iIdx) => ({ label, iIdx }))
+            .filter(({ iIdx }) => mapping[iIdx] === tIdx)
+            .map(({ label, iIdx }) => {
+              let cls = "dd-placed";
+              let icon = "×";
+              if (record) {
+                const isRight = Number(q.answer[String(iIdx)]) === tIdx;
+                cls += isRight ? " ok" : " bad";
+                icon = isRight ? "✓" : `✗ (應為 ${escapeHtml(q.targets[q.answer[String(iIdx)]])})`;
+              }
+              return `<div class="${cls}" data-dd-remove="${iIdx}"><span>${escapeHtml(label)}</span><span>${icon}</span></div>`;
+            }).join("");
+
+          return `
+            <div class="dd-target-box ${ddPicking !== null && !record ? 'ready' : ''}" data-dd-target="${tIdx}">
+              <div class="dd-target-title">${escapeHtml(tName)}</div>
+              ${placedItems || `<div style="font-size:0.78rem;color:var(--muted);">點選上方項目後，再點此處放入</div>`}
+            </div>
+          `;
+        }).join("");
+
+        bodyHtml = `
+          <div class="dd-hint">${record ? "已完成批改（綠色為正確、紅色為錯誤）。" : "操作方式：先點上方描述項目，再點下方對應分類即可完成配對。"}</div>
+          <div class="dd-pool">${poolHtml}</div>
+          <div class="dd-targets">${targetsHtml}</div>
+          ${!record ? `<div class="submit-row"><button id="submitDdBtn" class="primary">送出配對答案（已完成 ${placedCount} / ${q.items.length} 項）</button></div>` : ""}
+        `;
+
+        answerTitle = record ? (record.correct ? "✅ 全部配對正確！" : "❌ 部分配對有誤，請看上方紅綠標示") : "";
+      } else {
+        const ansArr = normalizeAnswer(q.answer);
+        const isMulti = q.type === "multi" || ansArr.length > 1;
+        const recordSelected = record ? normalizeAnswer(record.selected) : [];
+        if (isMulti) badgeHtml += `<span class="badge multi" style="margin-left:4px;">複選 · 選 ${ansArr.length} 項</span>`;
+
+        const optionsHtml = q.options.map((opt, idx) => {
+          let cls = "opt-btn";
+          if (record) {
+            if (ansArr.includes(idx)) cls += " correct";
+            else if (recordSelected.includes(idx)) cls += " wrong";
+          } else if (isMulti && multiDraft.includes(idx)) {
+            cls += " selected";
+          }
+          const key = opt.slice(0, 2);
+          const text = escapeHtml(opt.slice(2).trim());
+          return `<button class="${cls}" data-opt="${idx}"><span class="opt-key">${key}</span><span>${text}</span></button>`;
+        }).join("");
+
+        const answerLetters = ansArr.map(i => q.options[i].slice(0, 1)).join(", ");
+        answerTitle = record ? `${record.correct ? "✅ 答對了！" : "❌ 答錯了"}（正解：${answerLetters}）` : "";
+
+        bodyHtml = `
+          <div class="options">${optionsHtml}</div>
+          ${isMulti && !record ? `<div class="submit-row"><button id="submitMultiBtn" class="primary">送出答案（已選 ${multiDraft.length} / ${ansArr.length} 項）</button></div>` : ""}
+        `;
+      }
+
+      const explainHtml = record ? `
+        <div class="explain-box">
+          <div class="explain-title" style="color:${record.correct ? 'var(--ok)' : 'var(--bad)'}">${answerTitle}</div>
+          ${expEn ? `<div class="explain-label">EN 解析</div><div class="explain-block">${escapeHtml(expEn)}</div>` : ""}
+          ${expZh ? `<div class="explain-label">中文解析</div><div class="explain-block">${escapeHtml(expZh)}</div>` : ""}
+          <div class="keywords">
+            ${(q.keywords || []).map(k => `<span class="kw">${escapeHtml(k)}</span>`).join("")}
+          </div>
         </div>
       ` : "";
 
       card.innerHTML = `
         <div class="q-meta">
           <div>
-            <span class="badge">${escapeHtml(q.category || "CCNA")}</span>
-            ${isMulti ? `<span class="badge multi" style="margin-left:4px;">複選 · 選 ${ansArr.length} 項</span>` : ""}
+            ${badgeHtml}
             <span style="margin-left:6px;">${escapeHtml(q.ref || q.id)} · ${state.currentIndex + 1} / ${list.length}</span>
           </div>
           <div class="meta-actions">
@@ -589,8 +739,7 @@
         ${state.showZh && q.question_zh ? `<div class="q-zh">${escapeHtml(q.question_zh)}</div>` : ""}
         ${imageHtml}
         ${codeHtml}
-        <div class="options">${optionsHtml}</div>
-        ${submitBtnHtml}
+        ${bodyHtml}
         ${explainHtml}
         <div class="nav-row">
           <button id="prevBtn">← 上一題</button>
@@ -612,40 +761,77 @@
         renderQuiz();
       });
 
-      card.querySelectorAll("[data-opt]").forEach(btn => {
-        btn.addEventListener("click", () => {
-          if (record) return;
-          const idx = Number(btn.dataset.opt);
-          if (isMulti) {
-            if (multiDraft.includes(idx)) {
-              multiDraft = multiDraft.filter(v => v !== idx);
-            } else {
-              multiDraft.push(idx);
-            }
+      if (isDragDrop && !record) {
+        card.querySelectorAll("[data-dd-item]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.ddItem);
+            ddPicking = ddPicking === idx ? null : idx;
             renderQuiz();
-          } else {
-            state.answers[q.id] = {
-              selected: [idx],
-              correct: isSameArray([idx], ansArr)
-            };
+          });
+        });
+
+        card.querySelectorAll("[data-dd-target]").forEach(box => {
+          box.addEventListener("click", (e) => {
+            if (e.target.closest("[data-dd-remove]")) return;
+            if (ddPicking === null) return;
+            ddDraft[ddPicking] = Number(box.dataset.ddTarget);
+            ddPicking = null;
+            renderQuiz();
+          });
+        });
+
+        card.querySelectorAll("[data-dd-remove]").forEach(el => {
+          el.addEventListener("click", (e) => {
+            e.stopPropagation();
+            delete ddDraft[Number(el.dataset.ddRemove)];
+            renderQuiz();
+          });
+        });
+
+        const submitDdBtn = document.getElementById("submitDdBtn");
+        if (submitDdBtn) {
+          submitDdBtn.addEventListener("click", () => {
+            if (Object.keys(ddDraft).length < q.items.length) {
+              alert("請先把所有項目都配對完成再送出喔！");
+              return;
+            }
+            const allCorrect = q.items.every((_, idx) => Number(q.answer[String(idx)]) === ddDraft[idx]);
+            state.answers[q.id] = { mapping: { ...ddDraft }, correct: allCorrect };
+            clearDrafts();
             saveState();
             renderQuiz();
-          }
-        });
-      });
+          });
+        }
+      } else if (!isDragDrop) {
+        const ansArr = normalizeAnswer(q.answer);
+        const isMulti = q.type === "multi" || ansArr.length > 1;
 
-      const submitBtn = document.getElementById("submitMultiBtn");
-      if (submitBtn) {
-        submitBtn.addEventListener("click", () => {
-          if (multiDraft.length === 0) return;
-          state.answers[q.id] = {
-            selected: [...multiDraft],
-            correct: isSameArray(multiDraft, ansArr)
-          };
-          multiDraft = [];
-          saveState();
-          renderQuiz();
+        card.querySelectorAll("[data-opt]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            if (record) return;
+            const idx = Number(btn.dataset.opt);
+            if (isMulti) {
+              if (multiDraft.includes(idx)) multiDraft = multiDraft.filter(v => v !== idx);
+              else multiDraft.push(idx);
+              renderQuiz();
+            } else {
+              state.answers[q.id] = { selected: [idx], correct: isSameArray([idx], ansArr) };
+              saveState();
+              renderQuiz();
+            }
+          });
         });
+
+        const submitBtn = document.getElementById("submitMultiBtn");
+        if (submitBtn) {
+          submitBtn.addEventListener("click", () => {
+            if (multiDraft.length === 0) return;
+            state.answers[q.id] = { selected: [...multiDraft], correct: isSameArray(multiDraft, ansArr) };
+            clearDrafts();
+            saveState();
+            renderQuiz();
+          });
+        }
       }
 
       document.getElementById("bmBtn").addEventListener("click", () => {
@@ -656,14 +842,14 @@
       });
 
       document.getElementById("prevBtn").addEventListener("click", () => {
-        multiDraft = [];
+        clearDrafts();
         state.currentIndex--;
         saveState();
         renderQuiz();
       });
 
       document.getElementById("nextBtn").addEventListener("click", () => {
-        multiDraft = [];
+        clearDrafts();
         state.currentIndex++;
         saveState();
         renderQuiz();
@@ -683,7 +869,7 @@
     document.getElementById("topicSelect").addEventListener("change", (e) => {
       state.currentTopicId = e.target.value;
       state.currentIndex = 0;
-      multiDraft = [];
+      clearDrafts();
       saveState();
       renderQuiz();
     });
@@ -694,7 +880,7 @@
         chip.classList.add("active");
         state.mode = chip.dataset.mode;
         state.currentIndex = 0;
-        multiDraft = [];
+        clearDrafts();
         saveState();
         renderQuiz();
       });
@@ -714,7 +900,7 @@
         loadedTopics[id] = data;
         state.currentTopicId = id;
         state.currentIndex = 0;
-        multiDraft = [];
+        clearDrafts();
         saveState();
         renderTopics();
         renderQuiz();
@@ -729,7 +915,7 @@
       const topic = loadedTopics[state.currentTopicId];
       if (topic) topic.questions.forEach(q => delete state.answers[q.id]);
       state.currentIndex = 0;
-      multiDraft = [];
+      clearDrafts();
       saveState();
       renderQuiz();
     });
