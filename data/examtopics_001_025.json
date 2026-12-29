@@ -30,37 +30,6 @@
         "OSPF"
       ]
     },
-	{
-  "id": "ET-Q003",
-  "ref": "Q3 (Drag & Drop)",
-  "type": "dragdrop",
-  "category": "Network Fundamentals",
-  "question_en": "Drag and drop the descriptions of file-transfer protocols from the left onto the correct protocols on the right.",
-  "question_zh": "將左側的檔案傳輸協定描述配對到右側正確的協定（FTP / TFTP）。",
-  "items": [
-    "provides reliability when loading an IOS image upon boot up",
-    "does not require user authentication",
-    "uses port 69",
-    "uses ports 20 and 21",
-    "uses TCP",
-    "uses UDP"
-  ],
-  "targets": [
-    "FTP",
-    "TFTP"
-  ],
-  "answer": {
-    "0": 0,
-    "1": 1,
-    "2": 1,
-    "3": 0,
-    "4": 0,
-    "5": 1
-  },
-  "explanation_en": "FTP uses TCP ports 20 and 21 and provides reliability when loading an IOS image. TFTP uses UDP port 69 and does not require user authentication.",
-  "explanation_zh": "FTP 使用 TCP 連接埠 20 與 21，並能在開機載入 IOS 映像檔時提供可靠傳輸。TFTP 則使用 UDP 連接埠 69，且不需要使用者身分驗證。",
-  "keywords": ["FTP", "TFTP", "TCP", "UDP", "port 69", "ports 20 and 21"]
-},
     {
       "id": "ET-Q002",
       "ref": "Q2",
@@ -90,23 +59,30 @@
     {
       "id": "ET-Q003",
       "ref": "Q3 (Drag & Drop)",
-      "type": "multi",
+      "type": "dragdrop",
       "category": "Network Fundamentals",
-      "question_en": "DRAG DROP (Converted to Multiple Choice) - Which THREE descriptions correctly apply to FTP?",
-      "question_zh": "拖曳題（轉為多選題）- 以下哪三個描述正確符合 FTP（而非 TFTP）？",
-      "options": [
-        "A. provides reliability when loading an IOS image upon boot up",
-        "B. does not require user authentication",
-        "C. uses port 69",
-        "D. uses ports 20 and 21",
-        "E. uses TCP",
-        "F. uses UDP"
+      "question_en": "Drag and drop the descriptions of file-transfer protocols from the left onto the correct protocols on the right.",
+      "question_zh": "將左側的檔案傳輸協定描述配對到右側正確的協定（FTP / TFTP）。",
+      "items": [
+        "provides reliability when loading an IOS image upon boot up",
+        "does not require user authentication",
+        "uses port 69",
+        "uses ports 20 and 21",
+        "uses TCP",
+        "uses UDP"
       ],
-      "answer": [
-        0,
-        3,
-        4
+      "targets": [
+        "FTP",
+        "TFTP"
       ],
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
       "explanation_en": "FTP uses TCP ports 20 and 21 and provides reliability when loading an IOS image. TFTP uses UDP port 69 and does not require user authentication.",
       "explanation_zh": "FTP 使用 TCP 連接埠 20 與 21，並能在開機載入 IOS 映像檔時提供可靠傳輸。TFTP 則使用 UDP 連接埠 69，且不需要使用者身分驗證。",
       "keywords": [
@@ -148,26 +124,38 @@
     {
       "id": "ET-Q005",
       "ref": "Q5 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv4 Subnetting",
-      "question_en": "DRAG DROP (Converted to Single Choice) - Which usable host range correctly matches the subnet 172.28.228.144/23?",
-      "question_zh": "拖曳題（轉為單選題）- 哪一個可用主機範圍正確對應到 172.28.228.144/23 網段？",
-      "options": [
-        "A. 172.28.192.1 - 172.28.255.254",
-        "B. 172.28.224.1 - 172.28.231.254",
-        "C. 172.28.228.1 - 172.28.229.254",
-        "D. 172.28.228.129 - 172.28.228.254"
+      "question_en": "Drag and drop the IPv4 network subnets from the left onto the correct usable host ranges on the right.",
+      "question_zh": "將左側的 IPv4 子網路配對到右側正確的可用主機範圍。",
+      "items": [
+        "172.28.228.144/18",
+        "172.28.228.144/21",
+        "172.28.228.144/23",
+        "172.28.228.144/25",
+        "172.28.228.144/29"
       ],
-      "answer": [
-        2
+      "targets": [
+        "172.28.228.1 - 172.28.229.254",
+        "172.28.224.1 - 172.28.231.254",
+        "172.28.228.129 - 172.28.228.254",
+        "172.28.228.145 - 172.28.228.150",
+        "172.28.192.1 - 172.28.255.254"
       ],
-      "explanation_en": "A /23 mask has an increment of 2 in the 3rd octet. So the network address is 172.28.228.0, the broadcast address is 172.28.229.255, and the usable host range is 172.28.228.1 - 172.28.229.254. Reference matches: /18 (192.1-255.254), /21 (224.1-231.254), /25 (228.129-228.254), /29 (228.145-228.150).",
-      "explanation_zh": "/23 在第三個 octet 的增量為 2。因此網路位址為 172.28.228.0，廣播位址為 172.28.229.255，可用範圍是 172.28.228.1 - 172.28.229.254。其他配對補充：/18 (192.1-255.254)、/21 (224.1-231.254)、/25 (228.129-228.254)、/29 (228.145-228.150)。",
+      "answer": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 2,
+        "4": 3
+      },
+      "explanation_en": "Find the increment and network address for each mask. /18 (inc 64 in 3rd octet): 172.28.192.0 -> .192.1 to .255.254. /21 (inc 8 in 3rd): 172.28.224.0 -> .224.1 to .231.254. /23 (inc 2 in 3rd): 172.28.228.0 -> .228.1 to .229.254. /25 (inc 128 in 4th): 172.28.228.128 -> .129 to .254. /29 (inc 8 in 4th): 172.28.228.144 -> .145 to .150.",
+      "explanation_zh": "找出每個遮罩的增量與網路位址：/18（第三組增量 64）為 172.28.192.0，可用範圍 .192.1~.255.254。/21（第三組增量 8）為 172.28.224.0，可用範圍 .224.1~.231.254。/23（第三組增量 2）為 172.28.228.0，可用範圍 .228.1~.229.254。/25（第四組增量 128）為 172.28.228.128，可用範圍 .129~.254。/29（第四組增量 8）為 172.28.228.144，可用範圍 .145~.150。",
       "keywords": [
         "subnetting",
         "usable host range",
-        "/23",
-        "increment"
+        "increment",
+        "CIDR"
       ]
     },
     {
@@ -322,27 +310,40 @@
     {
       "id": "ET-Q012",
       "ref": "Q12 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Linux & Networking",
       "code": "[root@HostTest ~]# ip route\ndefault via 192.168.1.193 dev eth1 proto static metric 1\n192.168.1.0/26 dev eth1 proto kernel scope link src 192.168.1.200\n[root@HostTest ~]# ip addr show eth1\neth1:\n  link/ether 00:0C:22:83:79:A3 brd ff:ff:ff:ff:ff:ff\n  inet 192.168.1.200/26 brd 192.168.1.255 scope global eth1",
-      "question_en": "Refer to the exhibit. Which value correctly identifies the NIC vendor OUI?",
-      "question_zh": "參考附圖的 Linux 指令輸出。哪一個數值正確代表網卡製造商 OUI（NIC vendor OUI）？",
-      "options": [
-        "A. 192.168.1.193",
-        "B. 192.168.1.200",
-        "C. 00:0C:22",
-        "D. 255.255.255.192"
+      "question_en": "Refer to the exhibit. Drag and drop the networking parameters from the left onto the correct values on the right.",
+      "question_zh": "參考附圖的 Linux 指令輸出。將左側的網路參數配對到右側正確的數值。",
+      "items": [
+        "default gateway",
+        "host IP address",
+        "NIC MAC address",
+        "NIC vendor OUI",
+        "subnet mask"
       ],
-      "answer": [
-        2
+      "targets": [
+        "00:0C:22",
+        "00:0C:22:83:79:A3",
+        "192.168.1.193",
+        "192.168.1.200",
+        "255.255.255.192"
       ],
-      "explanation_en": "The OUI (Organizationally Unique Identifier) is the first 24 bits (3 bytes / 6 hex digits) of the MAC address: 00:0C:22. Other mappings: default gateway = 192.168.1.193, host IP = 192.168.1.200, subnet mask (/26) = 255.255.255.192, NIC MAC = 00:0C:22:83:79:A3.",
-      "explanation_zh": "OUI（組織唯一識別碼）是 MAC 位址的前 24 位元（前 6 個十六進位字元）：00:0C:22。其他對應：預設閘道 = 192.168.1.193、主機 IP = 192.168.1.200、子網遮罩（/26）= 255.255.255.192、完整 MAC = 00:0C:22:83:79:A3。",
+      "answer": {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 0,
+        "4": 4
+      },
+      "explanation_en": "'ip route' shows the default gateway (192.168.1.193). 'ip addr show eth1' shows the host IP (192.168.1.200), prefix /26 (255.255.255.192), full NIC MAC address (00:0C:22:83:79:A3), and the vendor OUI which is the first 3 bytes (00:0C:22).",
+      "explanation_zh": "ip route 顯示預設閘道（192.168.1.193）。ip addr show eth1 顯示主機 IP（192.168.1.200）、遮罩 /26（255.255.255.192）、完整 MAC 位址（00:0C:22:83:79:A3），而廠商 OUI 為 MAC 的前 3 個位元組（00:0C:22）。",
       "keywords": [
         "OUI",
         "ip route",
         "ip addr show",
-        "MAC address"
+        "MAC address",
+        "default gateway"
       ]
     },
     {
@@ -664,6 +665,3 @@
     }
   ]
 }
-
-
-
