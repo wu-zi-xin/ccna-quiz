@@ -1,0 +1,23 @@
+{
+  "id": "layer2_switching",
+  "title": "Layer 2 交換與 VLAN (範例)",
+  "source": "自訂 PDF 整理",
+  "questions": [
+    {
+      "id": "L2-Q001",
+      "ref": "Q001",
+      "category": "VLAN & Trunking",
+      "question_en": "Which protocol is used to encapsulate VLAN tags on a trunk link?",
+      "question_zh": "Trunk 鏈路使用哪個協定封裝 VLAN 標籤？",
+      "options": [
+        "A. IEEE 802.1Q",
+        "B. IEEE 802.3af",
+        "C. STP",
+        "D. ARP"
+      ],
+      "answer": 0,
+      "explanation": "IEEE 802.1Q is the standard protocol for VLAN tagging on trunk links.",
+      "keywords": ["802.1Q", "Trunk", "VLAN Tagging"]
+    }
+  ]
+}
