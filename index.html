@@ -775,7 +775,7 @@
           <div class="dd-hint">${record ? "已完成批改（綠色為正確、紅色為錯誤）。" : "操作方式：先點上方描述項目，再點下方對應分類即可完成配對。"}</div>
           <div class="dd-pool">${poolHtml}</div>
           <div class="dd-targets">${targetsHtml}</div>
-          ${!record ? `<div class="submit-row"><button id="submitDdBtn" class="primary">送出配對答案（已完成 ${placedCount} / ${q.items.length} 項）</button></div>` : ""}
+          ${!record ? `<div class="submit-row"><button id="submitDdBtn" class="primary">送出配對答案（已完成 ${placedCount} / ${Object.keys(q.answer).length} 項）</button></div>` : ""}
         `;
 
         answerTitle = record ? (record.correct ? "✅ 全部配對正確！" : "❌ 部分配對有誤，請看上方紅綠標示") : "";
@@ -937,11 +937,13 @@
         const submitDdBtn = document.getElementById("submitDdBtn");
         if (submitDdBtn) {
           submitDdBtn.addEventListener("click", () => {
-            if (Object.keys(ddDraft).length < q.items.length) {
-              alert("請先把所有項目都配對完成再送出喔！");
+            const requiredKeys = Object.keys(q.answer); // 只檢查答案裡有要求的項目
+            if (Object.keys(ddDraft).length === 0) {
+              alert("請至少配對一項再送出喔！");
               return;
             }
-            const allCorrect = q.items.every((_, idx) => Number(q.answer[String(idx)]) === ddDraft[idx]);
+            const allCorrect = requiredKeys.every(k => ddDraft[Number(k)] !== undefined && Number(q.answer[k]) === ddDraft[Number(k)]) &&
+                               Object.keys(ddDraft).length === requiredKeys.length;
             state.answers[q.id] = { mapping: { ...ddDraft }, correct: allCorrect };
             clearDrafts();
             saveState();

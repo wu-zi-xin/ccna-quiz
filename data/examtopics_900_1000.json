@@ -263,12 +263,10 @@
         "R2",
         "R3"
       ],
-      "answer": {
-        "0": 1,
+	  "answer": {
         "1": 1,
-        "2": 1,
-        "3": 0,
-        "4": 2,
+        "2": 0,
+        "3": 1,
         "5": 2
       },
       "explanation_en": "Note: The official PDF answer image contains mismatched next-hops in R1/R2 boxes. Look at the topology: R1 reaches Host B (10.10.13.0/25) via R2 (10.10.10.1). R2 reaches Host B via R3 (10.10.10.5) and Host A (10.10.14.0/24) via R1 (10.10.10.2). R3 reaches Host A via R2 (10.10.10.6).",
@@ -1973,12 +1971,10 @@
         "0": 1,
         "1": 1,
         "2": 0,
-        "3": 0,
-        "4": 0,
         "5": 0
       },
-      "explanation_en": "Authentication verifies 'who you are' and performs user validation via TACACS+. Authorization grants access to network assets (such as FTP servers) and restricts the CLI commands a user can perform. (The remaining two statements belong to Accounting.)",
-      "explanation_zh": "• Authentication（驗證）：It verifies \"who you are\".、It performs user validation via TACACS+.\n• Authorization（授權）：It grants access to network assets, such as FTP servers.、It restricts the CLI commands that a user is able to perform.\n（註：records the duration 與 User Access Reporting 屬於 Accounting，本題不需放入。）",
+      "explanation_en": "Authentication verifies 'who you are' and performs user validation via TACACS+. Authorization grants access to network assets (such as FTP servers) and restricts the CLI commands a user can perform. (The remaining two statements belong to Accounting and are left unused.)",
+      "explanation_zh": "• Authentication（驗證）：It verifies \"who you are\".、It performs user validation via TACACS+.\n• Authorization（授權）：It grants access to network assets, such as FTP servers.、It restricts the CLI commands that a user is able to perform.\n（註：records the duration 與 User Access Reporting 屬於 Accounting，留空不選。）",
       "keywords": ["AAA", "Authentication", "Authorization", "TACACS+"]
     },
     {
@@ -2325,12 +2321,10 @@
         "0": 1,
         "1": 1,
         "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "4": 0
       },
-      "explanation_en": "Authentication handles login attempts ('permits and derives login attempts') and supports local, PPP, RADIUS, and TACACS+ options. Authorization assigns per-user attributes and controls/reaches the CLI commands a user can perform. (The remaining two statements belong to Accounting.)",
-      "explanation_zh": "• Authentication（驗證）：It permits and derives login attempts.、It supports local, PPP, RADIUS, and TACACS+ options.\n• Authorization（授權）：It assigns per-user attributes.、It reaches the CLI commands that a user is able to perform.\n（註：records network resources 與 tracks services 屬於 Accounting，本題不需放入。）",
+      "explanation_en": "Authentication handles login attempts ('permits and derives login attempts') and supports local, PPP, RADIUS, and TACACS+ options. Authorization assigns per-user attributes and controls/reaches the CLI commands a user can perform. (The remaining two statements belong to Accounting and are left unused.)",
+      "explanation_zh": "• Authentication（驗證）：It permits and derives login attempts.、It supports local, PPP, RADIUS, and TACACS+ options.\n• Authorization（授權）：It assigns per-user attributes.、It reaches the CLI commands that a user is able to perform.\n（註：records network resources 與 tracks services 屬於 Accounting，留空不選。）",
       "keywords": ["AAA", "Authentication", "Authorization", "RADIUS", "TACACS+"]
     },
     {
@@ -2405,13 +2399,11 @@
       "answer": {
         "0": 1,
         "1": 1,
-        "2": 0,
         "3": 0,
-        "4": 0,
-        "5": 0
+        "4": 0
       },
-      "explanation_en": "Note: The PDF's official answer image mistakenly placed Authentication items inside the Authorization box! Standard definitions: Accounting = 'records the duration of each connection' and 'supports User Access Reporting'. Authorization = 'grants access to network assets, such as FTP servers' and 'limits the services available to a user'.",
-      "explanation_zh": "註：原 PDF 官方解答圖誤將 Authentication 的兩個選項放進 Authorization 框內！以下已修正為標準定義：\n• Accounting（記帳）：It records the duration of each connection.、It supports User Access Reporting.\n• Authorization（授權）：It grants access to network assets, such as FTP servers.、It limits the services available to a user.",
+      "explanation_en": "Note: The PDF's official answer image mistakenly placed Authentication items inside the Authorization box. Standard definitions: Accounting = 'records the duration of each connection' and 'supports User Access Reporting'. Authorization = 'grants access to network assets, such as FTP servers' and 'limits the services available to a user'. (The two Authentication items are left unused.)",
+      "explanation_zh": "註：原 PDF 官方解答圖誤將 Authentication 選項放進 Authorization 框內，此處已修正為標準定義：\n• Accounting（記帳）：It records the duration of each connection.、It supports User Access Reporting.\n• Authorization（授權）：It grants access to network assets, such as FTP servers.、It limits the services available to a user.\n（註：其餘兩項屬於 Authentication，留空不選。）",
       "keywords": ["AAA", "Accounting", "Authorization"]
     },
     {
