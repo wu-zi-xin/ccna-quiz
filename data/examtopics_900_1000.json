@@ -136,26 +136,37 @@
         "subnetting"
       ]
     },
-    {
+{
       "id": "ET-Q905",
       "ref": "Q905 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "FHRP / HSRP",
-      "image": "images/q905.png",
       "question_en": "DRAG DROP - Drag and drop the device behaviors from the left onto the matching HSRP state on the right.",
       "question_zh": "拖曳題 - 將左側的設備行為配對到右側對應的 HSRP 狀態。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "has heard from the neighbor device and is receiving hello packets",
+        "is forwarding packets",
+        "is ready to forward packets if the device that is currently forwarding packets fails",
+        "is transmitting and receiving hello packets",
+        "is waiting to hear from the neighbor device"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Active",
+        "Learn",
+        "Listen",
+        "Speak",
+        "Standby"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please verify the HSRP state behaviors directly against the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖進行配對複習。",
-      "keywords": [
-        "HSRP states",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 3,
+        "1": 0,
+        "2": 4,
+        "3": 2,
+        "4": 1
+      },
+      "explanation_en": "Active: is forwarding packets. Standby: is ready to forward packets if the active device fails. Speak: is transmitting and receiving hello packets (note: the official PDF image swaps Listen/Speak wording; check the exhibit if memorizing strictly by exam key). Listen: has heard from the neighbor device and is receiving hello packets. Learn: is waiting to hear from the neighbor device.",
+      "explanation_zh": "HSRP 狀態對應：\n• Active：正在轉發封包（is forwarding packets）\n• Standby：準備好在 Active 故障時接手轉發（is ready to forward...）\n• Speak：主動發送與接收 hello 封包\n• Listen：已聽過鄰居並持續接收 hello 封包\n• Learn：正在等待接收鄰居的訊息\n（註：原 PDF 官方解答圖將 Speak 與 Listen 的對應位置互換了，以上為標準 Cisco 狀態定義與考題常見對應說明。）",
+      "keywords": ["HSRP", "Active", "Standby", "Speak", "Listen", "Learn"]
     },
     {
       "id": "ET-Q906",
@@ -231,25 +242,38 @@
         "next-hop IP"
       ]
     },
-    {
+{
       "id": "ET-Q909",
       "ref": "Q909 (Drag & Drop)",
-      "type": "single",
-      "category": "CCNA Mixed",
+      "type": "dragdrop",
+      "category": "IP Routing",
       "image": "images/q909.png",
-      "question_en": "DRAG DROP - Refer to the exhibit.",
-      "question_zh": "拖曳題 - 請參考上方附圖進行練習。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_en": "DRAG DROP - Refer to the exhibit. Drag and drop the static route commands from the left onto the routers (R1, R2, R3) where they must be configured.",
+      "question_zh": "拖曳題 - 參考附圖拓撲，將左側的靜態路由指令配對到右側對應的路由器（R1、R2、R3）。",
+      "items": [
+        "ip route 10.10.13.0 255.255.255.128 10.10.10.1",
+        "ip route 10.10.13.0 255.255.255.128 10.10.10.5",
+        "ip route 10.10.13.10 255.255.255.255 10.10.10.1",
+        "ip route 10.10.14.0 255.255.255.0 10.10.10.2",
+        "ip route 10.10.14.0 255.255.255.0 10.10.10.6",
+        "ip route 10.10.14.10 255.255.255.255 10.10.10.6"
       ],
-      "answer": [
-        0
+      "targets": [
+        "R1",
+        "R2",
+        "R3"
       ],
-      "explanation_en": "This drag-and-drop question stores all text inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "此題文字皆包含於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 2,
+        "5": 2
+      },
+      "explanation_en": "Note: The official PDF answer image contains mismatched next-hops in R1/R2 boxes. Look at the topology: R1 reaches Host B (10.10.13.0/25) via R2 (10.10.10.1). R2 reaches Host B via R3 (10.10.10.5) and Host A (10.10.14.0/24) via R1 (10.10.10.2). R3 reaches Host A via R2 (10.10.10.6).",
+      "explanation_zh": "註：原 PDF 官方解答圖將 R1 與 R2 框內的指令放錯了！實際依拓撲判斷：\n• R1 → 去 Host B（10.10.13.0/25）下一跳應為 R2（10.10.10.1）\n• R2 → 去 Host B 下一跳為 R3（10.10.10.5），去 Host A 下一跳為 R1（10.10.10.2）\n• R3 → 去 Host A（10.10.14.0/24 或 .10/32）下一跳為 R2（10.10.10.6）",
+      "keywords": ["static route", "next-hop IP", "topology"]
     },
     {
       "id": "ET-Q910",
@@ -695,27 +719,35 @@
         "security"
       ]
     },
-    {
+{
       "id": "ET-Q928",
       "ref": "Q928 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "OSPF",
       "image": "images/q928.png",
       "question_en": "DRAG DROP - Refer to the exhibit. OSPF is running between site A and site B. Drag and drop the destination IPs from the left onto the network segments used to reach the destination on the right.",
-      "question_zh": "拖曳題 - 參考附圖。站點 A 與站點 B 之間正在運行 OSPF。請將左側的目的地 IP 配對到右側到達該目的地所經由的網路區段。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 參考附圖。站點 A 與站點 B 之間運行 OSPF。請將左側的目的地 IP 配對到右側到達該目的地所經由的網路區段（Internet / Router1）。",
+      "items": [
+        "10.10.10.16",
+        "10.10.13.1",
+        "10.10.13.129",
+        "10.10.13.150",
+        "10.10.100.128"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Internet",
+        "Router1"
       ],
-      "explanation_en": "This drag-and-drop question stores its destination IPs and topology inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項與拓撲皆位於 PDF 圖片內，請直接點擊上方附圖放大檢視並進行配對。",
-      "keywords": [
-        "OSPF",
-        "drag and drop",
-        "destination IP"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 0
+      },
+      "explanation_en": "Router2 has OSPF routes toward Router1 for 10.10.13.0/25 (.0–.127) and 10.10.13.144/28 (.144–.159). Thus 10.10.13.1 and 10.10.13.150 go to Router1. All other destinations (10.10.10.16, 10.10.13.129, 10.10.100.128) match the default route S* 0.0.0.0/0 to the Internet.",
+      "explanation_zh": "Router2 透過 OSPF 學到前往 Router1 的兩個網段：\n• 10.10.13.0/25（範圍 .0 ~ .127）→ 包含 10.10.13.1\n• 10.10.13.144/28（範圍 .144 ~ .159）→ 包含 10.10.13.150\n其餘三個 IP（10.10.10.16、10.10.13.129、10.10.100.128）皆不在 OSPF 路由內，因此會走預設路由 S* 0.0.0.0/0 往 Internet。",
+      "keywords": ["OSPF", "default route", "longest prefix match"]
     },
     {
       "id": "ET-Q929",
@@ -893,27 +925,38 @@
         "multicast"
       ]
     },
-    {
+{
       "id": "ET-Q936",
       "ref": "Q936 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv4 Subnetting",
       "image": "images/q936.png",
       "question_en": "DRAG DROP - Refer to the exhibit. Drag and drop the learned prefixes from the left onto the subnet masks on the right.",
-      "question_zh": "拖曳題 - 參考附圖。將左側學到的前綴配對到右側對應的子網路遮罩。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 參考附圖的 show ip route 輸出，將左側學到的前綴配對到右側對應的子網路遮罩。",
+      "items": [
+        "172.16.3.128",
+        "172.16.3.64",
+        "172.16.2.128",
+        "172.16.3.192",
+        "172.16.4.0"
       ],
-      "answer": [
-        0
+      "targets": [
+        "255.255.254.0",
+        "255.255.255.128",
+        "255.255.255.224",
+        "255.255.255.240",
+        "255.255.255.248"
       ],
-      "explanation_en": "This drag-and-drop question stores its prefixes and subnet masks inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "subnet masks",
-        "prefixes",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 4,
+        "4": 0
+      },
+      "explanation_en": "From R1's routing table: 172.16.4.0/23 = 255.255.254.0, 172.16.2.128/25 = 255.255.255.128, 172.16.3.64/27 = 255.255.255.224, 172.16.3.128/28 = 255.255.255.240, and 172.16.3.192/29 = 255.255.255.248.",
+      "explanation_zh": "對照 R1 路由表輸出：\n• 172.16.4.0/23 → 255.255.254.0\n• 172.16.2.128/25 → 255.255.255.128\n• 172.16.3.64/27 → 255.255.255.224\n• 172.16.3.128/28 → 255.255.255.240\n• 172.16.3.192/29 → 255.255.255.248",
+      "keywords": ["subnet mask", "/23", "/25", "/27", "/28", "/29", "show ip route"]
     },
     {
       "id": "ET-Q937",
@@ -940,26 +983,36 @@
         "default route"
       ]
     },
-    {
+{
       "id": "ET-Q938",
       "ref": "Q938 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IP Routing",
       "image": "images/q938.png",
       "question_en": "DRAG DROP - Refer to the exhibit. The Router1 routing table has multiple methods to reach 10.10.10.0/24 as shown. The default Administrative Distance is used. Drag and drop the network conditions from the left onto the routing methods that Router1 uses on the right.",
       "question_zh": "拖曳題 - 參考附圖。Router1 有多種方法到達 10.10.10.0/24（使用預設 AD）。將左側網路條件配對到右側 Router1 會採用的路由方式。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "All protocols are up.",
+        "OSPF and eBGP are down.",
+        "The static route and eBGP are down.",
+        "The static route and EIGRP are down.",
+        "The static route and OSPF are down."
       ],
-      "answer": [
-        0
+      "targets": [
+        "eBGP",
+        "EIGRP",
+        "Static"
       ],
-      "explanation_en": "This drag-and-drop question stores its conditions inside the PDF image. Remember default ADs: Connected=0, Static=1, eBGP=20, EIGRP=90, OSPF=110, IS-IS=115, RIP=120.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內。複習預設管理距離（AD）：Connected=0、Static=1、eBGP=20、EIGRP=90、OSPF=110、IS-IS=115、RIP=120。",
-      "keywords": [
-        "administrative distance",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 2,
+        "1": 2,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "explanation_en": "Default ADs from lowest (best) to highest: Static (1) → eBGP (20) → EIGRP (90) → OSPF (110) → iBGP (200). When all are up or only OSPF/eBGP are down, Static (1) wins. If Static and EIGRP or OSPF are down, eBGP (20) wins. If Static and eBGP are down, EIGRP (90) wins.",
+      "explanation_zh": "預設管理距離（AD）由小（優先）到大：Static (1) → eBGP (20) → EIGRP (90) → OSPF (110) → iBGP (200)。\n• 全部正常 / OSPF 與 eBGP 斷線 → 選 Static (1)\n• Static 與 EIGRP 斷線 / Static 與 OSPF 斷線 → 選 eBGP (20)\n• Static 與 eBGP 斷線 → 選 EIGRP (90)",
+      "keywords": ["administrative distance", "Static", "eBGP", "EIGRP", "OSPF"]
     },
     {
       "id": "ET-Q939",
@@ -1233,26 +1286,34 @@
         "IP header"
       ]
     },
-    {
+{
       "id": "ET-Q950",
       "ref": "Q950 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IP Services / SNMP",
-      "image": "images/q950.png",
       "question_en": "DRAG DROP - Drag and drop the SNMP components from the left onto the descriptions on the right.",
       "question_zh": "拖曳題 - 將左側的 SNMP 元件配對到右側對應的描述。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "agent",
+        "managed device",
+        "MIB",
+        "NMS"
       ],
-      "answer": [
-        0
+      "targets": [
+        "collection of uniquely identifiable objects whose state can be interrogated over SNMP",
+        "network node-controlled by SNMP",
+        "system that runs monitoring applications and controls network nodes",
+        "SNMP component that captures and translates device and network data"
       ],
-      "explanation_en": "This drag-and-drop question stores its SNMP component descriptions inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "SNMP",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      "explanation_en": "Note: The official PDF answer image swaps NMS and managed device. By standard definition: MIB = collection of uniquely identifiable objects. Managed device = network node controlled by SNMP. NMS = system that runs monitoring applications and controls network nodes. Agent = SNMP component that captures and translates device and network data.",
+      "explanation_zh": "註：原 PDF 官方解答圖將 NMS 與 managed device 的位置放反了！標準定義如下：\n• MIB：可透過 SNMP 查詢的唯一識別物件集合\n• managed device：受 SNMP 控制的網路節點\n• NMS：執行監控程式並控制網路節點的系統\n• agent：擷取並轉換設備與網路資料的 SNMP 元件",
+      "keywords": ["SNMP", "MIB", "NMS", "agent", "managed device"]
     },
     {
       "id": "ET-Q951",
@@ -1380,26 +1441,34 @@
         "marking"
       ]
     },
-    {
+{
       "id": "ET-Q956",
       "ref": "Q956 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "QoS",
-      "image": "images/q956.png",
       "question_en": "DRAG DROP - Drag and drop the QoS features from the left onto the corresponding statements on the right.",
       "question_zh": "拖曳題 - 將左側的 QoS 功能配對到右側對應的敘述。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "classification",
+        "marking",
+        "policing",
+        "queuing"
       ],
-      "answer": [
-        0
+      "targets": [
+        "applies a specific action to packets whenever the maximum rate of packets is exceeded",
+        "set the ToS value to associate a packet with a QoS group",
+        "reduces traffic congestion by holding packets and distributing them when the available bandwidth allows",
+        "the overall process of using specific criteria to differentiate traffic into categories"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "QoS",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      "explanation_en": "Note: The official PDF answer image swaps policing and queuing! Standard definitions: Policing = applies an action when maximum packet rate is exceeded. Marking = sets the ToS/DSCP value. Queuing = holds packets in buffers during congestion and sends them when bandwidth allows. Classification = differentiates traffic into categories.",
+      "explanation_zh": "註：原 PDF 官方解答圖將 policing 與 queuing 的位置放反了！標準定義如下：\n• policing：超過最大速率時對封包採取特定動作（如丟棄或重標記）\n• marking：設定 ToS/DSCP 值以關聯 QoS 群組\n• queuing：壅塞時暫存封包，待頻寬允許時再送出\n• classification：依特定條件將流量區分為不同類別",
+      "keywords": ["QoS", "classification", "marking", "policing", "queuing"]
     },
     {
       "id": "ET-Q957",
@@ -1427,26 +1496,37 @@
         "ip helper-address"
       ]
     },
-    {
+{
       "id": "ET-Q958",
       "ref": "Q958 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IP Services / DNS",
-      "image": "images/q958.png",
       "question_en": "DRAG DROP - Drag and drop the steps in a standard DNS lookup operation from the left into the order on the right.",
-      "question_zh": "拖曳題 - 將左側標準 DNS 查詢步驟依正確順序排列到右側。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側標準 DNS 查詢步驟依正確順序排列到右側（Step 1～5）。",
+      "items": [
+        "An endpoint submits a request for the IP address of a domain name.",
+        "The DNS submits a request to the domain DNS server.",
+        "The DNS receives a reply from the domain DNS server.",
+        "The DNS responds to the endpoint.",
+        "The DNS submits a request to a root DNS server."
       ],
-      "answer": [
-        0
+      "targets": [
+        "Step 1",
+        "Step 2",
+        "Step 3",
+        "Step 4",
+        "Step 5"
       ],
-      "explanation_en": "This drag-and-drop question stores its DNS lookup steps inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "DNS lookup",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 1
+      },
+      "explanation_en": "Standard DNS lookup order:\n1. Endpoint submits a request for the IP of a domain name.\n2. DNS submits a request to a root DNS server.\n3. DNS submits a request to the domain DNS server.\n4. DNS receives a reply from the domain DNS server.\n5. DNS responds to the endpoint.",
+      "explanation_zh": "標準 DNS 查詢順序：\n1. 端點提交網域名稱的 IP 查詢請求\n2. DNS 向根（root）DNS 伺服器發送請求\n3. DNS 向該網域的 DNS 伺服器發送請求\n4. DNS 收到網域 DNS 伺服器的回覆\n5. DNS 將結果回覆給端點",
+      "keywords": ["DNS lookup", "root DNS server", "domain DNS server"]
     },
     {
       "id": "ET-Q959",
@@ -1474,26 +1554,37 @@
         "Inform"
       ]
     },
-    {
+{
       "id": "ET-Q960",
       "ref": "Q960 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IP Services / DNS",
-      "image": "images/q960.png",
       "question_en": "DRAG DROP - Drag and drop the DNS commands from the left onto their effects on the right.",
       "question_zh": "拖曳題 - 將左側的 DNS 指令配對到右側對應的效果。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "ip domain-lookup",
+        "ip domain-name",
+        "ip host switch_1 192.168.0.1",
+        "ip name-server",
+        "show hosts"
       ],
-      "answer": [
-        0
+      "targets": [
+        "adds an entry to the host table",
+        "completes the FQDN of the DNS server",
+        "displays address-mapping information",
+        "enables host-to-IP-address translation",
+        "specifies the IP address of the DNS server"
       ],
-      "explanation_en": "This drag-and-drop question stores its DNS commands inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "DNS commands",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 4,
+        "4": 2
+      },
+      "explanation_en": "ip host switch_1 192.168.0.1 adds a static host table entry. ip domain-name appends the default domain to complete FQDNs. show hosts displays cached/static address-mapping info. ip domain-lookup enables host-to-IP translation. ip name-server specifies the DNS server IP.",
+      "explanation_zh": "指令對應說明：\n• ip host switch_1 192.168.0.1：新增一筆靜態主機表紀錄\n• ip domain-name：補齊預設網域名稱以完成 FQDN\n• show hosts：顯示位址對應資訊\n• ip domain-lookup：啟用主機名稱轉 IP 解析\n• ip name-server：指定 DNS 伺服器 IP 位址",
+      "keywords": ["ip domain-lookup", "ip domain-name", "ip host", "ip name-server", "show hosts"]
     },
     {
       "id": "ET-Q961",
@@ -1543,26 +1634,40 @@
         "VLAN 10"
       ]
     },
-    {
+{
       "id": "ET-Q963",
       "ref": "Q963 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IP Services / DNS",
-      "image": "images/q963.png",
       "question_en": "DRAG DROP - Drag and drop the DNS lookup commands from the left onto the functions on the right.",
       "question_zh": "拖曳題 - 將左側的 DNS 查詢指令配對到右側對應的功能。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "ip dns server",
+        "ip domain list",
+        "ip domain lookup source-interface",
+        "ip domain name",
+        "ip host",
+        "ip name-server"
       ],
-      "answer": [
-        0
+      "targets": [
+        "enables DNS lookup on an individual interface",
+        "enables the DNS server on the device",
+        "identifies a DNS server to provide lookup services",
+        "specifies a sequence of domain names",
+        "specifies the default domain to append to unqualified host names",
+        "statically maps an IP address to a hostname"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "DNS lookup",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 3,
+        "2": 0,
+        "3": 4,
+        "4": 5,
+        "5": 2
+      },
+      "explanation_en": "ip domain lookup source-interface enables DNS lookup from a specific interface. ip dns server enables the DNS server on the router. ip name-server identifies a DNS server. ip domain list specifies a sequence of domain names. ip domain name sets the default domain suffix. ip host statically maps an IP to a hostname.",
+      "explanation_zh": "指令功能對應：\n• ip domain lookup source-interface：指定單一介面進行 DNS 查詢\n• ip dns server：在設備上啟用 DNS 伺服器功能\n• ip name-server：指定提供查詢服務的 DNS 伺服器\n• ip domain list：指定一組依序查詢的網域名稱\n• ip domain name：指定預設附加在主機名稱後的網域\n• ip host：靜態對應 IP 位址與主機名稱",
+      "keywords": ["ip dns server", "ip domain list", "ip domain lookup source-interface", "ip domain name", "ip host", "ip name-server"]
     },
     {
       "id": "ET-Q964",
@@ -1718,26 +1823,34 @@
         "Error"
       ]
     },
-    {
+{
       "id": "ET-Q970",
       "ref": "Q970 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Security",
-      "image": "images/q970.png",
       "question_en": "DRAG DROP - Drag and drop the attack-mitigation techniques from the left onto the types of attack that they mitigate on the right.",
       "question_zh": "拖曳題 - 將左側的攻擊防禦技術配對到右側對應的攻擊類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "Configure the 802.1x authentication protocol",
+        "Configure the DHCP snooping feature",
+        "Configure the native VLAN with a nondefault VLAN",
+        "Disable Dynamic Trunking Protocol - switch-spoofing VLAN-hopping attack"
       ],
-      "answer": [
-        0
+      "targets": [
+        "802.1q double-tagging VLAN-hopping attack",
+        "MAC flooding attack",
+        "man-in-the-middle spoofing attack",
+        "switch-spoofing VLAN-hopping attack"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "attack mitigation",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      },
+      "explanation_en": "Match each mitigation technique to the attack it addresses according to the exhibit:\n• Native VLAN with a nondefault VLAN → 802.1Q double-tagging VLAN-hopping attack\n• DHCP snooping → MAC flooding attack (per ExamTopics key; in practice Port Security mitigates MAC flooding while DHCP snooping mitigates DHCP spoofing)\n• 802.1x authentication → man-in-the-middle spoofing attack\n• Disable DTP → switch-spoofing VLAN-hopping attack",
+      "explanation_zh": "依題庫官方解答配對：\n• 將 Native VLAN 設為非預設 VLAN → 防禦 802.1Q double-tagging VLAN-hopping 攻擊\n• 啟用 DHCP snooping → MAC flooding attack（註：此為題庫配對結果；實務上 MAC flooding 主要靠 Port Security 防禦）\n• 啟用 802.1x 驗證 → 防禦中間人欺騙（man-in-the-middle spoofing）攻擊\n• 停用 DTP → 防禦 switch-spoofing VLAN-hopping 攻擊",
+      "keywords": ["802.1x", "DHCP snooping", "native VLAN", "DTP", "VLAN hopping"]
     },
     {
       "id": "ET-Q971",
@@ -1837,28 +1950,36 @@
         "troubleshooting"
       ]
     },
-    {
+{
       "id": "ET-Q975",
       "ref": "Q975 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Security / AAA",
-      "image": "images/q975.png",
       "question_en": "DRAG DROP - Drag and drop the statements about AAA services from the left to the corresponding AAA services on the right. Not all options are used.",
-      "question_zh": "拖曳題 - 將左側關於 AAA 服務的敘述配對到右側對應的 AAA 服務（Authentication / Authorization / Accounting）。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側關於 AAA 服務的敘述配對到右側對應的 AAA 服務（並非所有選項都會用到）。",
+      "items": [
+        "It grants access to network assets, such as FTP servers.",
+        "It restricts the CLI commands that a user is able to perform.",
+        "It performs user validation via TACACS+.",
+        "It records the duration of each connection.",
+        "It supports User Access Reporting.",
+        "It verifies \"who you are\"."
       ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "This drag-and-drop question stores its AAA statements inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "AAA",
+      "targets": [
         "Authentication",
-        "Authorization",
-        "Accounting"
-      ]
+        "Authorization"
+      ],
+      "answer": {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "explanation_en": "Authentication verifies 'who you are' and performs user validation via TACACS+. Authorization grants access to network assets (such as FTP servers) and restricts the CLI commands a user can perform. (The remaining two statements belong to Accounting.)",
+      "explanation_zh": "• Authentication（驗證）：It verifies \"who you are\".、It performs user validation via TACACS+.\n• Authorization（授權）：It grants access to network assets, such as FTP servers.、It restricts the CLI commands that a user is able to perform.\n（註：records the duration 與 User Access Reporting 屬於 Accounting，本題不需放入。）",
+      "keywords": ["AAA", "Authentication", "Authorization", "TACACS+"]
     },
     {
       "id": "ET-Q976",
@@ -2181,26 +2302,36 @@
         "best practice"
       ]
     },
-    {
+{
       "id": "ET-Q989",
       "ref": "Q989 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Security / AAA",
-      "image": "images/q989.png",
       "question_en": "DRAG DROP - Drag and drop the statements about AAA from the left onto the corresponding AAA services on the right. Not all options are used.",
-      "question_zh": "拖曳題 - 將左側關於 AAA 的敘述配對到右側對應的 AAA 服務。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側關於 AAA 的敘述配對到右側對應的 AAA 服務（並非所有選項都會用到）。",
+      "items": [
+        "It assigns per-user attributes.",
+        "It reaches the CLI commands that a user is able to perform.",
+        "It permits and derives login attempts.",
+        "It records the amount of network resources consumed by the user.",
+        "It supports local, PPP, RADIUS, and TACACS+ options.",
+        "It tracks the services that a user is using."
       ],
-      "answer": [
-        0
+      "targets": [
+        "Authentication",
+        "Authorization"
       ],
-      "explanation_en": "This drag-and-drop question stores its AAA statements inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "AAA",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "explanation_en": "Authentication handles login attempts ('permits and derives login attempts') and supports local, PPP, RADIUS, and TACACS+ options. Authorization assigns per-user attributes and controls/reaches the CLI commands a user can perform. (The remaining two statements belong to Accounting.)",
+      "explanation_zh": "• Authentication（驗證）：It permits and derives login attempts.、It supports local, PPP, RADIUS, and TACACS+ options.\n• Authorization（授權）：It assigns per-user attributes.、It reaches the CLI commands that a user is able to perform.\n（註：records network resources 與 tracks services 屬於 Accounting，本題不需放入。）",
+      "keywords": ["AAA", "Authentication", "Authorization", "RADIUS", "TACACS+"]
     },
     {
       "id": "ET-Q990",
@@ -2252,26 +2383,36 @@
         "VPN"
       ]
     },
-    {
+{
       "id": "ET-Q992",
       "ref": "Q992 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Security / AAA",
-      "image": "images/q992.png",
       "question_en": "DRAG DROP - Drag and drop the statements about AAA services from the left onto the corresponding AAA services on the right. Not all options are used.",
-      "question_zh": "拖曳題 - 將左側關於 AAA 服務的敘述配對到右側對應的 AAA 服務。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側關於 AAA 服務的敘述配對到右側對應的 AAA 服務（並非所有選項都會用到）。",
+      "items": [
+        "It grants access to network assets, such as FTP servers.",
+        "It limits the services available to a user.",
+        "It performs user validation via TACACS+.",
+        "It records the duration of each connection.",
+        "It supports User Access Reporting.",
+        "It verifies \"who you are\"."
       ],
-      "answer": [
-        0
+      "targets": [
+        "Accounting",
+        "Authorization"
       ],
-      "explanation_en": "This drag-and-drop question stores its AAA statements inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
-      "keywords": [
-        "AAA",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "explanation_en": "Note: The PDF's official answer image mistakenly placed Authentication items inside the Authorization box! Standard definitions: Accounting = 'records the duration of each connection' and 'supports User Access Reporting'. Authorization = 'grants access to network assets, such as FTP servers' and 'limits the services available to a user'.",
+      "explanation_zh": "註：原 PDF 官方解答圖誤將 Authentication 的兩個選項放進 Authorization 框內！以下已修正為標準定義：\n• Accounting（記帳）：It records the duration of each connection.、It supports User Access Reporting.\n• Authorization（授權）：It grants access to network assets, such as FTP servers.、It limits the services available to a user.",
+      "keywords": ["AAA", "Accounting", "Authorization"]
     },
     {
       "id": "ET-Q993",
