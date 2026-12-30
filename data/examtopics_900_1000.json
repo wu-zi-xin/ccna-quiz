@@ -157,15 +157,15 @@
         "Speak",
         "Standby"
       ],
-      "answer": {
-        "0": 3,
-        "1": 2,
+	  "answer": {
+        "0": 2,
+        "1": 0,
         "2": 4,
-        "3": 0,
+        "3": 3,
         "4": 1
       },
-      "explanation_en": "Active: is forwarding packets. Standby: is ready to forward packets if the active device fails. Speak: is transmitting and receiving hello packets (note: the official PDF image swaps Listen/Speak wording; check the exhibit if memorizing strictly by exam key). Listen: has heard from the neighbor device and is receiving hello packets. Learn: is waiting to hear from the neighbor device.",
-      "explanation_zh": "HSRP 狀態對應：\n• Active：正在轉發封包（is forwarding packets）\n• Standby：準備好在 Active 故障時接手轉發（is ready to forward...）\n• Speak：主動發送與接收 hello 封包\n• Listen：已聽過鄰居並持續接收 hello 封包\n• Learn：正在等待接收鄰居的訊息\n（註：原 PDF 官方解答圖將 Speak 與 Listen 的對應位置互換了，以上為標準 Cisco 狀態定義與考題常見對應說明。）",
+	  "explanation_en": "Active: is forwarding packets. Standby: is ready to forward packets if the active device fails. Speak: is transmitting and receiving hello packets. Listen: has heard from the neighbor device and is receiving hello packets. Learn: is waiting to hear from the neighbor device.",
+      "explanation_zh": "HSRP 狀態對應：\n• Active：正在轉發封包（is forwarding packets）\n• Standby：準備好在 Active 故障時接手轉發\n• Speak：主動發送與接收 hello 封包\n• Listen：已聽過鄰居並持續接收 hello 封包\n• Learn：正在等待接收鄰居的訊息",
       "keywords": ["HSRP", "Active", "Standby", "Speak", "Listen", "Learn"]
     },
     {
