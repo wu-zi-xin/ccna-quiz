@@ -1,0 +1,2458 @@
+{
+  "id": "examtopics_900_1000",
+  "title": "ExamTopics 200-301 (Q900–Q1000)",
+  "source": "q900_1000.txt",
+  "questions": [
+    {
+      "id": "ET-Q900",
+      "ref": "Q900 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv4 Subnetting",
+      "image": "images/q900.png",
+      "question_en": "DRAG DROP - Refer to the exhibit. Drag and drop the subnet masks from the left onto the corresponding subnets on the right. Not all subnet masks are used.",
+      "question_zh": "拖曳題 - 參考附圖。將左側的子網路遮罩配對到右側對應的網段（並非所有遮罩都會用到）。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its subnet choices inside the PDF image. Please verify the subnet mask mappings directly against the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖進行配對複習。若需改成網頁點擊配對模式，可提供原圖補齊選項文字。",
+      "keywords": [
+        "subnet mask",
+        "drag and drop",
+        "IPv4"
+      ]
+    },
+    {
+      "id": "ET-Q901",
+      "ref": "Q901",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q901.png",
+      "question_en": "Refer to the exhibit. A network engineer must configure router R1 with a host route to the server. Which command must the engineer configure?",
+      "question_zh": "參考附圖。網路工程師必須在路由器 R1 上設定一條通往伺服器的「主機路由」（host route）。應輸入哪一個指令？",
+      "options": [
+        "A. R1(config)#ip route 10.10.10.10 255.255.255.255 192.168.0.2",
+        "B. R1(config)#ip route 10.10.10.0 255.255.255.0 192.168.0.2",
+        "C. R1(config)#ip route 0.0.0.0 0.0.0.0 192.168.0.2",
+        "D. R1(config)#ip route 192.168.0.2 255.255.255.255 10.10.10.10"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "A host route always uses a /32 subnet mask (255.255.255.255) pointing to the exact destination host IP (10.10.10.10) via the next-hop IP (192.168.0.2).",
+      "explanation_zh": "主機路由（host route）固定使用 /32 子網路遮罩（255.255.255.255），指定精確的目的主機 IP（10.10.10.10）與下一跳位址（192.168.0.2）。",
+      "keywords": [
+        "host route",
+        "255.255.255.255",
+        "/32",
+        "static route"
+      ]
+    },
+    {
+      "id": "ET-Q902",
+      "ref": "Q902",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q902.png",
+      "question_en": "Refer to the exhibit. IPv6 is being implemented within the enterprise. The command ipv6 unicast-routing is configured. Interface Gig0/0 on R1 must be configured to provide a dynamic assignment using the assigned IPv6 block. Which command accomplishes this task?",
+      "question_zh": "參考附圖。企業正在部署 IPv6 並已啟用 ipv6 unicast-routing。R1 的 Gig0/0 介面必須設定為使用指定的 IPv6 區塊進行動態指派。應使用哪個指令？",
+      "options": [
+        "A. ipv6 address 2001:DB8:FFFF:FCF3::64 link-local",
+        "B. ipv6 address 2001:DB8:FFFF:FCF3::1/64",
+        "C. ipv6 address 2001:DB8:FFFF:FCF3::64 eui-64",
+        "D. ipv6 address autoconfig 2001:DB8:FFFF:FCF2::/64"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "To automatically generate the 64-bit interface ID from the interface's MAC address using a specified /64 prefix, append the 'eui-64' keyword.",
+      "explanation_zh": "要使用指定的 /64 前綴並透過介面 MAC 位址自動產生後 64 位元介面識別碼，應加上 eui-64 關鍵字。",
+      "keywords": [
+        "IPv6",
+        "eui-64",
+        "ipv6 unicast-routing"
+      ]
+    },
+    {
+      "id": "ET-Q903",
+      "ref": "Q903",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q903.png",
+      "question_en": "Refer to the exhibit. With which metric does router R1 learn the route to host 172.16.0.202?",
+      "question_zh": "參考附圖。路由器 R1 學到通往主機 172.16.0.202 的路由時，其 metric（度量值）是多少？",
+      "options": [
+        "A. 90",
+        "B. 110",
+        "C. 32445",
+        "D. 3184439"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "In Cisco routing tables, the brackets show [AD/Metric]. The second number (32445) is the metric for the longest-prefix-match route covering 172.16.0.202.",
+      "explanation_zh": "在 Cisco 路由表中，方括號內的格式為 [管理距離/度量值]（[AD/Metric]）。第二個數字（32445）即為涵蓋 172.16.0.202 之最長匹配路由的 metric。",
+      "keywords": [
+        "metric",
+        "administrative distance",
+        "show ip route"
+      ]
+    },
+    {
+      "id": "ET-Q904",
+      "ref": "Q904",
+      "type": "single",
+      "category": "IPv4 Subnetting",
+      "image": "images/q904.png",
+      "question_en": "Refer to the exhibit. A network engineer must configure the link with these requirements: Consume as few IP addresses as possible, and leave at least two additional usable IP addresses for future growth. Which set of configurations must be applied?",
+      "question_zh": "參考附圖。網路工程師必須依以下需求設定鏈路：\n• 消耗越少 IP 位址越好\n• 至少保留 2 個額外可用 IP 供未來擴充\n應套用哪一組設定？",
+      "options": [
+        "A. R1: 10.10.10.1 255.255.255.252 / R2: 10.10.10.2 255.255.255.252",
+        "B. R1: 10.10.10.1 255.255.255.240 / R2: 10.10.10.12 255.255.255.240",
+        "C. R1: 10.10.10.1 255.255.255.248 / R2: 10.10.10.4 255.255.255.248",
+        "D. R1: 10.10.10.1 255.255.255.0 / R2: 10.10.10.5 255.255.255.0"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists A as the official key, but the community vote is 100% C. The link needs 2 IPs now plus at least 2 additional usable IPs = 4 usable IPs minimum. A /30 (255.255.255.252) only has 2 usable IPs, while a /29 (255.255.255.248) provides 6 usable IPs (10.10.10.1–.6).",
+      "explanation_zh": "註：題庫官方標示 A，但社群投票 100% 支持 C。目前已需 2 個 IP 再加上至少預留 2 個可用 IP，共需至少 4 個可用 IP。/30（.252）僅有 2 個可用 IP，/29（.248）才提供 6 個可用 IP（.1~.6）且最省位址。",
+      "keywords": [
+        "/29",
+        "255.255.255.248",
+        "subnetting"
+      ]
+    },
+    {
+      "id": "ET-Q905",
+      "ref": "Q905 (Drag & Drop)",
+      "type": "single",
+      "category": "FHRP / HSRP",
+      "image": "images/q905.png",
+      "question_en": "DRAG DROP - Drag and drop the device behaviors from the left onto the matching HSRP state on the right.",
+      "question_zh": "拖曳題 - 將左側的設備行為配對到右側對應的 HSRP 狀態。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please verify the HSRP state behaviors directly against the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖進行配對複習。",
+      "keywords": [
+        "HSRP states",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q906",
+      "ref": "Q906",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q906.png",
+      "question_en": "Refer to the exhibit. A static route must be configured on R86 to forward traffic for the 172.16.34.0/29 network, which resides on R14. Which command must be used to fulfill the request?",
+      "question_zh": "參考附圖。必須在 R86 上設定一條靜態路由，將前往 R14 上 172.16.34.0/29 網段的流量轉發出去。應使用哪一個指令？",
+      "options": [
+        "A. ip route 10.73.65.65 255.255.255.248 172.16.34.0",
+        "B. ip route 172.16.34.0 255.255.255.248 10.73.65.65",
+        "C. ip route 172.16.34.0 0.0.0.7 10.73.65.64",
+        "D. ip route 172.16.34.0 255.255.224.0 10.73.65.66"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Note: ExamTopics lists D, but the community vote is 100% B. A /29 prefix equals subnet mask 255.255.255.248, and the syntax requires the destination network, subnet mask, and next-hop IP (10.73.65.65 on R14).",
+      "explanation_zh": "註：題庫官方標示 D，但社群投票 100% 支持 B。/29 的子網路遮罩為 255.255.255.248，且靜態路由格式為：目的網段 遮罩 下一跳 IP（R14 的 10.73.65.65）。",
+      "keywords": [
+        "static route",
+        "/29",
+        "255.255.255.248"
+      ]
+    },
+    {
+      "id": "ET-Q907",
+      "ref": "Q907",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q907.png",
+      "question_en": "Refer to the exhibit. An engineer must configure a floating static route on an external EIGRP network. The destination subnet is the /29 on the LAN interface of R86. Which command must be executed on R14?",
+      "question_zh": "參考附圖。工程師必須在外部 EIGRP 網路上設定一條浮動靜態路由（floating static route），目的地為 R86 LAN 介面的 /29 網段。應在 R14 上執行哪一個指令？",
+      "options": [
+        "A. ip route 10.80.65.0 255.255.248.0 10.73.65.66 1",
+        "B. ip route 10.80.65.0 255.255.255.240 fa0/1 89",
+        "C. ip route 10.80.65.0 255.255.255.248 10.73.65.66 171",
+        "D. ip route 10.73.65.66 0.0.0.224 10.80.65.0 255"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "External EIGRP routes have a default Administrative Distance (AD) of 170. To act as a backup floating static route, the configured AD must be higher than 170 (here 171), with a /29 mask (255.255.255.248).",
+      "explanation_zh": "外部 EIGRP（External EIGRP）的預設管理距離（AD）為 170。要作為備援的浮動靜態路由，AD 必須大於 170（此處設為 171），且 /29 遮罩為 255.255.255.248。",
+      "keywords": [
+        "floating static route",
+        "External EIGRP",
+        "AD 170"
+      ]
+    },
+    {
+      "id": "ET-Q908",
+      "ref": "Q908",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q908.png",
+      "question_en": "Refer to the exhibit. What is the next-hop IP address for R2 so that PC2 reaches the application server via EIGRP?",
+      "question_zh": "參考附圖。R2 要讓 PC2 透過 EIGRP 到達應用程式伺服器時，其下一跳 IP 位址是什麼？",
+      "options": [
+        "A. 192.168.30.1",
+        "B. 10.10.10.6",
+        "C. 10.10.10.5",
+        "D. 192.168.20.1"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "From R2's routing table/topology in the exhibit, the EIGRP route toward the application server points to next-hop IP 10.10.10.6.",
+      "explanation_zh": "從附圖的拓撲與路由資訊來看，R2 經由 EIGRP 前往應用程式伺服器的下一跳 IP 為 10.10.10.6。",
+      "keywords": [
+        "EIGRP",
+        "next-hop IP"
+      ]
+    },
+    {
+      "id": "ET-Q909",
+      "ref": "Q909 (Drag & Drop)",
+      "type": "single",
+      "category": "CCNA Mixed",
+      "image": "images/q909.png",
+      "question_en": "DRAG DROP - Refer to the exhibit.",
+      "question_zh": "拖曳題 - 請參考上方附圖進行練習。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores all text inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "此題文字皆包含於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q910",
+      "ref": "Q910",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q910.png",
+      "question_en": "Refer to the exhibit. An IPv6 address must be obtained automatically on the LAN interface on R1. Which command must be implemented to accomplish the task?",
+      "question_zh": "參考附圖。必須在 R1 的 LAN 介面上自動取得 IPv6 位址。應輸入哪一個指令？",
+      "options": [
+        "A. ipv6 address autoconfig",
+        "B. ipv6 address dhcp",
+        "C. ipv6 address fe80::/10",
+        "D. ipv6 address 2001:db8:d8d2:1008:4332:45:0570::/64"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Note: ExamTopics lists C, while the community vote splits between B (60% - ipv6 address dhcp) and A (40% - ipv6 address autoconfig). Both dynamically obtain IPv6 addresses depending on whether DHCPv6 or SLAAC is used on the segment.",
+      "explanation_zh": "註：題庫官方標示 C，但社群投票多數選 B（60%）或 A（40%）。取決於網段使用 DHCPv6（ipv6 address dhcp）或 SLAAC（ipv6 address autoconfig）。",
+      "keywords": [
+        "IPv6",
+        "DHCPv6",
+        "autoconfig"
+      ]
+    },
+    {
+      "id": "ET-Q911",
+      "ref": "Q911",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q911.png",
+      "question_en": "Refer to the exhibit. A network engineer is updating the configuration on router R1 to connect a new branch office to the company network. R2 has been configured correctly. Which command must the engineer configure so that devices at the new site communicate with the main office?",
+      "question_zh": "參考附圖。工程師正在更新 R1 設定以連接新分公司（R2 已設定正確）。應設定哪一個指令讓新據點設備能與總公司通訊？",
+      "options": [
+        "A. ip route 172.25.25.1 255.255.255.255 g0/2",
+        "B. ip route 172.25.25.0 255.255.255.0 192.168.2.2",
+        "C. ip route 172.25.25.0 255.255.255.0 192.168.2.1",
+        "D. ip route 172.25.25.1 255.255.255.255 g0/1"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "To route traffic to the entire 172.25.25.0/24 branch subnet, configure a static route with mask 255.255.255.0 pointing to R2's next-hop IP address (192.168.2.2).",
+      "explanation_zh": "要將流量路由至整個 172.25.25.0/24 分公司網段，應設定靜態路由並指向 R2 的下一跳 IP 位址（192.168.2.2）。",
+      "keywords": [
+        "static route",
+        "next-hop IP"
+      ]
+    },
+    {
+      "id": "ET-Q912",
+      "ref": "Q912",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "A network engineer must migrate a router loopback interface to the IPv6 address space. If the current IPv4 address of the interface is 10.54.73.1/32, and the engineer configures IPv6 address 0:0:0:0:0:ffff:a36:4901, which prefix length must be used?",
+      "question_zh": "工程師要將路由器 Loopback 介面（原 IPv4 為 10.54.73.1/32）遷移至 IPv6 位址 0:0:0:0:0:ffff:a36:4901。應使用哪一個前綴長度？",
+      "options": [
+        "A. /64",
+        "B. /96",
+        "C. /124",
+        "D. /128"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists B (/96), while the community vote is 87% D (/128). Because a loopback interface represents a single host IP (/32 in IPv4), its exact IPv6 host-route equivalent is /128.",
+      "explanation_zh": "註：題庫官方標示 B（/96），但社群投票 87% 支持 D（/128）。因為 Loopback 介面代表單一主機位址（對應 IPv4 的 /32），在 IPv6 中應使用 /128。",
+      "keywords": [
+        "IPv6",
+        "loopback",
+        "/128",
+        "/32"
+      ]
+    },
+    {
+      "id": "ET-Q913",
+      "ref": "Q913",
+      "type": "single",
+      "category": "OSPF",
+      "question_en": "A Cisco engineer notices that two OSPF neighbors are connected using a crossover Ethernet cable. The neighbors are taking too long to become fully adjacent. Which command must be issued under the interface configuration on each router to reduce the time required for the adjacency to reach the FULL state?",
+      "question_zh": "兩台 OSPF 鄰居以乙太網路跳線直連，進入 FULL 鄰接狀態的時間過久。應在介面設定模式下輸入哪一個指令以縮短時間？",
+      "options": [
+        "A. ip ospf dead-interval 40",
+        "B. ip ospf network broadcast",
+        "C. ip ospf priority 0",
+        "D. ip ospf network point-to-point"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Ethernet interfaces default to the OSPF broadcast network type, which performs a DR/BDR election (wait timer delay). Changing the interface to 'ip ospf network point-to-point' skips the DR/BDR election and reaches FULL state faster.",
+      "explanation_zh": "乙太網路介面預設為 OSPF broadcast 網路類型，會進行 DR/BDR 選舉而產生等待延遲。改為 ip ospf network point-to-point 可跳過 DR/BDR 選舉，更快達到 FULL 狀態。",
+      "keywords": [
+        "OSPF",
+        "point-to-point",
+        "DR/BDR election"
+      ]
+    },
+    {
+      "id": "ET-Q914",
+      "ref": "Q914",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q914.png",
+      "question_en": "Refer to the exhibit. PC A is communicating with another device at IP address 10.227.225.255. Through which router does router Y route the traffic?",
+      "question_zh": "參考附圖。PC A 正在與 10.227.225.255 通訊。Router Y 會經由哪一台路由器轉發該流量？",
+      "options": [
+        "A. router A",
+        "B. router B",
+        "C. router C",
+        "D. router D"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists A, while the community vote favors D (77% vs 19%). Always apply the longest prefix match rule against the routing table shown in the exhibit image.",
+      "explanation_zh": "註：題庫官方標示 A，但社群投票 77% 支持 D。請對照附圖路由表，依「最長前綴匹配」（longest prefix match）規則確認。",
+      "keywords": [
+        "longest prefix match",
+        "routing table"
+      ]
+    },
+    {
+      "id": "ET-Q915",
+      "ref": "Q915",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q915.png",
+      "question_en": "Refer to the exhibit. A packet sourced from 10.10.10.32 is destined for the Internet. What is the administrative distance for the destination route?",
+      "question_zh": "參考附圖。從 10.10.10.32 寄往網際網路的封包，其目的路由的管理距離（Administrative Distance）是多少？",
+      "options": [
+        "A. 0",
+        "B. 1",
+        "C. 2",
+        "D. 32"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "A static default route (0.0.0.0/0) has a default Administrative Distance of 1.",
+      "explanation_zh": "靜態預設路由（0.0.0.0/0）的預設管理距離（AD）為 1。",
+      "keywords": [
+        "administrative distance",
+        "static route",
+        "default route"
+      ]
+    },
+    {
+      "id": "ET-Q916",
+      "ref": "Q916",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q916.png",
+      "question_en": "Refer to the exhibit. Which format matches the Modified EUI-64 IPv6 interface address for the network 2001:db8::/64?",
+      "question_zh": "參考附圖。哪一個格式符合網路 2001:db8::/64 的 Modified EUI-64 IPv6 介面位址？",
+      "options": [
+        "A. 2001:db8::5000:00ff:fe04:0000/64",
+        "B. 2001:db8::4332:5800:41ff:fe06:/64",
+        "C. 2001:db8::5000:0004:5678:0090/64",
+        "D. 2001:db8::5200:00ff:fe04:0000/64"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists C, while the community vote is 88% D. Modified EUI-64 inserts FF:FE in the middle of the MAC address and flips the 7th bit (50 → 52 in hex, since 0x50 = 0101 0000 and flipping bit 7 gives 0101 0010 = 0x52).",
+      "explanation_zh": "註：題庫官方標示 C，但社群投票 88% 支持 D。Modified EUI-64 規則是在 MAC 中間插入 FF:FE 並反轉第 7 個 bit（50 的二進位為 01010000，反轉第 7 bit 為 01010010 即 52）。",
+      "keywords": [
+        "Modified EUI-64",
+        "FFFE",
+        "7th bit flip"
+      ]
+    },
+    {
+      "id": "ET-Q917",
+      "ref": "Q917",
+      "type": "single",
+      "category": "FHRP / HSRP",
+      "question_en": "What is the benefit of using FHRP?",
+      "question_zh": "使用第一跳備援協定（FHRP）有什麼好處？",
+      "options": [
+        "A. reduced ARP traffic on the network",
+        "B. balancing traffic across multiple gateways in proportion to their loads",
+        "C. higher degree of availability",
+        "D. reduced management overhead on network routers"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "First Hop Redundancy Protocols (HSRP, VRRP, GLBP) provide default gateway redundancy, resulting in a higher degree of network availability.",
+      "explanation_zh": "第一跳備援協定（FHRP，如 HSRP、VRRP、GLBP）提供預設閘道備援，能大幅提升網路的可用性（availability）。",
+      "keywords": [
+        "FHRP",
+        "availability",
+        "gateway redundancy"
+      ]
+    },
+    {
+      "id": "ET-Q918",
+      "ref": "Q918",
+      "type": "single",
+      "category": "FHRP / HSRP",
+      "question_en": "Why is a first-hop redundancy protocol implemented?",
+      "question_zh": "為什麼要部署第一跳備援協定（FHRP）？",
+      "options": [
+        "A. to enable multiple switches to operate as a single unit",
+        "B. to provide load-sharing for a multilink segment",
+        "C. to prevent loops in a network",
+        "D. to protect against default gateway failures"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists C, while the community vote is 100% D. FHRPs protect LAN hosts against default gateway failures by sharing a virtual IP/MAC between multiple routers.",
+      "explanation_zh": "註：題庫官方誤標為 C，社群投票 100% 為 D。部署 FHRP 的目的是透過多台路由器共用虛擬 IP 與虛擬 MAC，防止預設閘道故障導致斷線。",
+      "keywords": [
+        "FHRP",
+        "default gateway failure"
+      ]
+    },
+    {
+      "id": "ET-Q919",
+      "ref": "Q919",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q919.png",
+      "question_en": "Refer to the exhibit. A network engineer executes the show ip route command on router D. What is the next hop to network 192.168.1.0/24 and why?",
+      "question_zh": "參考附圖。工程師在 Router D 執行 show ip route。前往 192.168.1.0/24 的下一跳是什麼？原因為何？",
+      "options": [
+        "A. The next hop is 10.0.2.1 because it uses distance vector routing.",
+        "B. The next hop is 10.0.0.1 because it has a higher metric.",
+        "C. The next hop is 10.0.2.1 because it is a link-state routing protocol.",
+        "D. The next hop is 10.0.0.1 because it has a better administrative distance."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "When a router learns the exact same prefix from multiple routing protocols, it selects the route with the lower (better) Administrative Distance (AD).",
+      "explanation_zh": "當路由器從不同路由協定學到完全相同的前綴時，會選擇管理距離（AD）較小（較佳）的那一條路由。",
+      "keywords": [
+        "administrative distance",
+        "next hop",
+        "show ip route"
+      ]
+    },
+    {
+      "id": "ET-Q920",
+      "ref": "Q920",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "What is a similarity between global and unique local IPv6 addresses?",
+      "question_zh": "IPv6 全球單播位址（global）與唯一區域位址（unique local）有什麼相似之處？",
+      "options": [
+        "A. They use the same process for subnetting.",
+        "B. They are part of the multicast IPv6 group type.",
+        "C. They are routable on the global internet.",
+        "D. They are allocated by the same organization."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Both Global Unicast Addresses (2000::/3) and Unique Local Addresses (FC00::/7) are unicast address types that follow the exact same subnetting process (typically using a /64 subnet prefix).",
+      "explanation_zh": "全球單播位址（GUA）與唯一區域位址（ULA）皆屬於單播位址，且使用完全相同的子網路劃分流程（通常皆切為 /64）。",
+      "keywords": [
+        "IPv6",
+        "Global Unicast",
+        "Unique Local",
+        "subnetting"
+      ]
+    },
+    {
+      "id": "ET-Q921",
+      "ref": "Q921",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "An engineer must configure the IPv6 address 2001:0db8:0000:0000:0700:0003:400F:572B on the serial0/0 interface of the HQ router and wants to compress it for easier configuration. Which command must be issued on the router interface?",
+      "question_zh": "工程師要將 IPv6 位址 2001:0db8:0000:0000:0700:0003:400F:572B 壓縮後設定在 HQ 路由器的 serial0/0 介面。應輸入哪一個指令？",
+      "options": [
+        "A. ipv6 address 2001:db8::700:3:400F:572B",
+        "B. ipv6 address 2001:db8:0::700:3:4F:572B",
+        "C. ipv6 address 2001::db8:0000::700:3:400F:572B",
+        "D. ipv6 address 2001:0db8::7:3:4F:572B"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Drop leading zeros in each hextet (0db8→db8, 0700→700, 0003→3; keep trailing zeros in 400F) and replace consecutive 0000:0000 with '::'. Result: 2001:db8::700:3:400F:572B.",
+      "explanation_zh": "省略每組前導 0（0db8→db8、0700→700、0003→3；400F 結尾 0 不可省略），並將 0000:0000 壓縮為 ::，得到 2001:db8::700:3:400F:572B。",
+      "keywords": [
+        "IPv6 compression",
+        "leading zeros"
+      ]
+    },
+    {
+      "id": "ET-Q922",
+      "ref": "Q922",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q922.png",
+      "question_en": "Refer to the exhibit. A packet that is sourced from 172.16.3.254 is destined for the IP address of GigabitEthernet0/0/0. What is the subnet mask of the destination route?",
+      "question_zh": "參考附圖。來自 172.16.3.254 的封包目的地是 GigabitEthernet0/0/0 的 IP 位址。其目的路由的子網路遮罩是什麼？",
+      "options": [
+        "A. 0.0.0.0",
+        "B. 255.255.254.0",
+        "C. 255.255.255.0",
+        "D. 255.255.255.255"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists C, while the community vote is 81% D. In Cisco IOS, a router installs a Local (L) route with a /32 mask (255.255.255.255) specifically for the exact IP address configured on its own interface.",
+      "explanation_zh": "註：題庫官方標示 C，但社群投票 81% 支持 D。Cisco IOS 會為自身介面上設定的精確 IP 建立一條 Local (L) 路由，其遮罩為 /32（255.255.255.255）。",
+      "keywords": [
+        "local route",
+        "/32",
+        "255.255.255.255"
+      ]
+    },
+    {
+      "id": "ET-Q923",
+      "ref": "Q923",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q923.png",
+      "question_en": "Refer to the exhibit. The IPv6 address for the LAN segment on router R2 must be configured using the EUI-64 format. Which address must be used?",
+      "question_zh": "參考附圖。必須使用 EUI-64 格式設定路由器 R2 LAN 網段的 IPv6 位址。應使用哪一個？",
+      "options": [
+        "A. ipv6 address 2001:DB8:D8D2:1009:10A0:ABFF:FECC:1 eui-64",
+        "B. ipv6 address 2001:DB8:D8D2:1009:1230:ABFF:FECC:1 eui-64",
+        "C. ipv6 address 2001:DB8:D8D2:1009:4331:89FF:FF23:9 eui-64",
+        "D. ipv6 address 2001:DB8:D8D2:1009:12A0:AB34:FFCC:1 eui-64"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote is 95% A. Remember EUI-64 inserts FF:FE in the middle (seen as ABFF:FECC) and flips the 7th bit of the MAC address.",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票 95% 支持 A。EUI-64 規則是在中間插入 FF:FE（ABFF:FECC），並反轉第 7 個 bit。",
+      "keywords": [
+        "EUI-64",
+        "IPv6",
+        "FF:FE"
+      ]
+    },
+    {
+      "id": "ET-Q924",
+      "ref": "Q924",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q924.png",
+      "question_en": "Refer to the exhibit. According to the output, which parameter set is validated using the routing table of R7?",
+      "question_zh": "參考附圖。根據 R7 的路由表輸出，下列哪一組敘述是正確的？",
+      "options": [
+        "A. R7 is missing a gateway of last resort. R7 is receiving routes redistributed in EIGRP. R7 will forward traffic to 10.90.8.0/24.",
+        "B. R7 has a gateway of last resort available. R7 is receiving routes redistributed from BGP. R7 will drop traffic to 10.90.8.0/24.",
+        "C. R7 is missing a gateway of last resort. R7 is receiving routes redistributed from BGP. R7 will forward traffic to 10.90.8.0/24.",
+        "D. R7 has a gateway of last resort available. R7 is receiving routes redistributed in EIGRP. R7 will drop traffic to 10.90.8.0/24."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote is 94% D. Please verify the D EX (EIGRP external) entries and gateway of last resort in the exhibit image.",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票 94% 支持 D。請對照附圖確認 Gateway of last resort 與 D EX（EIGRP 外部路由）標示。",
+      "keywords": [
+        "EIGRP",
+        "gateway of last resort",
+        "D EX"
+      ]
+    },
+    {
+      "id": "ET-Q925",
+      "ref": "Q925",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "Which type of IPv4 address type helps to conserve the globally unique address classes?",
+      "question_zh": "哪一種類型的 IPv4 位址有助於節省全球唯一的位址空間？",
+      "options": [
+        "A. loopback",
+        "B. multicast",
+        "C. private",
+        "D. public"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Private IPv4 addresses (RFC 1918) are reused internally by organizations, conserving the limited globally unique public IPv4 address space.",
+      "explanation_zh": "私有 IPv4 位址（RFC 1918）可供各組織內部重複使用，從而節省有限的全球唯一公有 IPv4 位址。",
+      "keywords": [
+        "private IPv4",
+        "RFC 1918",
+        "conserve"
+      ]
+    },
+    {
+      "id": "ET-Q926",
+      "ref": "Q926",
+      "type": "multi",
+      "category": "FHRP / HSRP",
+      "question_en": "What are two purposes of HSRP? (Choose two.)",
+      "question_zh": "HSRP（熱備份路由器協定）的兩個主要目的是什麼？（選兩項）",
+      "options": [
+        "A. It provides a mechanism for diskless clients to autoconfigure their IP parameters during boot.",
+        "B. It improves network availability by providing redundant gateways.",
+        "C. It groups two or more routers to operate as one virtual router.",
+        "D. It passes configuration information to hosts in a TCP/IP network.",
+        "E. It helps hosts on the network to reach remote subnets without a default gateway."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation_en": "HSRP groups two or more routers to act as a single virtual router, providing redundant default gateways to improve network availability.",
+      "explanation_zh": "HSRP 會將兩台以上的路由器群組起來，對外表現為單一虛擬路由器，藉由提供備援預設閘道來提升網路可用性。",
+      "keywords": [
+        "HSRP",
+        "virtual router",
+        "redundant gateways",
+        "availability"
+      ]
+    },
+    {
+      "id": "ET-Q927",
+      "ref": "Q927",
+      "type": "multi",
+      "category": "IPv4 Addressing",
+      "question_en": "What are two benefits for using private IPv4 addressing? (Choose two.)",
+      "question_zh": "使用私有 IPv4 位址有哪兩個好處？（選兩項）",
+      "options": [
+        "A. They allow for Internet access from IoT devices.",
+        "B. They alleviate the shortage of public IPv4 addresses.",
+        "C. They provide a layer of security from internet threats.",
+        "D. They supply redundancy in the case of failure.",
+        "E. They offer Internet connectivity to endpoints on private networks."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation_en": "Private IPv4 addresses (RFC 1918) alleviate the shortage of public IPv4 addresses and provide a basic layer of security because they are not directly routable from the public Internet.",
+      "explanation_zh": "私有 IPv4 位址（RFC 1918）能緩解公有 IPv4 位址短缺的問題，且因無法從公有網際網路直接路由，也提供了一層對抗外部威脅的基礎防護。",
+      "keywords": [
+        "private IPv4",
+        "RFC 1918",
+        "security"
+      ]
+    },
+    {
+      "id": "ET-Q928",
+      "ref": "Q928 (Drag & Drop)",
+      "type": "single",
+      "category": "OSPF",
+      "image": "images/q928.png",
+      "question_en": "DRAG DROP - Refer to the exhibit. OSPF is running between site A and site B. Drag and drop the destination IPs from the left onto the network segments used to reach the destination on the right.",
+      "question_zh": "拖曳題 - 參考附圖。站點 A 與站點 B 之間正在運行 OSPF。請將左側的目的地 IP 配對到右側到達該目的地所經由的網路區段。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its destination IPs and topology inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項與拓撲皆位於 PDF 圖片內，請直接點擊上方附圖放大檢視並進行配對。",
+      "keywords": [
+        "OSPF",
+        "drag and drop",
+        "destination IP"
+      ]
+    },
+    {
+      "id": "ET-Q929",
+      "ref": "Q929",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q929.png",
+      "question_en": "Refer to the exhibit. Routers R1 and R2 are configured with RIP as the dynamic routing protocol. A network engineer must configure R1 with a floating static route to serve as a backup route to network 192.168.23.0/24. Which command must the engineer configure on R1?",
+      "question_zh": "參考附圖。R1 與 R2 使用 RIP 動態路由協定。工程師必須在 R1 設定一條浮動靜態路由（floating static route）作為前往 192.168.23.0/24 的備援路由。應輸入哪一個指令？",
+      "options": [
+        "A. ip route 192.168.23.0 255.255.255.0 192.168.13.3 100",
+        "B. ip route 192.168.23.0 255.255.255.255 192.168.13.3 121",
+        "C. ip route 192.168.23.0 255.255.255.0 192.168.13.3 121",
+        "D. ip route 192.168.23.0 255.255.255.0 192.168.13.3"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "RIP has a default Administrative Distance (AD) of 120. For a static route to act as a backup (floating static route), its AD must be higher than 120 (here 121), using the /24 subnet mask 255.255.255.0.",
+      "explanation_zh": "RIP 的預設管理距離（AD）為 120。浮動靜態路由作為備援時，其 AD 必須大於 120（此處設為 121），並使用正確的 /24 遮罩 255.255.255.0。",
+      "keywords": [
+        "floating static route",
+        "RIP",
+        "AD 120",
+        "121"
+      ]
+    },
+    {
+      "id": "ET-Q930",
+      "ref": "Q930",
+      "type": "single",
+      "category": "FHRP / VRRP",
+      "question_en": "When deploying a new network that includes both Cisco and third-party network devices, which redundancy protocol avoids the interruption of network traffic if the default gateway router fails?",
+      "question_zh": "部署包含 Cisco 與第三方廠牌設備的混合網路時，若預設閘道路由器故障，應使用哪一種備援協定避免流量中斷？",
+      "options": [
+        "A. VRRP",
+        "B. FHRP",
+        "C. GLBP",
+        "D. HSRP"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "VRRP (Virtual Router Redundancy Protocol) is an open industry standard supported by both Cisco and third-party vendors, unlike HSRP and GLBP which are Cisco-proprietary.",
+      "explanation_zh": "VRRP（虛擬路由器備援協定）是開放的業界標準，支援 Cisco 與第三方廠牌設備互通（HSRP 與 GLBP 則是 Cisco 專有協定）。",
+      "keywords": [
+        "VRRP",
+        "open standard",
+        "third-party",
+        "HSRP"
+      ]
+    },
+    {
+      "id": "ET-Q931",
+      "ref": "Q931",
+      "type": "multi",
+      "category": "IPv4 Addressing",
+      "question_en": "What are two benefits of private IPv4 addressing? (Choose two.)",
+      "question_zh": "私有 IPv4 位址有哪兩個優點？（選兩項）",
+      "options": [
+        "A. propagates routing information to WAN links",
+        "B. provides unlimited address ranges",
+        "C. reuses addresses at multiple sites",
+        "D. conserves globally unique address space",
+        "E. provides external internet network connectivity"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation_en": "Private IPv4 addresses can be reused across multiple separate organizations/sites without conflict, which conserves globally unique public IPv4 address space.",
+      "explanation_zh": "私有 IPv4 位址可在多個站點或企業重複使用而不衝突，藉此節省全球唯一的公有 IPv4 位址空間。",
+      "keywords": [
+        "private IPv4",
+        "reuses addresses",
+        "conserves"
+      ]
+    },
+    {
+      "id": "ET-Q932",
+      "ref": "Q932",
+      "type": "single",
+      "category": "FHRP / HSRP",
+      "question_en": "Which Cisco proprietary protocol ensures traffic recovers immediately, transparently, and automatically when edge devices or access circuits fail?",
+      "question_zh": "哪一個 Cisco 專有協定可確保邊界設備或存取線路故障時，流量能立即、透明且自動地恢復？",
+      "options": [
+        "A. FHRP",
+        "B. VRRP",
+        "C. HSRP",
+        "D. SLB"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "HSRP (Hot Standby Router Protocol) is a Cisco-proprietary First Hop Redundancy Protocol that provides automatic and transparent default gateway failover.",
+      "explanation_zh": "HSRP（熱備份路由器協定）是 Cisco 專有的第一跳備援協定，可在預設閘道故障時提供自動且透明的切換備援。",
+      "keywords": [
+        "HSRP",
+        "Cisco proprietary",
+        "failover"
+      ]
+    },
+    {
+      "id": "ET-Q933",
+      "ref": "Q933",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q933.png",
+      "question_en": "Refer to the exhibit. Which entry is the longest prefix match for host IP address 192.168.10.5?",
+      "question_zh": "參考附圖。哪一個項目是主機 IP 位址 192.168.10.5 的「最長前綴匹配」（longest prefix match）？",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Check which routing table entry both includes 192.168.10.5 and has the longest subnet prefix mask (entry 2 in the exhibit).",
+      "explanation_zh": "請對照附圖路由表，找出同時涵蓋 192.168.10.5 且子網路遮罩長度最長的項目（選項 B：項目 2）。",
+      "keywords": [
+        "longest prefix match",
+        "routing table"
+      ]
+    },
+    {
+      "id": "ET-Q934",
+      "ref": "Q934",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q934.png",
+      "question_en": "Refer to the exhibit. How does router R1 handle traffic to 172.16.1.4/30 subnet?",
+      "question_zh": "參考附圖。路由器 R1 會如何處理前往 172.16.1.4/30 網段的流量？",
+      "options": [
+        "A. It sends all traffic over the path via 172.16.9.5 using 172.16.4.4 as a backup.",
+        "B. It sends all traffic over the path via 10.0.1.100.",
+        "C. It sends all traffic over the path via 172.16.4.4.",
+        "D. It load-balances traffic over 172.16.9.5 and 172.16.4.4"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "When two paths to the exact same destination prefix have equal Administrative Distance and equal Metric, the router performs equal-cost load balancing across both next hops (172.16.9.5 and 172.16.4.4).",
+      "explanation_zh": "當通往同一個目的前綴的兩條路徑具有相同的 AD 與相同的 Metric 時，路由器會在兩個下一跳位址（172.16.9.5 與 172.16.4.4）之間進行等價負載平衡（equal-cost load balancing）。",
+      "keywords": [
+        "load balancing",
+        "ECMP",
+        "next hop"
+      ]
+    },
+    {
+      "id": "ET-Q935",
+      "ref": "Q935",
+      "type": "multi",
+      "category": "IPv6",
+      "question_en": "Which two IPv6 addresses are used to provide connectivity between two routers on a shared link? (Choose two.)",
+      "question_zh": "哪兩個 IPv6 位址可以用來提供兩台路由器在共用鏈路上的連線？（選兩項）",
+      "options": [
+        "A. FF02::0001:FF00:0000/104",
+        "B. ff06:bb43:cc13:dd16:1bb:ff14:7545:234d",
+        "C. 2002::512:1204b:1111::1/64",
+        "D. 2001:701:104b:1111::1/64",
+        "E. ::ffff:10.14.101.1/96"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation_en": "ExamTopics lists CD as the key (note: option C contains a typo in the PDF '1204b' and double '::', and community votes split between DE 55% and AD 38%). FF02:: / FF06:: are multicast addresses and cannot be assigned as unicast router link IPs; 2001::/32 is Global Unicast (D).",
+      "explanation_zh": "註：題庫官方標示 CD（選項 C 在原 PDF 中有錯字 1204b 與兩個 ::，社群投票 DE 占 55%、AD 占 38%）。FF 開頭屬於多播位址不可指派給路由器介面；2001:701:104b:1111::1/64（D）為合法全球單播位址。",
+      "keywords": [
+        "IPv6",
+        "Global Unicast",
+        "multicast"
+      ]
+    },
+    {
+      "id": "ET-Q936",
+      "ref": "Q936 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv4 Subnetting",
+      "image": "images/q936.png",
+      "question_en": "DRAG DROP - Refer to the exhibit. Drag and drop the learned prefixes from the left onto the subnet masks on the right.",
+      "question_zh": "拖曳題 - 參考附圖。將左側學到的前綴配對到右側對應的子網路遮罩。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its prefixes and subnet masks inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "subnet masks",
+        "prefixes",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q937",
+      "ref": "Q937",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q937.png",
+      "question_en": "Refer to the exhibit. Which action is taken by the router when a packet is sourced from 10.10.10.2 and destined for 10.10.10.16?",
+      "question_zh": "參考附圖。當封包來源為 10.10.10.2、目的地為 10.10.10.16 時，路由器會採取什麼動作？",
+      "options": [
+        "A. It floods packets to all learned next hops.",
+        "B. It uses a route that is similar to the destination address.",
+        "C. It queues the packets waiting for the route to be learned.",
+        "D. It discards the packets."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "If there is no matching route and no default route (0.0.0.0/0) in the routing table, the router discards (drops) the packet.",
+      "explanation_zh": "當路由表中既沒有符合目的地的路由，也沒有預設路由（0.0.0.0/0）時，路由器會直接丟棄該封包。",
+      "keywords": [
+        "no matching route",
+        "discard",
+        "default route"
+      ]
+    },
+    {
+      "id": "ET-Q938",
+      "ref": "Q938 (Drag & Drop)",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q938.png",
+      "question_en": "DRAG DROP - Refer to the exhibit. The Router1 routing table has multiple methods to reach 10.10.10.0/24 as shown. The default Administrative Distance is used. Drag and drop the network conditions from the left onto the routing methods that Router1 uses on the right.",
+      "question_zh": "拖曳題 - 參考附圖。Router1 有多種方法到達 10.10.10.0/24（使用預設 AD）。將左側網路條件配對到右側 Router1 會採用的路由方式。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its conditions inside the PDF image. Remember default ADs: Connected=0, Static=1, eBGP=20, EIGRP=90, OSPF=110, IS-IS=115, RIP=120.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內。複習預設管理距離（AD）：Connected=0、Static=1、eBGP=20、EIGRP=90、OSPF=110、IS-IS=115、RIP=120。",
+      "keywords": [
+        "administrative distance",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q939",
+      "ref": "Q939",
+      "type": "single",
+      "category": "IP Routing",
+      "question_en": "An engineer must configure a core router with a floating static default route to the backup router at 10.200.0.2. Which command meets the requirements?",
+      "question_zh": "工程師必須在核心路由器上設定一條指向備援路由器 10.200.0.2 的「浮動靜態預設路由」。哪一個指令符合需求？",
+      "options": [
+        "A. ip route 0.0.0.0 0.0.0.0 10.200.0.2 1",
+        "B. ip route 0.0.0.0 0.0.0.0 10.200.0.2 10",
+        "C. ip route 0.0.0.0 0.0.0.0 10.200.0.2",
+        "D. ip route 0.0.0.0 0.0.0.0 10.200.0.2 floating"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "A floating static default route needs an Administrative Distance higher than the default static route AD of 1 (such as 10).",
+      "explanation_zh": "浮動靜態預設路由需要設定一個大於預設值 1 的管理距離（AD），因此選項 B（設為 10）正確。",
+      "keywords": [
+        "floating static default route",
+        "0.0.0.0 0.0.0.0",
+        "AD"
+      ]
+    },
+    {
+      "id": "ET-Q940",
+      "ref": "Q940",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q940.png",
+      "question_en": "Refer to the exhibit. After configuring a new static route on the CPE, the engineer entered this series of commands to verify that the new configuration is operating normally. When is the static default route installed into the routing table?",
+      "question_zh": "參考附圖。在 CPE 設定新的靜態路由並驗證後，這條靜態預設路由在什麼時候會被安裝進路由表？",
+      "options": [
+        "A. when a route to 203.0.113.1 is learned via BGP",
+        "B. when 203.0.113.1 is no longer reachable as a next hop",
+        "C. when the default route learned over external BGP becomes invalid",
+        "D. when the default route learned over external BGP changes its next hop"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Because the floating static default route has a higher AD than eBGP (20), it remains inactive and is only installed when the eBGP-learned default route disappears or becomes invalid.",
+      "explanation_zh": "由於該浮動靜態預設路由的 AD 高於 eBGP（20），只有當 eBGP 學到的預設路由失效或消失時，它才會被安裝進路由表。",
+      "keywords": [
+        "floating static route",
+        "eBGP",
+        "AD 20"
+      ]
+    },
+    {
+      "id": "ET-Q941",
+      "ref": "Q941",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q941.png",
+      "question_en": "Refer to the exhibit. Packets are flowing from 192.168.10.1 to the destination at IP address 192.168.20.75. Which next hop will the router select for the packet?",
+      "question_zh": "參考附圖。封包由 192.168.10.1 流向目的 IP 192.168.20.75。路由器會選擇哪一個下一跳位址？",
+      "options": [
+        "A. 10.10.10.1",
+        "B. 10.10.10.11",
+        "C. 10.10.10.12",
+        "D. 10.10.10.14"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Using the longest prefix match rule against the routing table in the exhibit, 192.168.20.75 matches the most specific route pointing to 10.10.10.11.",
+      "explanation_zh": "依據最長前綴匹配（longest prefix match）原則比對附圖路由表，192.168.20.75 會選擇下一跳 10.10.10.11。",
+      "keywords": [
+        "longest prefix match",
+        "next hop"
+      ]
+    },
+    {
+      "id": "ET-Q942",
+      "ref": "Q942",
+      "type": "single",
+      "category": "IP Routing",
+      "question_en": "A router received three destination prefixes: 10.0.0.0/8, 10.0.0.0/16, and 10.0.0.0/24. When the show ip route command is executed, which output does it return?",
+      "question_zh": "路由器收到三個不同的目的前綴：10.0.0.0/8、10.0.0.0/16 與 10.0.0.0/24。執行 show ip route 時會顯示哪一種輸出？",
+      "options": [
+        "A. Displays all three routes (/8, /16, and /24)",
+        "B. Displays only 10.0.0.0/8",
+        "C. Displays only 10.0.0.0/24",
+        "D. Displays only 10.0.0.0/16 and 10.0.0.0/24"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Because /8, /16, and /24 are three different prefix lengths (distinct routes in the routing table), the router installs and displays all three routes in 'show ip route'.",
+      "explanation_zh": "因為 /8、/16 與 /24 屬於三個不同的前綴長度（視為不同的路由項目），路由器會將三條路由全部安裝並顯示於 show ip route 中。",
+      "keywords": [
+        "show ip route",
+        "prefix length",
+        "routing table"
+      ]
+    },
+    {
+      "id": "ET-Q943",
+      "ref": "Q943",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q943.png",
+      "question_en": "Refer to the exhibit. User traffic originating within site B is failing to reach an application hosted on IP address 192.168.0.10, which is located within site A. What is determined by the routing table?",
+      "question_zh": "參考附圖。站點 B 的流量無法到達站點 A 的應用程式（192.168.0.10）。從路由表可以判斷出什麼？",
+      "options": [
+        "A. The traffic is blocked by an implicit deny in an ACL on router2.",
+        "B. The lack of a default route prevents delivery of the traffic.",
+        "C. The traffic to 192.168.0.10 requires a static route to be configured in router1.",
+        "D. The default gateway for site B is configured incorrectly."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 96% B. The routing table lacks both a specific route to 192.168.0.10 and a default route (0.0.0.0/0), preventing delivery.",
+      "explanation_zh": "註：題庫官方標示 D，但社群投票 96% 支持 B。路由表中缺少前往 192.168.0.10 的路由且沒有預設路由（0.0.0.0/0），導致無法轉發。",
+      "keywords": [
+        "default route",
+        "routing table",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q944",
+      "ref": "Q944",
+      "type": "multi",
+      "category": "IP Routing",
+      "image": "images/q944.png",
+      "question_en": "Refer to the exhibit. Which two values does router R1 use to identify valid routes for the R3 loopback address 1.1.1.3/32? (Choose two.)",
+      "question_zh": "參考附圖。路由器 R1 使用哪兩個數值來決定前往 R3 Loopback 位址 1.1.1.3/32 的有效最佳路由？（選兩項）",
+      "options": [
+        "A. lowest cost to reach the next hop",
+        "B. highest administrative distance",
+        "C. lowest metric",
+        "D. highest metric",
+        "E. lowest administrative distance"
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation_en": "Routers compare routes using the lowest administrative distance (between different routing protocols) and the lowest metric (within the same routing protocol).",
+      "explanation_zh": "路由器選擇最佳路徑時，會依據「最低管理距離」（不同路由協定之間比較）與「最低度量值 metric」（同一路由協定內部比較）。",
+      "keywords": [
+        "lowest administrative distance",
+        "lowest metric"
+      ]
+    },
+    {
+      "id": "ET-Q945",
+      "ref": "Q945",
+      "type": "single",
+      "category": "IP Services / SNMP",
+      "question_en": "What is the role of community strings in SNMP operations?",
+      "question_zh": "SNMP 運作中，community string（社群字串）的角色是什麼？",
+      "options": [
+        "A. It translates alphanumeric MIB output values to numeric values.",
+        "B. It passes the Active Directory username and password that are required for device access.",
+        "C. It serves as a sequence tag on SNMP traffic messages.",
+        "D. It serves as a password to protect access to MIB objects."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "SNMPv1/v2c community strings (such as read-only or read-write) act as plain-text passwords to authenticate and control access to MIB objects.",
+      "explanation_zh": "在 SNMPv1/v2c 中，community string 相當於保護與控制 MIB 物件存取權限的密碼（如唯讀 RO 或讀寫 RW）。",
+      "keywords": [
+        "SNMP",
+        "community string",
+        "MIB"
+      ]
+    },
+    {
+      "id": "ET-Q946",
+      "ref": "Q946",
+      "type": "single",
+      "category": "IP Services / Syslog",
+      "question_en": "Which syslog severity level is considered the most severe and results in the system being considered unusable?",
+      "question_zh": "哪一個 Syslog 嚴重等級（severity level）代表最嚴重、系統已無法使用？",
+      "options": [
+        "A. Error",
+        "B. Emergency",
+        "C. Alert",
+        "D. Critical"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Syslog severity levels range from 0 (most severe) to 7 (least severe). Level 0 is Emergency, meaning the system is unusable.",
+      "explanation_zh": "Syslog 嚴重等級為 0（最嚴重）到 7（最輕微）。等級 0 是 Emergency（緊急），代表系統已無法使用。",
+      "keywords": [
+        "Syslog",
+        "Emergency",
+        "severity level 0"
+      ]
+    },
+    {
+      "id": "ET-Q947",
+      "ref": "Q947",
+      "type": "single",
+      "category": "IP Services / DHCP",
+      "question_en": "The clients and DHCP server reside on different subnets. Which command must be used to forward requests and replies between clients on the 10.10.0.1/24 subnet and the DHCP server at 192.168.10.1?",
+      "question_zh": "用戶端與 DHCP 伺服器位於不同子網路。必須使用哪個指令在 10.10.0.1/24 與 DHCP 伺服器 192.168.10.1 之間轉發請求與回應？",
+      "options": [
+        "A. ip route 192.168.10.1",
+        "B. ip dhcp address 192.168.10.1",
+        "C. ip default-gateway 192.168.10.1",
+        "D. ip helper-address 192.168.10.1"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "The 'ip helper-address <DHCP-server-IP>' command configured on the client-facing Layer 3 interface relays DHCP broadcasts as unicast packets to the remote DHCP server.",
+      "explanation_zh": "在面向用戶端的 Layer 3 介面上設定 ip helper-address 192.168.10.1，即可將 DHCP 廣播轉發為單播送往遠端 DHCP 伺服器。",
+      "keywords": [
+        "ip helper-address",
+        "DHCP relay",
+        "subnet"
+      ]
+    },
+    {
+      "id": "ET-Q948",
+      "ref": "Q948",
+      "type": "single",
+      "category": "IP Services / NAT",
+      "image": "images/q948.png",
+      "question_en": "Refer to the exhibit. Which command set configures ROUTER-1 to allow Internet access for users on the 192.168.1.0/24 subnet while using 209.165.202.129 for Port Address Translation?",
+      "question_zh": "參考附圖。哪一組指令可正確設定 ROUTER-1，讓 192.168.1.0/24 的使用者透過 209.165.202.129 使用 PAT 存取網際網路？",
+      "options": [
+        "A. ip nat pool CCNA 192.168.0.0 192.168.1.255 netmask 255.255.255.0 / access-list 10 permit 192.168.0.0 0.0.0.255",
+        "B. ip nat pool CCNA 209.165.202.129 209.165.202.129 netmask 255.255.255.255 / access-list 10 permit 192.168.1.0 255.255.255.0",
+        "C. ip nat pool CCNA 192.168.0.0 192.168.1.255 netmask 255.255.255.0 / access-list 10 permit 192.168.0.0 255.255.255.0",
+        "D. ip nat pool CCNA 209.165.202.129 209.165.202.129 netmask 255.255.255.255 / access-list 10 permit 192.168.1.0 0.0.0.255 / ip nat inside source list 10 pool CCNA overload"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists A, while the community vote is 100% D. The NAT pool must contain the public IP (209.165.202.129), the ACL must match the inside subnet using a wildcard mask (0.0.0.255), and 'overload' enables PAT.",
+      "explanation_zh": "註：題庫官方誤標為 A，社群投票 100% 支持 D。NAT pool 必須填公有 IP（209.165.202.129），ACL 必須使用反遮罩（0.0.0.255）匹配內部網段 192.168.1.0，並加上 overload 啟用 PAT。",
+      "keywords": [
+        "PAT",
+        "NAT overload",
+        "wildcard mask",
+        "access-list"
+      ]
+    },
+    {
+      "id": "ET-Q949",
+      "ref": "Q949",
+      "type": "single",
+      "category": "QoS",
+      "image": "images/q949.png",
+      "question_en": "Which IP header field is changed by a Cisco device when QoS marking is enabled?",
+      "question_zh": "啟用 QoS 標記（marking）時，Cisco 設備會修改 IP 標頭中的哪一個欄位？",
+      "options": [
+        "A. ECN",
+        "B. Header Checksum",
+        "C. Type of Service",
+        "D. DSCP"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote splits between C (Type of Service, 58%) and D (DSCP, 42%). DSCP occupies the first 6 bits of the legacy IPv4 Type of Service (ToS) byte.",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票多數選 C（Type of Service，58%）或 D（DSCP，42%）。DSCP 位於原本 IPv4 標頭 Type of Service (ToS) 位元組的前 6 個 bit。",
+      "keywords": [
+        "QoS marking",
+        "Type of Service",
+        "DSCP",
+        "IP header"
+      ]
+    },
+    {
+      "id": "ET-Q950",
+      "ref": "Q950 (Drag & Drop)",
+      "type": "single",
+      "category": "IP Services / SNMP",
+      "image": "images/q950.png",
+      "question_en": "DRAG DROP - Drag and drop the SNMP components from the left onto the descriptions on the right.",
+      "question_zh": "拖曳題 - 將左側的 SNMP 元件配對到右側對應的描述。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its SNMP component descriptions inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "SNMP",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q951",
+      "ref": "Q951",
+      "type": "single",
+      "category": "QoS",
+      "question_en": "Which DSCP per-hop forwarding behavior is divided into subclasses based on drop probability?",
+      "question_zh": "哪一種 DSCP 每跳轉發行為（PHB）會依據丟棄機率（drop probability）細分為多個子類別？",
+      "options": [
+        "A. expedited",
+        "B. default",
+        "C. assured",
+        "D. class-selector"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists A, while the community vote is 91% C. Assured Forwarding (AF) defines four classes, each divided into three drop probability levels (Low, Medium, High).",
+      "explanation_zh": "註：題庫官方標示 A，但社群投票 91% 支持 C。Assured Forwarding（AF，保證轉發）分為 4 個類別，每個類別再依丟棄機率（低、中、高）細分為 3 個子類別。",
+      "keywords": [
+        "DSCP",
+        "Assured Forwarding",
+        "AF",
+        "drop probability"
+      ]
+    },
+    {
+      "id": "ET-Q952",
+      "ref": "Q952",
+      "type": "multi",
+      "category": "IP Services / DHCP",
+      "question_en": "What are two features of the DHCP relay agent? (Choose two.)",
+      "question_zh": "DHCP 中繼代理（relay agent）有哪兩個特性？（選兩項）",
+      "options": [
+        "A. assigns DNS locally and then forwards request to DHCP server",
+        "B. minimizes the necessary number of DHCP servers",
+        "C. permits one IP helper command under an individual Layer 3 interface",
+        "D. is configured under the Layer 3 interface of a router on the client subnet",
+        "E. allows only MAC-to-IP reservations to determine the local subnet of a client"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists AB, while the community vote is 100% BD. Configuring 'ip helper-address' on the Layer 3 interface of the client subnet minimizes the number of DHCP servers needed across multiple subnets.",
+      "explanation_zh": "註：題庫官方標示 AB，但社群投票 100% 支持 BD。DHCP 中繼代理（ip helper-address）設定於用戶端所在網段的 Layer 3 介面上，能減少各子網各自架設 DHCP 伺服器的需求。",
+      "keywords": [
+        "DHCP relay agent",
+        "ip helper-address",
+        "Layer 3 interface"
+      ]
+    },
+    {
+      "id": "ET-Q953",
+      "ref": "Q953",
+      "type": "single",
+      "category": "IP Services / DHCP",
+      "question_en": "A DHCP pool has been created with the name CONTROL. The pool uses the next to last usable IP address as the default gateway for the DHCP clients. The server is located at 172.16.32.15. What is the next step in the process for clients on the 192.168.52.0/24 subnet to reach the DHCP server?",
+      "question_zh": "已建立名為 CONTROL 的 DHCP pool，伺服器位於 172.16.32.15。要讓 192.168.52.0/24 網段的用戶端能夠到達該 DHCP 伺服器，下一步應設定哪一個指令？",
+      "options": [
+        "A. ip helper-address 172.16.32.15",
+        "B. ip default-gateway 192.168.52.253",
+        "C. ip forward-protocol udp 137",
+        "D. ip default-network 192.168.52.253"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote is 100% A. Because the DHCP server is on a different subnet, you must configure 'ip helper-address 172.16.32.15' on the router interface serving 192.168.52.0/24.",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票 100% 支持 A。因為 DHCP 伺服器位於不同子網，必須在 192.168.52.0/24 對應的路由器介面上設定 ip helper-address 172.16.32.15。",
+      "keywords": [
+        "ip helper-address",
+        "DHCP",
+        "relay"
+      ]
+    },
+    {
+      "id": "ET-Q954",
+      "ref": "Q954",
+      "type": "multi",
+      "category": "IP Services / Syslog",
+      "question_en": "Which two transport layer protocols carry syslog messages? (Choose two.)",
+      "question_zh": "哪兩個傳輸層協定可以用來承載 Syslog 訊息？（選兩項）",
+      "options": [
+        "A. IP",
+        "B. RTP",
+        "C. TCP",
+        "D. UDP",
+        "E. ARP"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation_en": "Syslog messages are traditionally transported over UDP port 514, and can also be carried reliably over TCP (or TLS over TCP).",
+      "explanation_zh": "Syslog 訊息傳統上使用 UDP port 514 傳輸，也可改用 TCP（或 TLS over TCP）進行可靠傳輸。",
+      "keywords": [
+        "Syslog",
+        "TCP",
+        "UDP",
+        "port 514"
+      ]
+    },
+    {
+      "id": "ET-Q955",
+      "ref": "Q955",
+      "type": "single",
+      "category": "QoS",
+      "question_en": "What is the purpose of classifying network traffic in QoS?",
+      "question_zh": "在 QoS 中對網路流量進行「分類」（classification）的目的是什麼？",
+      "options": [
+        "A. configures traffic-matching rules on network devices",
+        "B. services traffic according to its class",
+        "C. identifies the type of traffic that will receive a particular treatment",
+        "D. writes the class identifier of a packet to a dedicated field in the packet header"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Traffic classification identifies and distinguishes different types of traffic so they can receive specific QoS treatment. (Option D describes marking.)",
+      "explanation_zh": "流量分類（classification）的目的是識別不同類型的流量，以便給予對應的 QoS 處理。（選項 D 是「標記」marking。）",
+      "keywords": [
+        "QoS",
+        "classification",
+        "marking"
+      ]
+    },
+    {
+      "id": "ET-Q956",
+      "ref": "Q956 (Drag & Drop)",
+      "type": "single",
+      "category": "QoS",
+      "image": "images/q956.png",
+      "question_en": "DRAG DROP - Drag and drop the QoS features from the left onto the corresponding statements on the right.",
+      "question_zh": "拖曳題 - 將左側的 QoS 功能配對到右側對應的敘述。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "QoS",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q957",
+      "ref": "Q957",
+      "type": "single",
+      "category": "IP Services / DHCP",
+      "image": "images/q957.png",
+      "question_en": "Refer to the exhibit. Which configuration enables DHCP addressing for hosts connected to interface FastEthernet0/1 on router R3?",
+      "question_zh": "參考附圖。哪一組設定可讓連接到 R3 FastEthernet0/1 介面的主機取得 DHCP 位址？",
+      "options": [
+        "A. interface FastEthernet0/1 / ip helper-address 10.0.1.1 / access-list 100 permit tcp host 10.0.1.1 eq 67 host 10.148.2.1",
+        "B. interface FastEthernet0/1 / ip helper-address 10.0.1.1 / access-list 100 permit udp host 10.0.1.1 eq 67 host 10.148.2.1",
+        "C. interface FastEthernet0/0 / ip helper-address 10.0.1.1 / access-list 100 permit host 10.0.1.1 host 10.148.2.1 eq bootps",
+        "D. interface FastEthernet0/1 / ip helper-address 10.0.1.1 / access-list 100 permit udp host 10.0.1.1 eq bootps host 10.148.2.1"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "DHCP uses UDP port 67 (bootps) on the server side. Both B (eq 67) and D (eq bootps) are functionally identical in Cisco IOS; community vote is evenly split 50%/50%.",
+      "explanation_zh": "DHCP 伺服器端使用 UDP port 67（別名 bootps）。在 Cisco IOS 中，選項 B（eq 67）與選項 D（eq bootps）功能完全相同，社群投票各占 50%。",
+      "keywords": [
+        "DHCP",
+        "UDP 67",
+        "bootps",
+        "ip helper-address"
+      ]
+    },
+    {
+      "id": "ET-Q958",
+      "ref": "Q958 (Drag & Drop)",
+      "type": "single",
+      "category": "IP Services / DNS",
+      "image": "images/q958.png",
+      "question_en": "DRAG DROP - Drag and drop the steps in a standard DNS lookup operation from the left into the order on the right.",
+      "question_zh": "拖曳題 - 將左側標準 DNS 查詢步驟依正確順序排列到右側。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its DNS lookup steps inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "DNS lookup",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q959",
+      "ref": "Q959",
+      "type": "multi",
+      "category": "IP Services / SNMP",
+      "question_en": "Which two features introduced in SNMPv2 provide the ability to retrieve large amounts of data in one request and acknowledge a trap using PDUs? (Choose two.)",
+      "question_zh": "SNMPv2 引入了哪兩個功能，分別支援一次擷取大量資料以及對 Trap 進行確認回應？（選兩項）",
+      "options": [
+        "A. Get",
+        "B. GetNext",
+        "C. Set",
+        "D. GetBulk",
+        "E. Inform"
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation_en": "SNMPv2 introduced GetBulk (to efficiently retrieve large blocks of MIB data in a single request) and Inform (an acknowledged trap sent reliably to the NMS).",
+      "explanation_zh": "SNMPv2 新增了 GetBulk（可一次請求擷取大量 MIB 資料）與 Inform（需要接收端確認回應的 Trap 訊息）。",
+      "keywords": [
+        "SNMPv2",
+        "GetBulk",
+        "Inform"
+      ]
+    },
+    {
+      "id": "ET-Q960",
+      "ref": "Q960 (Drag & Drop)",
+      "type": "single",
+      "category": "IP Services / DNS",
+      "image": "images/q960.png",
+      "question_en": "DRAG DROP - Drag and drop the DNS commands from the left onto their effects on the right.",
+      "question_zh": "拖曳題 - 將左側的 DNS 指令配對到右側對應的效果。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its DNS commands inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "DNS commands",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q961",
+      "ref": "Q961",
+      "type": "single",
+      "category": "IP Services / Syslog",
+      "question_en": "What is the purpose of configuring different levels of syslog for different devices on the network?",
+      "question_zh": "在網路上為不同設備設定不同 Syslog 等級的目的是什麼？",
+      "options": [
+        "A. to set the severity of syslog messages from each device",
+        "B. to control the number of syslog messages from different devices that are stored locally",
+        "C. to identify the source from which each syslog message originated",
+        "D. to rate-limit messages for different severity levels from each device"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Configuring syslog levels sets the severity threshold for messages generated and logged by each device.",
+      "explanation_zh": "設定 Syslog 等級是為了定義每台設備所記錄與發送訊息的嚴重程度（severity）門檻。",
+      "keywords": [
+        "Syslog",
+        "severity level"
+      ]
+    },
+    {
+      "id": "ET-Q962",
+      "ref": "Q962",
+      "type": "single",
+      "category": "IP Services / DHCP",
+      "image": "images/q962.png",
+      "question_en": "Refer to the exhibit. The DHCP server is configured with a DHCP pool for each of the subnets represented. Which command must be configured on switch SW1 to allow DHCP clients on VLAN 10 to receive dynamic IP addresses from the DHCP server?",
+      "question_zh": "參考附圖。DHCP 伺服器已為各子網建立對應的 DHCP pool。應在 SW1 上設定哪個指令，讓 VLAN 10 的用戶端能動態取得 IP？",
+      "options": [
+        "A. SW1(config-if)#ip helper-address 192.168.10.1",
+        "B. SW1(config-if)#ip helper-address 192.168.20.1",
+        "C. SW1(config-if)#ip helper-address 192.168.20.2",
+        "D. SW1(config-if)#ip helper-address 192.168.10.2"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Configure 'ip helper-address' pointing directly to the IP address of the DHCP server (192.168.20.2) on the VLAN 10 SVI.",
+      "explanation_zh": "應在 VLAN 10 的 SVI 介面上設定 ip helper-address，並指向 DHCP 伺服器的實際 IP 位址（192.168.20.2）。",
+      "keywords": [
+        "ip helper-address",
+        "DHCP",
+        "VLAN 10"
+      ]
+    },
+    {
+      "id": "ET-Q963",
+      "ref": "Q963 (Drag & Drop)",
+      "type": "single",
+      "category": "IP Services / DNS",
+      "image": "images/q963.png",
+      "question_en": "DRAG DROP - Drag and drop the DNS lookup commands from the left onto the functions on the right.",
+      "question_zh": "拖曳題 - 將左側的 DNS 查詢指令配對到右側對應的功能。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "DNS lookup",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q964",
+      "ref": "Q964",
+      "type": "single",
+      "category": "Security / SSH",
+      "question_en": "Refer to the exhibit. Which minimum configuration items are needed to enable Secure Shell version 2 access to R15?",
+      "question_zh": "參考附圖。在 R15 上啟用 SSHv2 連線所需的「最少必要設定項目」為何？",
+      "options": [
+        "A. hostname R15 / ip domain-name cisco.com / crypto key generate rsa general-keys modulus 1024 / ip ssh version 2 / line vty 0 15 / transport input ssh",
+        "B. crypto key generate rsa / ip ssh version 2 / line vty 0 15 / transport input ssh / ip ssh logging events",
+        "C. hostname R15 / crypto key generate rsa / line vty 0 15 / transport input ssh / ip ssh source-interface Fa0/0",
+        "D. ip domain-name cisco.com / crypto key generate rsa / ip ssh version 2 / line vty 0 15 / transport input all"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "To enable SSHv2, you must configure a non-default hostname, an IP domain-name, generate RSA keys (modulus 1024+), enable 'ip ssh version 2', and set 'transport input ssh' under line vty.",
+      "explanation_zh": "啟用 SSHv2 必須具備：自訂 hostname、設定 ip domain-name、產生 RSA 金鑰（modulus 1024 以上）、啟用 ip ssh version 2，以及在 line vty 下設定 transport input ssh。",
+      "keywords": [
+        "SSHv2",
+        "ip domain-name",
+        "crypto key generate rsa",
+        "transport input ssh"
+      ]
+    },
+    {
+      "id": "ET-Q965",
+      "ref": "Q965",
+      "type": "multi",
+      "category": "Security / SSH",
+      "code": "hostname CPE\nservice password-encryption\nip domain name ccna.cisco.com\nip name-server 198.51.100.210\ncrypto key generate rsa modulus 1024\nusername admin privilege 15 secret s0m3s3cr3t\nline vty 0 4\n transport input ssh\n login local",
+      "question_en": "Refer to the exhibit. An engineer executed the script and added commands that were not necessary for SSH and now must remove the commands. Which two commands must be executed to correct the configuration? (Choose two.)",
+      "question_zh": "參考附圖。工程師在設定 SSH 時多加了不必要的指令。應執行哪兩個指令來移除這些非必要設定？（選兩項）",
+      "options": [
+        "A. no ip name-server 198.51.100.210",
+        "B. no login local",
+        "C. no service password-encryption",
+        "D. no ip domain name ccna.cisco.com",
+        "E. no hostname CPE"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists AB, while the community vote is 100% AC. 'ip name-server' (DNS client lookup) and 'service password-encryption' are not required for SSH to function, whereas 'login local', 'ip domain name', and 'hostname' are required.",
+      "explanation_zh": "註：題庫官方標示 AB，但社群投票 100% 支持 AC。ip name-server（DNS 查詢）與 service password-encryption 並非 SSH 運作的必要條件；login local、ip domain name 與 hostname 則是必需的。",
+      "keywords": [
+        "SSH",
+        "ip name-server",
+        "service password-encryption"
+      ]
+    },
+    {
+      "id": "ET-Q966",
+      "ref": "Q966",
+      "type": "multi",
+      "category": "QoS",
+      "question_en": "Which two actions are taken as the result of traffic policing? (Choose two.)",
+      "question_zh": "流量管制（traffic policing）會採取哪兩個動作？（選兩項）",
+      "options": [
+        "A. bursting",
+        "B. dropping",
+        "C. remarking",
+        "D. fragmentation",
+        "E. buffering"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists AE, while the community vote is 100% BC. Unlike shaping (which buffers excess traffic), policing either drops or remarks excess packets.",
+      "explanation_zh": "註：題庫官方標示 AE，但社群投票 100% 支持 BC。與 shaping（會緩衝排隊）不同，policing 遇到超額流量時會直接丟棄（dropping）或重新標記（remarking）。",
+      "keywords": [
+        "traffic policing",
+        "dropping",
+        "remarking",
+        "QoS"
+      ]
+    },
+    {
+      "id": "ET-Q967",
+      "ref": "Q967",
+      "type": "multi",
+      "category": "IP Services / DNS",
+      "question_en": "Which two server types support domain name to IP address resolution? (Choose two.)",
+      "question_zh": "哪兩種伺服器類型支援將網域名稱解析為 IP 位址？（選兩項）",
+      "options": [
+        "A. authoritative",
+        "B. web",
+        "C. file transfer",
+        "D. resolver",
+        "E. ESX host"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists BD, while the community vote is 100% AD. Authoritative DNS servers and DNS resolvers perform domain-name-to-IP resolution.",
+      "explanation_zh": "註：題庫官方標示 BD，但社群投票 100% 支持 AD。授權 DNS 伺服器（authoritative）與解析器（resolver）負責將網域名稱解析為 IP 位址。",
+      "keywords": [
+        "DNS",
+        "authoritative",
+        "resolver"
+      ]
+    },
+    {
+      "id": "ET-Q968",
+      "ref": "Q968",
+      "type": "single",
+      "category": "QoS",
+      "question_en": "What is a purpose of traffic shaping?",
+      "question_zh": "流量整形（traffic shaping）的目的是什麼？",
+      "options": [
+        "A. It enables policy-based routing.",
+        "B. It enables dynamic flow identification.",
+        "C. It provides best-effort service.",
+        "D. It limits bandwidth usage."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Traffic shaping limits/controls bandwidth usage by buffering excess traffic to smooth out traffic bursts.",
+      "explanation_zh": "流量整形（traffic shaping）會藉由緩衝超額流量來平滑突發流量，達到限制頻寬使用率的目的。",
+      "keywords": [
+        "traffic shaping",
+        "bandwidth",
+        "QoS"
+      ]
+    },
+    {
+      "id": "ET-Q969",
+      "ref": "Q969",
+      "type": "single",
+      "category": "IP Services / Syslog",
+      "question_en": "An engineering team asks an implementer to configure syslog for warning conditions and error conditions. Which command does the implementer configure to achieve the desired result?",
+      "question_zh": "工程團隊要求設定 Syslog 記錄 warning 與 error 狀態。應輸入哪一個指令？",
+      "options": [
+        "A. logging trap 5",
+        "B. logging trap 2",
+        "C. logging trap 3",
+        "D. logging trap 4"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Syslog severity levels: 0=Emergency, 1=Alert, 2=Critical, 3=Error, 4=Warning. Setting 'logging trap 4' logs Warning (4) and all more severe levels (0–3, including Error).",
+      "explanation_zh": "Syslog 等級：0=Emergency、1=Alert、2=Critical、3=Error、4=Warning。設定 logging trap 4 會同時記錄 Warning（4）及更嚴重的等級（0–3，含 Error）。",
+      "keywords": [
+        "logging trap 4",
+        "Syslog",
+        "Warning",
+        "Error"
+      ]
+    },
+    {
+      "id": "ET-Q970",
+      "ref": "Q970 (Drag & Drop)",
+      "type": "single",
+      "category": "Security",
+      "image": "images/q970.png",
+      "question_en": "DRAG DROP - Drag and drop the attack-mitigation techniques from the left onto the types of attack that they mitigate on the right.",
+      "question_zh": "拖曳題 - 將左側的攻擊防禦技術配對到右側對應的攻擊類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "attack mitigation",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q971",
+      "ref": "Q971",
+      "type": "single",
+      "category": "Wireless Security",
+      "question_en": "Which WLC management connection type is vulnerable to man-in-the-middle attacks?",
+      "question_zh": "哪一種 WLC 管理連線方式容易遭受中間人攻擊（Man-in-the-Middle）？",
+      "options": [
+        "A. console",
+        "B. Telnet",
+        "C. SSH",
+        "D. HTTPS"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Telnet sends credentials and session data in plain text without encryption, making it vulnerable to eavesdropping and man-in-the-middle attacks.",
+      "explanation_zh": "Telnet 以明文傳輸帳號密碼與連線資料，未經過加密，因此容易遭受竊聽與中間人攻擊。",
+      "keywords": [
+        "Telnet",
+        "man-in-the-middle",
+        "plain text"
+      ]
+    },
+    {
+      "id": "ET-Q972",
+      "ref": "Q972",
+      "type": "single",
+      "category": "Security / Local Auth",
+      "image": "images/q972.png",
+      "question_en": "Refer to the exhibit. An engineer booted a new switch and applied this configuration via the console port. Which additional configuration must be applied to allow administrators to authenticate directly to global configuration mode via Telnet using a local username and password?",
+      "question_zh": "參考附圖。必須額外套用哪一組設定，才能讓管理員透過 Telnet 使用本地帳號密碼直接登入到最高權限（privilege 15）？",
+      "options": [
+        "A. username admin / line vty 0 4 / password p@ss1234 / transport input telnet",
+        "B. username admin privilege 15 secret p@ss1234 / line vty 0 4 / login local",
+        "C. username admin secret p@ss1234 / line vty 0 4 / login local / enable secret p@ss1234",
+        "D. username admin / line vty 0 4 / password p@ss1234"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Assigning 'privilege 15' to the local user and enabling 'login local' on the VTY lines authenticates the administrator directly into privileged EXEC mode (ready for conf t).",
+      "explanation_zh": "在本地帳號指定 privilege 15 並在 line vty 下設定 login local，即可在登入驗證後直接取得最高權限模式。",
+      "keywords": [
+        "privilege 15",
+        "login local",
+        "VTY"
+      ]
+    },
+    {
+      "id": "ET-Q973",
+      "ref": "Q973",
+      "type": "single",
+      "category": "Wireless Security",
+      "question_en": "Which type of encryption does WPA1 use for data protection?",
+      "question_zh": "WPA1 使用哪一種加密協定來保護資料？",
+      "options": [
+        "A. PEAP",
+        "B. TKIP",
+        "C. AES",
+        "D. EAP"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Note: ExamTopics lists C, while the community vote is 100% B. WPA1 uses TKIP (Temporal Key Integrity Protocol), whereas WPA2 introduced AES (CCMP).",
+      "explanation_zh": "註：題庫官方誤標為 C，社群投票 100% 支持 B。WPA1 使用 TKIP 加密；WPA2 才引入 AES 加密。",
+      "keywords": [
+        "WPA1",
+        "TKIP",
+        "AES"
+      ]
+    },
+    {
+      "id": "ET-Q974",
+      "ref": "Q974",
+      "type": "single",
+      "category": "Security / ACL",
+      "image": "images/q974.png",
+      "question_en": "Refer to the exhibit. A network administrator must permit traffic from the 10.10.0.0/24 subnet to the WAN on interface Serial0. What is the effect of the configuration as the administrator applies the command?",
+      "question_zh": "參考附圖。管理員在 Serial0 套用 ACL 指令後，會有什麼影響？",
+      "options": [
+        "A. The router accepts all incoming traffic to Serial0 with the last octet of the source IP set to 0.",
+        "B. The permit command fails and returns an error code.",
+        "C. The router fails to apply the access list to the interface.",
+        "D. The sourced traffic from IP range 10.0.0.0 - 10.0.0.255 is allowed on Serial0."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote is 91% C. Please check the exact ACL syntax and interface application command in the exhibit image.",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票 91% 支持 C。請對照附圖確認 ACL 語法與套用至介面的指令。",
+      "keywords": [
+        "ACL",
+        "Serial0",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q975",
+      "ref": "Q975 (Drag & Drop)",
+      "type": "single",
+      "category": "Security / AAA",
+      "image": "images/q975.png",
+      "question_en": "DRAG DROP - Drag and drop the statements about AAA services from the left to the corresponding AAA services on the right. Not all options are used.",
+      "question_zh": "拖曳題 - 將左側關於 AAA 服務的敘述配對到右側對應的 AAA 服務（Authentication / Authorization / Accounting）。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its AAA statements inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "AAA",
+        "Authentication",
+        "Authorization",
+        "Accounting"
+      ]
+    },
+    {
+      "id": "ET-Q976",
+      "ref": "Q976",
+      "type": "single",
+      "category": "Security / ACL",
+      "question_en": "A network engineer must configure an access list on a new Cisco IOS router. The access list must deny HTTP traffic to network 10.125.128.32/27 from the 192.168.240.0/20 network, but it must allow the 192.168.240.0/20 network to reach the rest of the 10.0.0.0/8 network. Which configuration must the engineer apply?",
+      "question_zh": "工程師必須設定 ACL：拒絕來自 192.168.240.0/20 網段前往 10.125.128.32/27 的 HTTP 流量，但允許 192.168.240.0/20 存取其餘 10.0.0.0/8 網段。應套用哪一組設定？",
+      "options": [
+        "A. permit ip 192.168.240.0 255.255.240.0 10.0.0.0 255.0.0.0 / deny tcp ... eq 443 / permit ip any any",
+        "B. deny tcp 192.168.240.0 0.0.15.255 10.125.128.32 0.0.0.31 eq 80 / permit ip 192.168.240.0 0.0.15.255 10.0.0.0 0.255.255.255 / deny ip any any log",
+        "C. deny tcp 10.125.128.32 ... 192.168.240.0 ... eq 443 / deny tcp ... eq 443 / permit ip ...",
+        "D. deny tcp 192.168.240.0 0.0.15.255 any eq 80 / deny tcp 192.168.240.0 0.0.15.255 10.125.128.32 0.0.0.31 eq 80 / permit ip ..."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "HTTP uses TCP port 80 (not 443). Cisco ACLs require wildcard masks: /20 = 0.0.15.255, /27 = 0.0.0.31, /8 = 0.255.255.255. The specific deny statement must come before the broader permit statement.",
+      "explanation_zh": "HTTP 使用 TCP port 80（443 是 HTTPS）。Cisco ACL 必須使用反遮罩（wildcard mask）：/20 = 0.0.15.255、/27 = 0.0.0.31、/8 = 0.255.255.255，且精確的 deny 規則必須寫在較寬鬆的 permit 之前。",
+      "keywords": [
+        "ACL",
+        "wildcard mask",
+        "HTTP port 80",
+        "extended ACL"
+      ]
+    },
+    {
+      "id": "ET-Q977",
+      "ref": "Q977",
+      "type": "single",
+      "category": "Security / Threats",
+      "question_en": "What is the definition of backdoor malware?",
+      "question_zh": "後門惡意程式（backdoor malware）的定義是什麼？",
+      "options": [
+        "A. malicious code that is installed onto a computer to allow access by an unauthorized user",
+        "B. malicious program that is used to launch other malicious programs",
+        "C. malicious code that infects a user machine and then uses that machine to send spam",
+        "D. malicious code with the main purpose of downloading other malicious code"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists C, while the community vote is 100% A. A backdoor is malicious code installed on a system that bypasses normal authentication to allow unauthorized remote access.",
+      "explanation_zh": "註：題庫官方誤標為 C，社群投票 100% 支持 A。後門（backdoor）是安裝在電腦上的惡意程式碼，用來繞過正常驗證並讓未授權者遠端存取系統。",
+      "keywords": [
+        "backdoor malware",
+        "unauthorized access"
+      ]
+    },
+    {
+      "id": "ET-Q978",
+      "ref": "Q978",
+      "type": "single",
+      "category": "Wireless Security",
+      "question_en": "What does WPA3 provide in wireless networking?",
+      "question_zh": "WPA3 在無線網路中提供了什麼功能？",
+      "options": [
+        "A. backward compatibility with WPA and WPA2",
+        "B. safeguards against brute force attacks with SAE",
+        "C. increased security and requirement of a complex configuration",
+        "D. optional Protected Management Frame negotiation"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "WPA3 replaces WPA2's 4-way handshake PSK with SAE (Simultaneous Authentication of Equals), which protects against offline brute-force and dictionary attacks.",
+      "explanation_zh": "WPA3 使用 SAE（Simultaneous Authentication of Equals）取代 WPA2 的 PSK 四向交握，能有效防禦暴力破解（brute force）與離線字典攻擊。",
+      "keywords": [
+        "WPA3",
+        "SAE",
+        "brute force"
+      ]
+    },
+    {
+      "id": "ET-Q979",
+      "ref": "Q979",
+      "type": "single",
+      "category": "Security / Device Hardening",
+      "question_en": "Which global command encrypts all passwords in the running configuration?",
+      "question_zh": "哪一個全域設定指令可以加密 running-config 中的所有明文密碼？",
+      "options": [
+        "A. service password-encryption",
+        "B. enable password-encryption",
+        "C. enable secret",
+        "D. password-encrypt"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "The global configuration command 'service password-encryption' obfuscates (Type 7) all plain-text passwords in the running configuration.",
+      "explanation_zh": "全域設定指令 service password-encryption 會將 running-config 中所有明文密碼進行 Type 7 加密隱藏。",
+      "keywords": [
+        "service password-encryption",
+        "running configuration"
+      ]
+    },
+    {
+      "id": "ET-Q980",
+      "ref": "Q980",
+      "type": "single",
+      "category": "Security / Local Auth",
+      "image": "images/q980.png",
+      "question_en": "Refer to the exhibit. A network administrator is configuring a router for user access via SSH. The service password-encryption command has been issued. Requirements: Create username CCUser, password NA!2$cc, and encrypt the user password. What must be configured?",
+      "question_zh": "參考附圖。管理員正在設定 SSH 登入（已啟用 service password-encryption），需求：建立使用者 CCUser、密碼 NA!2$cc，並以安全方式加密密碼。應輸入哪一個指令？",
+      "options": [
+        "A. username CCUser privilege 10 password NA!2$cc",
+        "B. username CCUser privilege 15 password NA!2$cc / enable secret 0 NA!2$cc",
+        "C. username CCUser secret NA!2$cc",
+        "D. username CCUser password NA!2$cc / enable password level 5 NA!2$cc"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Using the 'secret' keyword instead of 'password' stores the user password with a strong cryptographic hash rather than weak Type 7 obfuscation.",
+      "explanation_zh": "使用 secret 關鍵字（而非 password）會以較強的雜湊演算法儲存使用者密碼，比 Type 7 的 password 安全得多。",
+      "keywords": [
+        "username secret",
+        "SSH",
+        "encryption"
+      ]
+    },
+    {
+      "id": "ET-Q981",
+      "ref": "Q981",
+      "type": "multi",
+      "category": "Security / Port Security",
+      "image": "images/q981.png",
+      "question_en": "Refer to the exhibit. A network engineer started to configure port security on a new switch. Requirements: MAC addresses must be learned dynamically, and log messages must be generated without disabling the interface when unwanted traffic is seen. Which two commands must be configured? (Choose two.)",
+      "question_zh": "參考附圖。交換器 Port Security 需求：\n• 動態學習 MAC 位址\n• 偵測到違規流量時產生 log 訊息，但「不要」關閉介面\n應設定哪兩個指令？（選兩項）",
+      "options": [
+        "A. SW(config-if)#switchport port-security violation restrict",
+        "B. SW(config-if)#switchport port-security mac-address 0010.7B84.45E6",
+        "C. SW(config-if)#switchport port-security maximum 2",
+        "D. SW(config-if)#switchport port-security violation shutdown",
+        "E. SW(config-if)#switchport port-security mac-address sticky"
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation_en": "Note: ExamTopics lists BC, while the community vote is 86% AE. 'violation restrict' drops unauthorized frames and generates syslog/SNMP notifications without shutting down the port. 'mac-address sticky' dynamically learns and saves MAC addresses.",
+      "explanation_zh": "註：題庫官方標示 BC，但社群投票 86% 支持 AE。violation restrict 會丟棄違規封包並發送 log 警告，不會關閉介面；mac-address sticky 則會動態學習並記住 MAC 位址。",
+      "keywords": [
+        "port-security",
+        "violation restrict",
+        "sticky"
+      ]
+    },
+    {
+      "id": "ET-Q982",
+      "ref": "Q982",
+      "type": "single",
+      "category": "Security / Physical",
+      "question_en": "Which type of security program is violated when a group of employees enters a building using the ID badge of only one person?",
+      "question_zh": "當一群員工只用一個人的識別證刷卡一起進入大樓（尾隨）時，違反了哪一種類型的資安防護？",
+      "options": [
+        "A. intrusion detection",
+        "B. network authorization",
+        "C. physical access control",
+        "D. user awareness"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Tailgating (entering a building using another person's ID badge) is a violation of physical access control.",
+      "explanation_zh": "尾隨（tailgating，共刷一張識別證進入大樓）屬於違反實體存取控制（physical access control）。",
+      "keywords": [
+        "physical access control",
+        "tailgating",
+        "ID badge"
+      ]
+    },
+    {
+      "id": "ET-Q983",
+      "ref": "Q983",
+      "type": "multi",
+      "category": "Security / IPsec",
+      "question_en": "What are two protocols within the IPsec suite? (Choose two.)",
+      "question_zh": "IPsec 協定套件中包含哪兩個核心協定？（選兩項）",
+      "options": [
+        "A. 3DES",
+        "B. AES",
+        "C. ESP",
+        "D. TLS",
+        "E. AH"
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation_en": "IPsec uses two main protocols to secure IP packets: ESP (Encapsulating Security Payload) and AH (Authentication Header). 3DES and AES are encryption algorithms, not IPsec suite protocols.",
+      "explanation_zh": "IPsec 套件的兩個核心協定是 ESP（Encapsulating Security Payload）與 AH（Authentication Header）。3DES 與 AES 是加密演算法。",
+      "keywords": [
+        "IPsec",
+        "ESP",
+        "AH"
+      ]
+    },
+    {
+      "id": "ET-Q984",
+      "ref": "Q984",
+      "type": "single",
+      "category": "Security / Local Auth",
+      "image": "images/q984.png",
+      "question_en": "Refer to the exhibit. Local access for R4 must meet these requirements: Only Telnet access is allowed; the enable password must be stored securely; the enable password must be applied in plain text; full access to R4 must be permitted upon login. Which configuration script meets the requirements?",
+      "question_zh": "參考附圖。R4 本地登入需求：僅允許 Telnet、enable 密碼需安全儲存且指令以明文輸入（0）、登入後具備完整權限（level 15）。應選擇哪一組設定？",
+      "options": [
+        "A. username test1 password testpass1 / enable secret level 15 0 Test123 / line vty 0 15 / login local / transport input telnet",
+        "B. username test1 password testpass1 / enable password level 15 0 Test123 / line vty 0 15 / login local / transport input all",
+        "C. username test1 password testpass1 / enable password level 1 7 Test123 / line vty 0 15 / accounting exec default / transport input all",
+        "D. username test1 password testpass1 / enable secret level 1 0 Test123 / line vty 0 15 / login authentication / password Test123 / transport input telnet"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "'enable secret level 15 0 Test123' takes a plain-text input (0), stores it securely as a hash (secret), and grants full access (level 15). 'transport input telnet' allows only Telnet.",
+      "explanation_zh": "enable secret level 15 0 Test123 代表以明文輸入（0）、以雜湊安全儲存（secret）並給予最高權限（level 15）；transport input telnet 則限制僅允許 Telnet。",
+      "keywords": [
+        "enable secret",
+        "level 15",
+        "transport input telnet"
+      ]
+    },
+    {
+      "id": "ET-Q985",
+      "ref": "Q985",
+      "type": "single",
+      "category": "Security / Cryptography",
+      "question_en": "What is a characteristic of RSA?",
+      "question_zh": "RSA 加密演算法有什麼特徵？",
+      "options": [
+        "A. It uses preshared keys for encryption.",
+        "B. It is an asymmetric encryption algorithm.",
+        "C. It is a symmetric decryption algorithm.",
+        "D. It requires both sides to have identical keys for encryption."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 100% B. RSA is an asymmetric (public-key) encryption algorithm that uses a mathematically linked public/private key pair.",
+      "explanation_zh": "註：題庫官方誤標為 D，社群投票 100% 支持 B。RSA 屬於非對稱式（asymmetric / 公鑰）加密演算法，使用成對的公鑰與私鑰。",
+      "keywords": [
+        "RSA",
+        "asymmetric",
+        "public key"
+      ]
+    },
+    {
+      "id": "ET-Q986",
+      "ref": "Q986",
+      "type": "multi",
+      "category": "Wireless Security",
+      "question_en": "What are two differences between WPA2 and WPA3 wireless security? (Choose two.)",
+      "question_zh": "WPA2 與 WPA3 無線安全標準有哪兩個差異？（選兩項）",
+      "options": [
+        "A. WPA2 uses 192-bit key encryption, and WPA3 requires 256-bit key encryption.",
+        "B. WPA3 uses AES for stronger protection than WPA2, which uses SAE.",
+        "C. WPA2 uses 128-bit key encryption, and WPA3 supports 128-bit and 192-bit key encryption.",
+        "D. WPA3 uses SAE for stronger protection than WPA2, which uses AES.",
+        "E. WPA3 uses AES for stronger protection than WPA2, which uses TKIP."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation_en": "WPA2 uses 128-bit encryption, whereas WPA3 supports both 128-bit (Personal) and 192-bit (Enterprise CNSA suite) encryption. WPA3 also introduces SAE (Simultaneous Authentication of Equals).",
+      "explanation_zh": "WPA2 使用 128-bit 加密，而 WPA3 支援 128-bit 與 192-bit（企業級）加密；且 WPA3 引入了 SAE 驗證機制以提升安全性。",
+      "keywords": [
+        "WPA2",
+        "WPA3",
+        "192-bit",
+        "SAE"
+      ]
+    },
+    {
+      "id": "ET-Q987",
+      "ref": "Q987",
+      "type": "single",
+      "category": "Wireless Security",
+      "question_en": "What is an enhancement implemented in WPA3?",
+      "question_zh": "WPA3 實作了哪一項安全強化功能？",
+      "options": [
+        "A. applies 802.1x authentication and AES-128 encryption",
+        "B. employs PKI and RADIUS to identify access points",
+        "C. uses TKIP and per-packet keying",
+        "D. defends against deauthentication and disassociation attacks"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "WPA3 mandates Protected Management Frames (PMF, 802.11w), which defends against spoofed deauthentication and disassociation attacks.",
+      "explanation_zh": "WPA3 強制啟用保護管理訊框（PMF / 802.11w），能有效防禦偽造的取消驗證（deauthentication）與取消關聯（disassociation）攻擊。",
+      "keywords": [
+        "WPA3",
+        "PMF",
+        "deauthentication"
+      ]
+    },
+    {
+      "id": "ET-Q988",
+      "ref": "Q988",
+      "type": "single",
+      "category": "Security / Passwords",
+      "image": "images/q988.png",
+      "question_en": "Which action must be taken when password protection is implemented?",
+      "question_zh": "實作密碼保護機制時，應該採取哪一項做法？",
+      "options": [
+        "A. Use less than eight characters in length when passwords are complex.",
+        "B. Include special characters and make passwords as long as allowed.",
+        "C. Share passwords with senior IT management to ensure proper oversight.",
+        "D. Store passwords as contacts on a mobile device with single-factor authentication."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Best practice for password protection is to include a mix of character types (including special characters) and make passwords as long as allowed.",
+      "explanation_zh": "密碼安全的最佳實務是包含特殊字元，並盡可能讓密碼長度越長越好。",
+      "keywords": [
+        "password protection",
+        "best practice"
+      ]
+    },
+    {
+      "id": "ET-Q989",
+      "ref": "Q989 (Drag & Drop)",
+      "type": "single",
+      "category": "Security / AAA",
+      "image": "images/q989.png",
+      "question_en": "DRAG DROP - Drag and drop the statements about AAA from the left onto the corresponding AAA services on the right. Not all options are used.",
+      "question_zh": "拖曳題 - 將左側關於 AAA 的敘述配對到右側對應的 AAA 服務。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its AAA statements inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "AAA",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q990",
+      "ref": "Q990",
+      "type": "single",
+      "category": "Security / Local Auth",
+      "question_en": "An engineer must configure R1 for a new user account in the local database named engineer2 using the strongest password configurable. Which command must the engineer configure on the router?",
+      "question_zh": "工程師必須在 R1 本地資料庫建立帳號 engineer2，並使用系統可設定「最強」的密碼雜湊演算法。應輸入哪一個指令？",
+      "options": [
+        "A. R1(config)# username engineer2 privilege 1 password 7 test2021",
+        "B. R1(config)# username engineer2 secret 4 $1$b1Ju$kZbBS1Pyh4QzwXyZ",
+        "C. R1(config)# username engineer2 algorithm-type scrypt secret test2021",
+        "D. R1(config)# username engineer2 secret 5 password $1$b1Ju$kZbBS1Pyh4QzwXyZ"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Type 9 (scrypt) is the strongest hashing algorithm supported on Cisco IOS/IOS-XE, stronger than Type 5 (MD5), Type 4 (SHA-256), and Type 7 (weak reversible cipher).",
+      "explanation_zh": "Type 9（scrypt，透過 algorithm-type scrypt 設定）是目前 Cisco IOS 最強的密碼雜湊演算法，優於 Type 5（MD5）、Type 4（SHA-256）與極弱的 Type 7。",
+      "keywords": [
+        "scrypt",
+        "Type 9",
+        "username secret"
+      ]
+    },
+    {
+      "id": "ET-Q991",
+      "ref": "Q991",
+      "type": "multi",
+      "category": "Security / VPN",
+      "question_en": "Which two VPN technologies are recommended by Cisco for multiple branch offices and large-scale deployments? (Choose two.)",
+      "question_zh": "Cisco 推薦哪兩種 VPN 技術用於多分公司與大規模部署？（選兩項）",
+      "options": [
+        "A. GETVPN",
+        "B. DMVPN",
+        "C. site-to-site VPN",
+        "D. clientless VPN",
+        "E. IPsec remote access"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation_en": "GETVPN (Group Encrypted Transport VPN) and DMVPN (Dynamic Multipoint VPN) are designed for scalable multi-branch enterprise deployments.",
+      "explanation_zh": "GETVPN 與 DMVPN 專為多分公司與大規模企業網路的擴充部署而設計。",
+      "keywords": [
+        "GETVPN",
+        "DMVPN",
+        "VPN"
+      ]
+    },
+    {
+      "id": "ET-Q992",
+      "ref": "Q992 (Drag & Drop)",
+      "type": "single",
+      "category": "Security / AAA",
+      "image": "images/q992.png",
+      "question_en": "DRAG DROP - Drag and drop the statements about AAA services from the left onto the corresponding AAA services on the right. Not all options are used.",
+      "question_zh": "拖曳題 - 將左側關於 AAA 服務的敘述配對到右側對應的 AAA 服務。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its AAA statements inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接點擊上方附圖放大檢視。",
+      "keywords": [
+        "AAA",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q993",
+      "ref": "Q993",
+      "type": "single",
+      "category": "Security / Cryptography",
+      "question_en": "What is a characteristic of RSA?",
+      "question_zh": "RSA 演算法有什麼特徵？",
+      "options": [
+        "A. It uses preshared keys for encryption.",
+        "B. It is a public-key cryptosystem.",
+        "C. It is a private-key encryption algorithm.",
+        "D. It requires both sides to have identical keys."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "RSA is an asymmetric, public-key cryptosystem that uses separate public and private keys.",
+      "explanation_zh": "RSA 屬於公鑰密碼系統（public-key cryptosystem / 非對稱式加密），使用不同的公鑰與私鑰。",
+      "keywords": [
+        "RSA",
+        "public-key cryptosystem"
+      ]
+    },
+    {
+      "id": "ET-Q994",
+      "ref": "Q994",
+      "type": "single",
+      "category": "Security / Endpoint",
+      "question_en": "What is used as a solution for protecting an individual network endpoint from attack?",
+      "question_zh": "哪一項解決方案用來保護單一網路端點（endpoint）免受攻擊？",
+      "options": [
+        "A. antivirus software",
+        "B. wireless controller",
+        "C. router",
+        "D. Cisco DNA Center"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Antivirus software is deployed directly on individual endpoints (PCs, laptops) to detect and block malware attacks.",
+      "explanation_zh": "防毒軟體（antivirus software）安裝在個別端點設備上，用來偵測並阻擋惡意程式攻擊。",
+      "keywords": [
+        "antivirus",
+        "endpoint security"
+      ]
+    },
+    {
+      "id": "ET-Q995",
+      "ref": "Q995",
+      "type": "single",
+      "category": "Security",
+      "question_en": "Which security method is used to prevent man-in-the-middle attacks?",
+      "question_zh": "哪一種安全機制用來防止中間人攻擊（Man-in-the-Middle）？",
+      "options": [
+        "A. authentication",
+        "B. anti-replay",
+        "C. authorization",
+        "D. accounting"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote is 81% A. Strong mutual authentication verifies the identity of communicating parties, preventing attackers from impersonating either endpoint in a MiTM attack.",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票 81% 支持 A。透過身分驗證（authentication）確認通訊雙方身分，可防止攻擊者冒充進行中間人攻擊。",
+      "keywords": [
+        "authentication",
+        "man-in-the-middle"
+      ]
+    },
+    {
+      "id": "ET-Q996",
+      "ref": "Q996",
+      "type": "single",
+      "category": "Wireless Security",
+      "question_en": "Which cipher is supported for wireless encryption only with the WPA2 standard?",
+      "question_zh": "下列哪一種加密演算法在 WPA2 標準才開始支援（相較於早期 WPA1）？",
+      "options": [
+        "A. RC4",
+        "B. AES",
+        "C. SHA",
+        "D. AES256"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "WPA2 replaced WPA1's RC4/TKIP with AES (CCMP) for wireless encryption.",
+      "explanation_zh": "WPA2 引入 AES（CCMP）作為無線加密標準，取代早期 WPA1 的 RC4/TKIP。",
+      "keywords": [
+        "WPA2",
+        "AES",
+        "CCMP"
+      ]
+    },
+    {
+      "id": "ET-Q997",
+      "ref": "Q997",
+      "type": "single",
+      "category": "Security / ACL",
+      "image": "images/q997.png",
+      "question_en": "Refer to the exhibit. This ACL is configured to allow client access only to HTTP, HTTPS, and DNS services via UDP. The new administrator wants to add TCP access to the DNS service. Which configuration updates the ACL efficiently?",
+      "question_zh": "參考附圖。目前 ACL 僅允許 HTTP、HTTPS 與 UDP DNS。若想「有效率地」新增 TCP DNS 存取規則，應使用哪一種設定方式？",
+      "options": [
+        "A. no ip access-list extended Services / ip access-list extended Services / 30 permit tcp ...",
+        "B. ip access-list extended Services / 35 permit tcp 10.0.0.0 0.255.255.255 host 198.51.100.11 eq domain",
+        "C. ip access-list extended Services / permit tcp 10.0.0.0 0.255.255.255 host 198.51.100.11 eq domain",
+        "D. no ip access-list extended Services / rewrite entire ACL"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 100% B. Named ACLs support inserting a new ACE at a specific sequence number (such as 35) without deleting and recreating the entire ACL.",
+      "explanation_zh": "註：題庫官方標示 D，但社群投票 100% 支持 B。具名 ACL（Named ACL）支援透過指定序號（如 35）直接插入新規則，不需刪除重建整條 ACL。",
+      "keywords": [
+        "Named ACL",
+        "sequence number",
+        "DNS TCP 53"
+      ]
+    },
+    {
+      "id": "ET-Q998",
+      "ref": "Q998",
+      "type": "single",
+      "category": "Wireless Security",
+      "question_en": "Which WPA mode uses PSK authentication?",
+      "question_zh": "哪一種 WPA 模式使用 PSK（預先共用金鑰）驗證？",
+      "options": [
+        "A. Local",
+        "B. Personal",
+        "C. Enterprise",
+        "D. Client"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "WPA/WPA2-Personal uses PSK (Pre-Shared Key) authentication, whereas Enterprise uses 802.1X/RADIUS.",
+      "explanation_zh": "WPA/WPA2-Personal（個人版）使用 PSK 驗證；Enterprise（企業版）則使用 802.1X 與 RADIUS 伺服器。",
+      "keywords": [
+        "WPA Personal",
+        "PSK",
+        "Enterprise"
+      ]
+    },
+    {
+      "id": "ET-Q999",
+      "ref": "Q999",
+      "type": "single",
+      "category": "Security / ACL",
+      "question_en": "An engineer is configuring remote access to a router from IP subnet 10.139.58.0/28. The domain name, crypto keys, and SSH have been configured. Which configuration enables the traffic on the destination router?",
+      "question_zh": "工程師要允許來自 10.139.58.0/28 網段的 SSH 遠端連線到目的地路由器（10.122.49.1/30）。應套用哪一組設定？",
+      "options": [
+        "A. interface Fa0/0 / ip address 10.122.49.1 255.255.255.252 / ip access-group 110 in / ip access-list extended 110 / permit tcp 10.139.58.0 0.0.0.15 host 10.122.49.1 eq 22",
+        "B. interface Fa0/0 / ... / access-group 120 in / permit tcp 10.139.58.0 255.255.255.248 any eq 22",
+        "C. interface Fa0/0 / ... / ip access-list standard 105 / permit tcp ...",
+        "D. interface Fa0/0 / ... / ip access-list standard 10 / permit udp ..."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "SSH uses TCP port 22. A /28 subnet corresponds to wildcard mask 0.0.0.15, and matching TCP port requires an extended ACL (100–199) applied inbound with 'ip access-group 110 in'.",
+      "explanation_zh": "SSH 使用 TCP port 22，/28 的反遮罩為 0.0.0.15，且比對 TCP port 必須使用擴充型 ACL（編號 100–199）並以 ip access-group 110 in 套用在介面上。",
+      "keywords": [
+        "SSH",
+        "TCP 22",
+        "extended ACL",
+        "0.0.0.15"
+      ]
+    },
+    {
+      "id": "ET-Q1000",
+      "ref": "Q1000",
+      "type": "single",
+      "category": "Security / Physical",
+      "question_en": "To improve corporate security, an organization is planning to implement badge authentication to limit access to the data center. Which element of a security program is being deployed?",
+      "question_zh": "為了提升企業安全性，組織計畫導入識別證刷卡驗證來限制進出資料中心的人員。這是部署了哪一項資安元素？",
+      "options": [
+        "A. user awareness",
+        "B. user training",
+        "C. physical access control",
+        "D. vulnerability verification"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Badge authentication controlling entry to a physical data center is an example of physical access control.",
+      "explanation_zh": "使用識別證刷卡限制進出實體資料中心，屬於實體存取控制（physical access control）。",
+      "keywords": [
+        "physical access control",
+        "badge authentication",
+        "data center"
+      ]
+    }
+  ]
+}
