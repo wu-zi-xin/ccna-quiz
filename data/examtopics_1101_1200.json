@@ -791,26 +791,34 @@
         "troubleshooting"
       ]
     },
-    {
+{
       "id": "ET-Q1132",
       "ref": "Q1132 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1132.png",
       "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
       "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "fe80:cc72:4b9e:445c:8179:0420:5988:7",
+        "2000:1092:a1e8:827d:527c:3ce7:9816:1",
+        "ff00:ec6c:dbb1:3e8b:6d46:bd27:a236:12",
+        "fc00:9860:653f:5146:8cb2:a27c:cb6f:3"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Global Unicast",
+        "Link-Local Unicast",
+        "Multicast",
+        "Unique Local"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      "explanation_en": "IPv6 prefixes:\n• 2000::/3 (2000:...) → Global Unicast\n• FE80::/10 (fe80:...) → Link-Local Unicast\n• FF00::/8 (ff00:...) → Multicast\n• FC00::/7 (fc00:...) → Unique Local",
+      "explanation_zh": "IPv6 前綴對應：\n• 2000:...（2000::/3）→ Global Unicast（全球單播）\n• fe80:...（FE80::/10）→ Link-Local Unicast（鏈路本地位址）\n• ff00:...（FF00::/8）→ Multicast（多播）\n• fc00:...（FC00::/7）→ Unique Local（唯一區域位址）",
+      "keywords": ["IPv6", "Global Unicast", "Link-Local", "Multicast", "Unique Local"]
     },
     {
       "id": "ET-Q1133",
@@ -860,26 +868,32 @@
         "passive-interface"
       ]
     },
-    {
+{
       "id": "ET-Q1135",
       "ref": "Q1135 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1135.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
-      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型（Anycast / Multicast）。",
+      "items": [
+        "is assigned to more than one interface",
+        "cannot be used as a source address",
+        "is used exclusively by a non-host device",
+        "provides one-to-many communications"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Anycast",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Anycast is assigned to more than one interface (typically on routers/non-host devices). Multicast provides one-to-many communication and cannot be used as a source IPv6 address.",
+      "explanation_zh": "• Anycast（任播）：指派給多個介面、通常僅由非主機設備（如路由器）使用。\n• Multicast（多播）：提供一對多通訊、不可作為來源 IPv6 位址。",
+      "keywords": ["IPv6", "Anycast", "Multicast"]
     },
     {
       "id": "ET-Q1136",
@@ -907,26 +921,32 @@
         "MAC address"
       ]
     },
-    {
+{
       "id": "ET-Q1137",
       "ref": "Q1137 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1137.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型（copper / single mode fiber）。",
+      "items": [
+        "contains a conductor, bedding, and sheathing",
+        "is ideal over longer distances with little loss of integrity",
+        "is typically used in small office applications",
+        "uses a single wavelength of light"
       ],
-      "answer": [
-        0
+      "targets": [
+        "copper",
+        "single mode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Note: The PDF's official answer image completely swapped the two boxes! Correct mapping:\n• copper: contains a conductor, bedding, and sheathing; is typically used in small office applications.\n• single mode fiber: is ideal over longer distances with little loss of integrity; uses a single wavelength of light.",
+      "explanation_zh": "註：原 PDF 官方解答圖將兩個區塊的答案整個放反了！已修正為正確對應：\n• copper（銅纜）：包含導體、襯墊與外被、常用於小型辦公室環境。\n• single mode fiber（單模光纖）：適合長距離傳輸且訊號完整性高、使用單一波長光訊號。",
+      "keywords": ["copper", "single mode fiber", "single wavelength"]
     },
     {
       "id": "ET-Q1138",
@@ -1072,26 +1092,32 @@
         "WLAN"
       ]
     },
-    {
+{
       "id": "ET-Q1144",
       "ref": "Q1144 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1144.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
-      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型（Unique Local / Multicast）。",
+      "items": [
+        "has a unicast source sent to a group",
+        "is unable to route on the internet",
+        "allows sites to be combined without address conflicts",
+        "sends packets to a group address rather than a single address"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Unique Local",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Unique Local addresses (FC00::/7) are not routable on the public Internet and allow sites to be combined without address conflicts. Multicast uses a unicast source sent to a group address rather than a single host.",
+      "explanation_zh": "• Unique Local（唯一區域位址）：無法在網際網路上路由、合併站點時不易發生位址衝突。\n• Multicast（多播）：由單播來源發送至群組、將封包傳送至群組位址而非單一位址。",
+      "keywords": ["IPv6", "Unique Local", "Multicast"]
     },
     {
       "id": "ET-Q1145",
@@ -1141,26 +1167,34 @@
         "RFC 1918"
       ]
     },
-    {
+{
       "id": "ET-Q1147",
       "ref": "Q1147 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "QoS",
-      "image": "images/q1147.png",
       "question_en": "DRAG DROP - Drag and drop the traffic types from the left onto the QoS delivery mechanisms on the right.",
-      "question_zh": "拖曳題 - 將左側流量類型配對到右側對應的 QoS 傳送機制。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的流量類型配對到右側對應的 QoS 傳送機制。",
+      "items": [
+        "database synchronization traffic",
+        "standard Web browsing traffic",
+        "video traffic",
+        "VoIP traffic"
       ],
-      "answer": [
-        0
+      "targets": [
+        "best effort",
+        "policing",
+        "priority queue",
+        "shaping"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "QoS",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 3
+      },
+      "explanation_en": "Per the exhibit's answer mapping:\n• standard Web browsing traffic → best effort\n• video traffic → policing\n• database synchronization traffic → priority queue\n• VoIP traffic → shaping",
+      "explanation_zh": "依題庫官方解答圖配對：\n• standard Web browsing traffic → best effort（盡力而為）\n• video traffic → policing（流量管制）\n• database synchronization traffic → priority queue（優先佇列）\n• VoIP traffic → shaping（流量整形）",
+      "keywords": ["QoS", "best effort", "policing", "priority queue", "shaping"]
     },
     {
       "id": "ET-Q1148",
@@ -1286,26 +1320,32 @@
         "MAC address"
       ]
     },
-    {
+{
       "id": "ET-Q1153",
       "ref": "Q1153 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1153.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型（copper / single-mode fiber）。",
+      "items": [
+        "contains a conductor, bedding, and sheathing",
+        "is typically used for DWDM optical systems spanning long distances",
+        "is typically used in small office applications",
+        "eliminates distortion from overlapping light pulses"
       ],
-      "answer": [
-        0
+      "targets": [
+        "copper",
+        "single-mode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Copper contains a conductor, bedding, and sheathing and is typically used in small offices. Single-mode fiber is used for long-distance DWDM optical systems and eliminates distortion from overlapping light pulses (modal dispersion).",
+      "explanation_zh": "• copper（銅纜）：包含導體、襯墊與外被、常用於小型辦公室環境。\n• single-mode fiber（單模光纖）：用於長距離 DWDM 光學系統、消除光脈衝重疊失真（模態色散）。",
+      "keywords": ["copper", "single-mode fiber", "DWDM"]
     },
     {
       "id": "ET-Q1154",
@@ -1331,27 +1371,37 @@
         "WLC"
       ]
     },
-    {
+{
       "id": "ET-Q1155",
       "ref": "Q1155 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Automation / REST API",
-      "image": "images/q1155.png",
       "question_en": "DRAG DROP - Drag and drop the HTTP verbs from the left onto the API operations on the right.",
       "question_zh": "拖曳題 - 將左側的 HTTP 動詞（verbs）配對到右側對應的 API 操作。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "DELETE",
+        "GET",
+        "PATCH",
+        "POST",
+        "PUT"
       ],
-      "answer": [
-        0
+      "targets": [
+        "creates a subordinate resource under the specified URI",
+        "erases a specific resource",
+        "fully replaces the current version of a specific resource with new content from the payload",
+        "partially modifies a specific resource",
+        "requests specific information about a resource"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "HTTP verbs",
-        "REST API",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 4,
+        "2": 3,
+        "3": 0,
+        "4": 2
+      },
+      "explanation_en": "HTTP REST verbs:\n• POST → creates a subordinate resource\n• DELETE → erases a specific resource\n• PUT → fully replaces a resource\n• PATCH → partially modifies a resource\n• GET → requests specific information (read-only)",
+      "explanation_zh": "REST API HTTP 方法對應：\n• POST → 建立資源\n• DELETE → 刪除特定資源\n• PUT → 完整取代特定資源\n• PATCH → 部分修改特定資源\n• GET → 查詢/讀取特定資源資訊",
+      "keywords": ["REST API", "POST", "DELETE", "PUT", "PATCH", "GET"]
     },
     {
       "id": "ET-Q1156",
@@ -1570,26 +1620,32 @@
         "troubleshooting"
       ]
     },
-    {
+{
       "id": "ET-Q1165",
       "ref": "Q1165 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1165.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型（copper / single-mode fiber）。",
+      "items": [
+        "is easy to tap into and obtain secure information",
+        "transmits data of up to 40Gbit/s over long distances",
+        "is affected by electrical and magnetic interference",
+        "has minimal light reflection as it travels down the core"
       ],
-      "answer": [
-        0
+      "targets": [
+        "copper",
+        "single-mode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Copper is easier to physically tap and is affected by EMI/RFI. Single-mode fiber supports high speeds (up to 40 Gbps+) over long distances with minimal light reflection inside the core.",
+      "explanation_zh": "• copper（銅纜）：較易被竊聽截取訊號、易受電磁干擾（EMI）。\n• single-mode fiber（單模光纖）：可長距離傳輸最高 40 Gbit/s、光在纖芯內反射極少。",
+      "keywords": ["copper", "single-mode fiber", "EMI"]
     },
     {
       "id": "ET-Q1166",
@@ -1686,47 +1742,61 @@
         "key"
       ]
     },
-    {
+{
       "id": "ET-Q1170",
       "ref": "Q1170 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1170.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
-      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型（Unique Local / Multicast）。",
+      "items": [
+        "allows sites to be combined without address conflicts",
+        "sends packets to a group address rather than a single address",
+        "is unable to route on the internet",
+        "provides one-to-many communications"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Unique Local",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Unique Local addresses are not routable on the Internet and allow sites to merge without conflicts. Multicast sends packets to a group address for one-to-many communications.",
+      "explanation_zh": "• Unique Local（唯一區域位址）：無法在網際網路上路由、合併站點時不易發生位址衝突。\n• Multicast（多播）：將封包傳送至群組位址而非單一位址、提供一對多通訊。",
+      "keywords": ["IPv6", "Unique Local", "Multicast"]
     },
-    {
+{
       "id": "ET-Q1171",
       "ref": "Q1171 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1171.png",
       "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
       "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "fe80:ae46:d315:41c8:4593:12dc:9827:7",
+        "2000:6166:6ba9:cde4:d89e:4c4a:bdc8:1",
+        "ff00:a8bb:b2a1:7490:4ef0:f603:109b:12",
+        "fc00:382e:29e1:f7e2:1573:ff4f:04f9:3"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Global Unicast",
+        "Link-Local Unicast",
+        "Multicast",
+        "Unique Local"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      "explanation_en": "IPv6 prefixes:\n• 2000::/3 (2000:...) → Global Unicast\n• FE80::/10 (fe80:...) → Link-Local Unicast\n• FF00::/8 (ff00:...) → Multicast\n• FC00::/7 (fc00:...) → Unique Local",
+      "explanation_zh": "IPv6 前綴對應：\n• 2000:...（2000::/3）→ Global Unicast（全球單播）\n• fe80:...（FE80::/10）→ Link-Local Unicast（鏈路本地位址）\n• ff00:...（FF00::/8）→ Multicast（多播）\n• fc00:...（FC00::/7）→ Unique Local（唯一區域位址）",
+      "keywords": ["IPv6", "Global Unicast", "Link-Local", "Multicast", "Unique Local"]
     },
     {
       "id": "ET-Q1172",
@@ -2065,26 +2135,32 @@
         "WLAN"
       ]
     },
-    {
+{
       "id": "ET-Q1186",
       "ref": "Q1186 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1186.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型（copper / single-mode fiber）。",
+      "items": [
+        "is typically used in small office applications",
+        "transmits data of up to 40Gbit/s over long distances",
+        "is not easily broken",
+        "eliminates distortion from overlapping light pulses"
       ],
-      "answer": [
-        0
+      "targets": [
+        "copper",
+        "single-mode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Copper is typically used in small office applications and is not easily broken. Single-mode fiber transmits data up to 40 Gbit/s over long distances and eliminates distortion from overlapping light pulses (modal dispersion).",
+      "explanation_zh": "• copper（銅纜）：常用於小型辦公室環境、不易折斷。\n• single-mode fiber（單模光纖）：可長距離傳輸最高 40 Gbit/s、消除光脈衝重疊失真（模態色散）。",
+      "keywords": ["copper", "single-mode fiber", "40Gbit/s"]
     },
     {
       "id": "ET-Q1187",
@@ -2112,26 +2188,34 @@
         "MAC address"
       ]
     },
-    {
+{
       "id": "ET-Q1188",
       "ref": "Q1188 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1188.png",
       "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
       "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "fe80:5db2:1f32:0ee4:32a3:855f:b0d5:7",
+        "2000:4011:2a0d:d571:1976:4bab:adb7:1",
+        "ff00:b823:1dc6:263b:ba6a:50f5:15b7:12",
+        "fc00:e896:c4cd:422b:7660:59e5:dd00:3"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Global Unicast",
+        "Link-Local Unicast",
+        "Multicast",
+        "Unique Local"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      "explanation_en": "IPv6 prefixes:\n• 2000::/3 (2000:...) → Global Unicast\n• FE80::/10 (fe80:...) → Link-Local Unicast\n• FF00::/8 (ff00:...) → Multicast\n• FC00::/7 (fc00:...) → Unique Local",
+      "explanation_zh": "IPv6 前綴對應：\n• 2000:...（2000::/3）→ Global Unicast（全球單播）\n• fe80:...（FE80::/10）→ Link-Local Unicast（鏈路本地位址）\n• ff00:...（FF00::/8）→ Multicast（多播）\n• fc00:...（FC00::/7）→ Unique Local（唯一區域位址）",
+      "keywords": ["IPv6", "Global Unicast", "Link-Local", "Multicast", "Unique Local"]
     },
     {
       "id": "ET-Q1189",
