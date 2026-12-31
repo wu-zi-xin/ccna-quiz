@@ -2178,7 +2178,7 @@
         0
       ],
       "explanation_en": "Note: ExamTopics lists C, while the community vote favors A (bad NIC, 68%) over C (32%). Check the CRC / input errors vs output queue drops in the exhibit image.",
-      "explanation_zh": "註：題庫官方標示 C，但社群投票 68% 支持 A（bad NIC）、32% 支持 C。請對照附圖確認 CRC/input errors 與 queue drops 計數。",
+      "explanation_zh": "註：題庫官方標示 C，但社群投票 68% 支持 A（bad NIC）、32% 支持 C。請對照附圖確認 CRC/input errors 與 queue drops 計數。考場判斷關鍵字保留就好：\nbad NIC / 線材故障 → 找 CRC、input errors 增加、reliability 掉低\nqueueing / 壅塞 → 找 Input/Output queue drops 增加\nbroadcast storm → 找 broadcasts 數量異常暴增",
       "keywords": [
         "troubleshooting",
         "bad NIC",
@@ -2260,7 +2260,7 @@
       "ref": "Q1099",
       "type": "single",
       "category": "Network Fundamentals / Troubleshooting",
-      "image": "images/q1099.png",
+      "image": "images/q1099.jpeg",
       "question_en": "Which interface condition is occurring in this output?",
       "question_zh": "根據附圖的介面輸出，目前正在發生哪一種狀況？",
       "options": [
