@@ -844,30 +844,6 @@
         "ip helper-address"
       ]
     },
-    {
-      "id": "ET-Q1134",
-      "ref": "Q1134 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / OSPF",
-      "image": "images/q1134.png",
-      "question_en": "SIMULATION - IP connectivity between the three routers is configured. OSPF adjacencies must be established.\n1. Configure R1 and R2 Router IDs using the interface IP addresses from the link shared between them.\n2. Configure R2 links facing R1 and R3 with max OSPF priority so R2 becomes the DR. Keep R1 and R3 defaults. Verify after clearing the OSPF process.\n3. Using a host wildcard mask (0.0.0.0), configure all three routers to advertise their respective Loopback1 networks.\n4. Configure the link between R1 and R3 to disable their ability to add other OSPF routers (passive-interface).",
-      "question_zh": "實作題 (LAB) - 三台路由器 OSPF 設定任務：\n1. 使用 R1 與 R2 之間共用鏈路的介面 IP 作為各自的 Router ID。\n2. 將 R2 面向 R1 與 R3 的介面 OSPF priority 設為最大值（255）以確保成為 DR，R1 與 R3 維持預設並清除重啟 OSPF 行程驗證。\n3. 使用主機萬用字元遮罩（0.0.0.0）宣告三台路由器的 Loopback1 網段。\n4. 在 R1 與 R3 之間的鏈路停用 OSPF 鄰居建立能力（passive-interface）。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1134 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1134 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "OSPF",
-        "DR election",
-        "Router ID",
-        "passive-interface"
-      ]
-    },
 {
       "id": "ET-Q1135",
       "ref": "Q1135 (Drag & Drop)",
@@ -1873,28 +1849,6 @@
       ]
     },
     {
-      "id": "ET-Q1175",
-      "ref": "Q1175 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / VLAN & CDP",
-      "image": "images/q1175.png",
-      "question_en": "SIMULATION - Connectivity from PC1, PC3, and the Server must be established to the switches (one VLAN per port).\n1. Configure the VLAN connecting to PC3 with the name 'SALES'.\n2. Configure the switch port connecting to Server1.\n3. Configure the switch port connecting to PC3.\n4. Ensure R1 discovers SW-1 via CDP and all other devices cannot discover SW-1.",
-      "question_zh": "實作題 (LAB) - SW-1 / PC1 / PC3 / Server1 設定任務：\n1. 將連接 PC3 的 VLAN 命名為「SALES」。\n2. 設定連接 Server1 的交換器埠。\n3. 設定連接 PC3 的交換器埠。\n4. 確保僅 R1 能透過 CDP 探索到 SW-1，其他設備皆無法透過 CDP 探索到 SW-1。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1175 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1175 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "VLAN SALES",
-        "CDP"
-      ]
-    },
-    {
       "id": "ET-Q1176",
       "ref": "Q1176",
       "type": "single",
@@ -1942,29 +1896,6 @@
         "interface configuration",
         "duplex mismatch",
         "VoIP"
-      ]
-    },
-    {
-      "id": "ET-Q1178",
-      "ref": "Q1178 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / Static Routing",
-      "image": "images/q1178.png",
-      "question_en": "SIMULATION - All physical cabling is in place. Routers R3 and R4 are fully configured and inaccessible. Configure static routes:\n1. Configure a route on R1 so R1 prefers R2 when traffic is destined to the server only.\n2. Configure a default route on R2 to the ISP.\n3. Configure a route on R1 to use R2 for the R4 LAN if the link between R3 and R4 fails (floating static route).\n4. Configure a route on R1 to prefer R3 when traffic is destined to the R4 LAN at 10.0.41.0/24.",
-      "question_zh": "實作題 (LAB) - 靜態與浮動靜態路由設定：\n1. 在 R1 設定路由，讓前往 Server 的流量優先走 R2。\n2. 在 R2 設定指向 ISP 的預設路由。\n3. 在 R1 設定浮動靜態路由，當 R3 與 R4 斷線時改走 R2 到 R4 LAN。\n4. 在 R1 設定路由，讓前往 R4 LAN（10.0.41.0/24）的流量優先走 R3。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1178 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1178 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "static route",
-        "floating static route",
-        "default route"
       ]
     },
     {
@@ -2038,30 +1969,6 @@
         "Global Unicast",
         "Unique Local",
         "routable"
-      ]
-    },
-    {
-      "id": "ET-Q1182",
-      "ref": "Q1182 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / IPv4 & IPv6 Subnetting",
-      "image": "images/q1182.png",
-      "question_en": "SIMULATION - A company plans to deploy 16 new sites using IPv4 and IPv6:\n1. Subnet 172.16.0.0/16 for 16 subnets (maximize hosts → /20). Using the second subnet (172.16.16.0/20):\n   - Assign first usable IP to e0/0 on Sw101 (172.16.16.1/20)\n   - Assign last usable IP to e0/0 on Sw102 (172.16.31.254/20)\n2. Subnet 2001:DB8::/50 for 16 subnets (maximize hosts → /54). Using the second subnet, assign an IPv6 GUA with a unique 64-bit interface ID to e0/0 on Sw101 and Sw102.",
-      "question_zh": "實作題 (LAB) - 16 個新站點的 IPv4 / IPv6 子網路切分：\n1. 將 172.16.0.0/16 切成 16 個子網路（/20），使用第 2 個子網路（172.16.16.0/20）：Sw101 e0/0 設第一個可用 IP（.16.1），Sw102 e0/0 設最後一個可用 IP（.31.254）。\n2. 將 2001:DB8::/50 切成 16 個子網路（/54），使用第 2 個子網路設定 Sw101 與 Sw102 的 IPv6 GUA。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1182 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1182 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "IPv4 subnetting",
-        "IPv6 subnetting",
-        "/20",
-        "/54"
       ]
     },
     {
