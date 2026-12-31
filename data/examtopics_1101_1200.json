@@ -1,0 +1,2357 @@
+{
+  "id": "examtopics_1101_1200",
+  "title": "ExamTopics 200-301 (Q1101–Q1200)",
+  "source": "q1101_1200.txt",
+  "questions": [
+    {
+      "id": "ET-Q1101",
+      "ref": "Q1101 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1101.png",
+      "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
+      "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1102",
+      "ref": "Q1102 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1102.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1103",
+      "ref": "Q1103 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1103.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1104",
+      "ref": "Q1104",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a characteristic of an SSID in wireless networks?",
+      "question_zh": "無線網路中 SSID 有什麼特性？",
+      "options": [
+        "A. identifies an access point on a WLAN",
+        "B. uses the password to connect to an access point",
+        "C. uses policies to prevent unauthorized users",
+        "D. uses a case-sensitive text string"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "An SSID (Service Set Identifier) is a case-sensitive text string (up to 32 bytes) that names a WLAN, not an individual AP.",
+      "explanation_zh": "SSID（服務集識別碼）是區分大小寫的文字字串（最多 32 bytes），用來識別整個 WLAN 而非單一 AP。",
+      "keywords": [
+        "SSID",
+        "case-sensitive",
+        "WLAN"
+      ]
+    },
+    {
+      "id": "ET-Q1105",
+      "ref": "Q1105",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特性？",
+      "options": [
+        "A. reduces network complexity",
+        "B. is used on hosts that communicate only with other internal hosts",
+        "C. simplifies the addressing in the network",
+        "D. reduces network maintenance costs"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Private IPv4 addresses (RFC 1918) are non-routable on the public Internet and are used on hosts communicating internally (or via NAT for external access).",
+      "explanation_zh": "私有 IPv4 位址（RFC 1918）無法在公有網際網路上路由，主要用於僅與其他內部主機通訊的設備。",
+      "keywords": [
+        "private IPv4",
+        "internal hosts",
+        "RFC 1918"
+      ]
+    },
+    {
+      "id": "ET-Q1106",
+      "ref": "Q1106",
+      "type": "single",
+      "category": "Wireless / Security",
+      "question_en": "What is a characteristic of encryption in wireless networks?",
+      "question_zh": "無線網路中的加密（encryption）有什麼特性？",
+      "options": [
+        "A. identifies an access point on a WLAN",
+        "B. uses the password to connect to an access point",
+        "C. uses integrity checks to identify forgery attacks in the frame",
+        "D. uses authentication protocols to secure a network"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 79% C. Modern wireless encryption suites (like WPA2/WPA3 AES-CCMP) include integrity checks (MIC) to detect tampering and forgery attacks in frames.",
+      "explanation_zh": "註：題庫官方標示 D，但社群投票 79% 支持 C。現代無線加密機制（如 WPA2/WPA3）包含完整性檢查（MIC），能偵測訊框是否遭到竄改或偽造。",
+      "keywords": [
+        "wireless encryption",
+        "integrity checks",
+        "MIC"
+      ]
+    },
+    {
+      "id": "ET-Q1107",
+      "ref": "Q1107",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特性？",
+      "options": [
+        "A. simplifies the addressing in the network",
+        "B. complies with PCI regulations",
+        "C. reduces the forwarding table on network routers",
+        "D. is used on hosts that communicate only with other internal hosts"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Private IPv4 addresses are designed for internal hosts that communicate only with other internal hosts (external access requires NAT).",
+      "explanation_zh": "私有 IPv4 位址主要用於僅與其他內部主機通訊的設備（連外需透過 NAT）。",
+      "keywords": [
+        "private IPv4",
+        "internal hosts"
+      ]
+    },
+    {
+      "id": "ET-Q1108",
+      "ref": "Q1108",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a characteristic of an SSID in wireless networks?",
+      "question_zh": "無線網路中 SSID 有什麼特性？",
+      "options": [
+        "A. eliminates network piggybacking",
+        "B. prompts a user for a login ID",
+        "C. broadcasts a beacon signal to announce its presence by default",
+        "D. must include a combination of letters and numbers"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "By default, an AP periodically broadcasts Beacon management frames containing the SSID to advertise the presence of the wireless network.",
+      "explanation_zh": "預設情況下，AP 會定期廣播包含 SSID 的 Beacon（信標）訊框來宣告無線網路的存在。",
+      "keywords": [
+        "SSID",
+        "beacon",
+        "broadcast"
+      ]
+    },
+    {
+      "id": "ET-Q1109",
+      "ref": "Q1109",
+      "type": "single",
+      "category": "Wireless / Security",
+      "question_en": "What is a characteristic of encryption in wireless networks?",
+      "question_zh": "無線網路中加密（encryption）的功能是什麼？",
+      "options": [
+        "A. provides increased protection against spyware",
+        "B. prompts a user for a login ID",
+        "C. uses ciphers to detect and prevent zero-day network attacks",
+        "D. prevents the interception of data as it transits a network"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Encryption scrambles wireless frames in transit so unauthorized eavesdroppers cannot read intercepted data.",
+      "explanation_zh": "加密會將傳輸中的無線訊框進行編碼保護，防止未經授權的第三方攔截與竊讀資料。",
+      "keywords": [
+        "wireless encryption",
+        "interception",
+        "confidentiality"
+      ]
+    },
+    {
+      "id": "ET-Q1110",
+      "ref": "Q1110",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a characteristic of an SSID in wireless networks?",
+      "question_zh": "無線網路中 SSID 有什麼特性？",
+      "options": [
+        "A. intercepts data threats before they attack a network",
+        "B. encodes connections at the sending and receiving ends",
+        "C. broadcasts a beacon signal to announce its presence by default",
+        "D. identifies an access point on a WLAN"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "By default, SSIDs are advertised via Beacon frames so wireless clients can discover the WLAN.",
+      "explanation_zh": "預設情況下，SSID 會透過 Beacon 訊框廣播，讓無線用戶端能搜尋到該 WLAN。",
+      "keywords": [
+        "SSID",
+        "beacon",
+        "broadcast"
+      ]
+    },
+    {
+      "id": "ET-Q1111",
+      "ref": "Q1111",
+      "type": "single",
+      "category": "Switching / VLAN & Trunk",
+      "image": "images/q1111.png",
+      "question_en": "Refer to the exhibit. SW2 is replaced because of a hardware failure. A network engineer starts to configure SW2 by copying the fa0/1 interface configuration from SW1. Which command must be configured on the fa0/1 interface of SW2 to enable PC1 to connect to PC2?",
+      "question_zh": "參考附圖。更換故障的 SW2 後，工程師將 SW1 的 Fa0/1 設定複製到 SW2。還必須在 SW2 的 Fa0/1 上輸入哪一個指令，才能讓 PC1 連通 PC2？",
+      "options": [
+        "A. switchport mode trunk",
+        "B. switchport trunk native vlan 10",
+        "C. switchport mode access",
+        "D. switchport trunk allowed remove 10"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "To carry traffic for multiple VLANs between SW1 and SW2, the interconnecting link Fa0/1 must be configured as a trunk using 'switchport mode trunk'.",
+      "explanation_zh": "交換器之間若要傳遞多個 VLAN 的流量，互連介面 Fa0/1 必須設定為 Trunk 模式（switchport mode trunk）。",
+      "keywords": [
+        "switchport mode trunk",
+        "VLAN"
+      ]
+    },
+    {
+      "id": "ET-Q1112",
+      "ref": "Q1112 (Drag & Drop)",
+      "type": "single",
+      "category": "Security / DHCP Snooping",
+      "image": "images/q1112.png",
+      "question_en": "DRAG DROP - Drag and drop the DHCP snooping terms from the left onto the descriptions on the right.",
+      "question_zh": "拖曳題 - 將左側的 DHCP Snooping 術語配對到右側對應的描述。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "DHCP snooping",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1113",
+      "ref": "Q1113",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特性？",
+      "options": [
+        "A. composed of up to 65,536 available addresses",
+        "B. issued by IANA in conjunction with an autonomous system number",
+        "C. used without tracking or registration",
+        "D. traverse the Internet when an outbound ACL is applied"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Private IPv4 addresses (RFC 1918) can be used freely inside any organization without tracking or registration with IANA/RIRs.",
+      "explanation_zh": "私有 IPv4 位址（RFC 1918）可由各機構自由使用，不需向 IANA/RIR 註冊或追蹤。",
+      "keywords": [
+        "private IPv4",
+        "without registration",
+        "RFC 1918"
+      ]
+    },
+    {
+      "id": "ET-Q1114",
+      "ref": "Q1114 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1114.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1115",
+      "ref": "Q1115 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1115.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1116",
+      "ref": "Q1116",
+      "type": "single",
+      "category": "Switching",
+      "question_en": "How does MAC learning function on a switch?",
+      "question_zh": "交換器的 MAC 位址學習（MAC learning）是如何運作的？",
+      "options": [
+        "A. broadcasts frames to all ports without queueing",
+        "B. sends an ARP request to locate unknown destinations",
+        "C. adds unknown source MAC addresses to the address table",
+        "D. sends a retransmission request when a new frame is received"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Switches inspect the source MAC address of incoming frames and add unknown source MACs (along with the ingress port) into the MAC address table.",
+      "explanation_zh": "交換器會檢查收到的訊框之「來源 MAC 位址」，若尚未記錄於 MAC 位址表中，就將該 MAC 與對應的進入埠新增進去。",
+      "keywords": [
+        "MAC learning",
+        "source MAC",
+        "address table"
+      ]
+    },
+    {
+      "id": "ET-Q1117",
+      "ref": "Q1117",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1117.png",
+      "question_en": "Which interface condition is occurring in this output?",
+      "question_zh": "根據附圖的介面輸出，目前正在發生哪一種狀況？",
+      "options": [
+        "A. broadcast storm",
+        "B. collisions",
+        "C. high throughput",
+        "D. duplex mismatch"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "High input/output bit rates without excessive errors/collisions indicate high throughput.",
+      "explanation_zh": "介面有很高的輸入/輸出位元速率且沒有異常碰撞或錯誤，代表正在進行高吞吐量（high throughput）傳輸。",
+      "keywords": [
+        "high throughput",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q1118",
+      "ref": "Q1118",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a characteristic of an SSID in wireless networks?",
+      "question_zh": "無線網路中 SSID 有什麼特性？",
+      "options": [
+        "A. converts electrical current to radio waves",
+        "B. uses policies to prevent unauthorized users",
+        "C. broadcasts a beacon signal to announce its presence by default",
+        "D. prompts a user for a login ID"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "By default, an SSID is broadcast in Beacon management frames so nearby wireless clients can detect the network.",
+      "explanation_zh": "預設情況下，SSID 會透過 Beacon 管理訊框定期廣播以宣告網路存在。",
+      "keywords": [
+        "SSID",
+        "beacon",
+        "broadcast"
+      ]
+    },
+    {
+      "id": "ET-Q1119",
+      "ref": "Q1119 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1119.png",
+      "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
+      "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1120",
+      "ref": "Q1120",
+      "type": "single",
+      "category": "Switching / STP",
+      "image": "images/q1120.png",
+      "question_en": "Refer to the exhibit. Which switch becomes the root bridge?",
+      "question_zh": "參考附圖，哪一台交換器會被選為 Root Bridge？",
+      "options": [
+        "A. SW3 - Bridge Priority - 57344 - mac-address 0b:bb:e0:96:a3:86",
+        "B. SW2 - Bridge Priority - 57344 - mac-address 00:b6:c5:17:8e:89",
+        "C. SW1 - Bridge Priority - 28672 - mac-address 0c:d4:e9:1d:3c:24",
+        "D. SW4 - Bridge Priority - 28672 - mac-address 0b:09:23:33:b8:91"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "STP elects the lowest Bridge Priority first (28672 beats 57344). Between SW1 and SW4 (both 28672), SW4 has the lower MAC address (0b:09:... < 0c:d4:...).",
+      "explanation_zh": "STP 先比最小的 Bridge Priority（28672 < 57344）；SW1 與 SW4 平手時再比最小 MAC 位址，0b:09:... < 0c:d4:...，故 SW4 當選。",
+      "keywords": [
+        "STP",
+        "root bridge",
+        "priority",
+        "MAC address"
+      ]
+    },
+    {
+      "id": "ET-Q1121",
+      "ref": "Q1121",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q1121.png",
+      "question_en": "Which interface is used to send traffic to the destination network?",
+      "question_zh": "參考附圖，路由器會使用哪一個介面將流量送到目的地網段？",
+      "options": [
+        "A. G0/9",
+        "B. G0/20",
+        "C. G0/16",
+        "D. G0/11"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Applying longest prefix match to the exhibit routing table selects interface G0/20.",
+      "explanation_zh": "依最長前綴匹配原則比對附圖路由表，應選擇介面 G0/20。",
+      "keywords": [
+        "longest prefix match",
+        "routing table"
+      ]
+    },
+    {
+      "id": "ET-Q1122",
+      "ref": "Q1122",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1122.png",
+      "question_en": "What is represented by the word \"fe5/42\" within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，\"fe5/42\" 代表什麼？",
+      "options": [
+        "A. array",
+        "B. object",
+        "C. value",
+        "D. key"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "In JSON key-value pairs, the item on the right side of the colon (\"fe5/42\") is a value.",
+      "explanation_zh": "在 JSON 鍵值對中，位於冒號右側的 \"fe5/42\" 代表值（value）。",
+      "keywords": [
+        "JSON",
+        "value"
+      ]
+    },
+    {
+      "id": "ET-Q1123",
+      "ref": "Q1123",
+      "type": "single",
+      "category": "Switching / STP",
+      "image": "images/q1123.png",
+      "question_en": "Refer to the exhibit. Which switch becomes the root bridge?",
+      "question_zh": "參考附圖，哪一台交換器會被選為 Root Bridge？",
+      "options": [
+        "A. SW 1 - Bridge Priority - 32768 - mac-address 0f:d7:9e:13:ab:82",
+        "B. SW 2 - Bridge Priority - 40960 - mac-address 05:d8:33:09:8f:89",
+        "C. SW 3 - Bridge Priority - 32768 - mac-address 01:1c:6c:66:b7:70",
+        "D. SW 4 - Bridge Priority - 40960 - mac-address 04:44:97:51:63:17"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Priority 32768 beats 40960. Between SW1 and SW3 (both 32768), SW3 has the lower MAC address (01:1c:... < 0f:d7:...).",
+      "explanation_zh": "Priority 32768 優於 40960；在 SW1 與 SW3 之間，SW3 的 MAC 位址較小（01:1c:... < 0f:d7:...），故當選 Root Bridge。",
+      "keywords": [
+        "STP",
+        "root bridge",
+        "priority",
+        "MAC address"
+      ]
+    },
+    {
+      "id": "ET-Q1124",
+      "ref": "Q1124",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1124.png",
+      "question_en": "Refer to the exhibit. A newly configured PC fails to connect to the internet by using TCP port 80 to www.cisco.com. Which setting must be modified for the connection to work?",
+      "question_zh": "參考附圖。一台新設定的 PC 無法透過 TCP Port 80 連線到 www.cisco.com，必須修改哪一項設定才能恢復連線？",
+      "options": [
+        "A. Subnet Mask",
+        "B. DNS Servers",
+        "C. Default Gateway",
+        "D. DHCP Servers"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "To reach destinations outside the local subnet (such as the Internet), a host must be configured with the correct Default Gateway IP address.",
+      "explanation_zh": "要連線到跨網段的目的地（例如網際網路），主機必須設定正確的預設閘道（Default Gateway）。",
+      "keywords": [
+        "Default Gateway",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q1125",
+      "ref": "Q1125 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1125.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1126",
+      "ref": "Q1126",
+      "type": "single",
+      "category": "Switching",
+      "question_en": "How does frame switching function on a switch?",
+      "question_zh": "交換器的訊框交換（frame switching）是如何運作的？",
+      "options": [
+        "A. rewrites the source and destination MAC address",
+        "B. forwards frames to a neighbor port using CDP",
+        "C. forwards known destinations to the destination port",
+        "D. is disabled by default on all interfaces and VLANs"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "A Layer 2 switch looks up the destination MAC address in its MAC address table and forwards known unicast frames strictly out of the matching destination port.",
+      "explanation_zh": "Layer 2 交換器會查詢 MAC 位址表，若已知目的 MAC 所在埠，就會將訊框精準轉發至該目的連接埠。",
+      "keywords": [
+        "frame switching",
+        "MAC address table",
+        "known destination"
+      ]
+    },
+    {
+      "id": "ET-Q1127",
+      "ref": "Q1127 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1127.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1128",
+      "ref": "Q1128",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a characteristic of an SSID in wireless networks?",
+      "question_zh": "無線網路中 SSID 有什麼特性？",
+      "options": [
+        "A. uses policies to prevent unauthorized users",
+        "B. identifies an access point on a WLAN",
+        "C. prompts a user for a login ID",
+        "D. associates a name to a WLAN"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "An SSID (Service Set Identifier) associates a human-readable name with a wireless LAN (WLAN).",
+      "explanation_zh": "SSID（服務集識別碼）用來為無線區域網路（WLAN）指定一個易讀的名稱。",
+      "keywords": [
+        "SSID",
+        "WLAN"
+      ]
+    },
+    {
+      "id": "ET-Q1129",
+      "ref": "Q1129",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1129.png",
+      "question_en": "What is represented by the word \"port\" within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，\"port\" 代表什麼？",
+      "options": [
+        "A. value",
+        "B. array",
+        "C. key",
+        "D. object"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "In JSON key-value pairs (\"key\": \"value\"), the identifier to the left of the colon (\"port\") is a key.",
+      "explanation_zh": "在 JSON 鍵值對（\"key\": \"value\"）中，冒號左側的 \"port\" 代表鍵（key）。",
+      "keywords": [
+        "JSON",
+        "key"
+      ]
+    },
+    {
+      "id": "ET-Q1130",
+      "ref": "Q1130 (Drag & Drop)",
+      "type": "single",
+      "category": "Security / AAA",
+      "image": "images/q1130.png",
+      "question_en": "DRAG DROP - Drag and drop the statements about AAA services from the left to the corresponding AAA services on the right. Not all options are used.",
+      "question_zh": "拖曳題 - 將左側關於 AAA 服務的敘述配對到右側對應的 AAA 服務（並非所有選項都會用到）。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "AAA",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1131",
+      "ref": "Q1131",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1131.png",
+      "question_en": "Which interface condition is occurring in this output?",
+      "question_zh": "根據附圖的介面輸出，目前正在發生哪一種狀況？",
+      "options": [
+        "A. collisions",
+        "B. broadcast storm",
+        "C. duplex mismatch",
+        "D. queueing"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Late collisions and mismatches in duplex mode on an Ethernet interface indicate a duplex mismatch.",
+      "explanation_zh": "乙太網路介面上出現 late collisions 與雙工狀態不一致，通常代表發生了 duplex mismatch（雙工不匹配）。",
+      "keywords": [
+        "duplex mismatch",
+        "late collision",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q1132",
+      "ref": "Q1132 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1132.png",
+      "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
+      "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1133",
+      "ref": "Q1133",
+      "type": "single",
+      "category": "IP Services / DHCP",
+      "image": "images/q1133.png",
+      "question_en": "Refer to the exhibit. An engineer is configuring a new router on the network and applied this configuration. Which additional configuration allows the PC to obtain its IP address from a DHCP server?",
+      "question_zh": "參考附圖。工程師設定新路由器後，還必須加上哪一項設定才能讓 PC 從遠端 DHCP 伺服器取得 IP 位址？",
+      "options": [
+        "A. Configure the ip helper-address 172.16.2.2 command under interface Gi0/0.",
+        "B. Configure the ip dhcp relay information command under interface Gi0/1",
+        "C. Configure the ip address dhcp command under interface Gi0/0",
+        "D. Configure the ip dhcp smart-relay command globally on the router."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "To relay DHCP broadcasts from a client subnet to a DHCP server on another subnet, configure 'ip helper-address <DHCP-server-IP>' on the router interface facing the clients (Gi0/0).",
+      "explanation_zh": "若要將用戶端的 DHCP 廣播中繼轉送至跨網段的 DHCP 伺服器，必須在面向用戶端的路由器介面（Gi0/0）上設定 ip helper-address 172.16.2.2。",
+      "keywords": [
+        "DHCP relay",
+        "ip helper-address"
+      ]
+    },
+    {
+      "id": "ET-Q1134",
+      "ref": "Q1134 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / OSPF",
+      "image": "images/q1134.png",
+      "question_en": "SIMULATION - IP connectivity between the three routers is configured. OSPF adjacencies must be established.\n1. Configure R1 and R2 Router IDs using the interface IP addresses from the link shared between them.\n2. Configure R2 links facing R1 and R3 with max OSPF priority so R2 becomes the DR. Keep R1 and R3 defaults. Verify after clearing the OSPF process.\n3. Using a host wildcard mask (0.0.0.0), configure all three routers to advertise their respective Loopback1 networks.\n4. Configure the link between R1 and R3 to disable their ability to add other OSPF routers (passive-interface).",
+      "question_zh": "實作題 (LAB) - 三台路由器 OSPF 設定任務：\n1. 使用 R1 與 R2 之間共用鏈路的介面 IP 作為各自的 Router ID。\n2. 將 R2 面向 R1 與 R3 的介面 OSPF priority 設為最大值（255）以確保成為 DR，R1 與 R3 維持預設並清除重啟 OSPF 行程驗證。\n3. 使用主機萬用字元遮罩（0.0.0.0）宣告三台路由器的 Loopback1 網段。\n4. 在 R1 與 R3 之間的鏈路停用 OSPF 鄰居建立能力（passive-interface）。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1134 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1134 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "OSPF",
+        "DR election",
+        "Router ID",
+        "passive-interface"
+      ]
+    },
+    {
+      "id": "ET-Q1135",
+      "ref": "Q1135 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1135.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1136",
+      "ref": "Q1136",
+      "type": "single",
+      "category": "Switching / STP",
+      "image": "images/q1136.png",
+      "question_en": "Refer to the exhibit. Which switch becomes the root bridge?",
+      "question_zh": "參考附圖，哪一台交換器會被選為 Root Bridge？",
+      "options": [
+        "A. SW4 - Bridge Priority - 8192 - mac-address 05:4a:f7:06:33:22",
+        "B. SW2 - Bridge Priority - 8192 - mac-address 05:52:bd:0c:be:69",
+        "C. SW3 - Bridge Priority - 61440 - mac-address 06:15:2e:7f:20:58",
+        "D. SW4 - Bridge Priority - 61440 - mac-address 0a:e5:03:a6:6e:37"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Lowest Bridge Priority (8192) beats 61440. Comparing MAC addresses between A and B: 05:4a:... < 05:52:..., so A wins.",
+      "explanation_zh": "Priority 8192 優於 61440；比較 A 與 B 的 MAC 位址，05:4a:... < 05:52:...，故 A 當選 Root Bridge。",
+      "keywords": [
+        "STP",
+        "root bridge",
+        "priority",
+        "MAC address"
+      ]
+    },
+    {
+      "id": "ET-Q1137",
+      "ref": "Q1137 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1137.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1138",
+      "ref": "Q1138",
+      "type": "single",
+      "category": "Wireless / Security",
+      "question_en": "What is a characteristic of encryption in wireless networks?",
+      "question_zh": "無線網路中加密（encryption）有什麼特性？",
+      "options": [
+        "A. provides increased protection against spyware",
+        "B. uses policies to prevent unauthorized users",
+        "C. converts electrical current to radio waves",
+        "D. prevents the interception of data as it transits a network"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Wireless encryption protects confidentiality by preventing unauthorized eavesdroppers from reading data in transit.",
+      "explanation_zh": "無線加密能防止資料在傳輸過程中被未經授權者攔截竊聽。",
+      "keywords": [
+        "wireless encryption",
+        "interception"
+      ]
+    },
+    {
+      "id": "ET-Q1139",
+      "ref": "Q1139",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q1139.png",
+      "question_en": "Which interface is used to send traffic to the destination network?",
+      "question_zh": "參考附圖，路由器會使用哪一個介面將流量送到目的地網段？",
+      "options": [
+        "A. G0/9",
+        "B. G0/12",
+        "C. G0/19",
+        "D. G0/1"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Applying longest prefix match against the exhibit routing table selects interface G0/12.",
+      "explanation_zh": "依最長前綴匹配原則比對附圖路由表，應選擇介面 G0/12。",
+      "keywords": [
+        "longest prefix match",
+        "routing table"
+      ]
+    },
+    {
+      "id": "ET-Q1140",
+      "ref": "Q1140",
+      "type": "single",
+      "category": "Security / VPN",
+      "question_en": "Which IPsec encryption mode is appropriate when the destination of a packet differs from the security termination point?",
+      "question_zh": "當封包的最終目的地與安全終結點（VPN 閘道器）不同時，應使用哪一種 IPsec 加密模式？",
+      "options": [
+        "A. transport",
+        "B. main",
+        "C. aggressive",
+        "D. tunnel"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "IPsec Tunnel mode encapsulates the entire original IP packet inside a new IP header, making it suitable for site-to-site VPNs where the endpoints differ from the security gateways.",
+      "explanation_zh": "IPsec Tunnel 模式會將整個原始 IP 封包重新封裝在新標頭內，適用於終端主機與 VPN 安全終結點不同的站點對站點（site-to-site）環境。",
+      "keywords": [
+        "IPsec",
+        "tunnel mode",
+        "transport mode"
+      ]
+    },
+    {
+      "id": "ET-Q1141",
+      "ref": "Q1141",
+      "type": "multi",
+      "category": "Security / DAI & DHCP Snooping",
+      "question_en": "A network administrator is evaluating network security in the aftermath of an attempted ARP spoofing attack. If Port-channel1 is the uplink interface of the access-layer switch toward the distribution-layer switch, which two configurations must the administrator configure on the access-layer switch to provide adequate protection? (Choose two.)",
+      "question_zh": "在發生 ARP 欺騙攻擊後，若 Port-channel1 是存取層交換器連往匯聚層的上行介面，管理員應在存取層交換器上設定哪兩項？（選兩項）",
+      "options": [
+        "A. ip dhcp snooping vlan 1-4094 / int Po1: switchport protected, port-security max 1",
+        "B. ip dhcp snooping vlan 1-4094 / ip dhcp snooping / int Po1: ip dhcp snooping trust",
+        "C. ip dhcp snooping / int Po1: port-security max 1, port-security",
+        "D. ip arp inspection trust / int Po1: port-security max 4094, ip verify source mac-check",
+        "E. ip arp inspection vlan 1-4094 / int Po1: ip arp inspection trust"
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation_en": "Note: ExamTopics lists DE, while the community vote is 100% BE. Dynamic ARP Inspection (DAI, option E) mitigates ARP spoofing and relies on the DHCP snooping binding table (option B). Both must trust the uplink Port-channel1.",
+      "explanation_zh": "註：題庫官方誤標為 DE，社群投票 100% 支持 BE。動態 ARP 檢查（DAI，選項 E）用來防禦 ARP 欺騙，且依賴 DHCP Snooping 綁定表（選項 B）；兩者皆需將上行埠 Port-channel1 設為 trust。",
+      "keywords": [
+        "DAI",
+        "ARP spoofing",
+        "DHCP snooping",
+        "trust"
+      ]
+    },
+    {
+      "id": "ET-Q1142",
+      "ref": "Q1142",
+      "type": "single",
+      "category": "Virtualization",
+      "question_en": "Which type of hypervisor operates without an underlying OS to host virtual machines?",
+      "question_zh": "哪一種類型的 Hypervisor 不需要底層作業系統即可直接運行虛擬機？",
+      "options": [
+        "A. Type 1",
+        "B. Type 2",
+        "C. Type 3",
+        "D. Type 12"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "A Type 1 (bare-metal) hypervisor runs directly on physical server hardware without an underlying host operating system (e.g., VMware ESXi, Hyper-V).",
+      "explanation_zh": "Type 1（裸機型，bare-metal）Hypervisor 直接安裝在實體硬體上，不需依賴底層作業系統（如 VMware ESXi）。",
+      "keywords": [
+        "Type 1 hypervisor",
+        "bare-metal"
+      ]
+    },
+    {
+      "id": "ET-Q1143",
+      "ref": "Q1143",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a characteristic of an SSID in wireless networks?",
+      "question_zh": "無線網路中 SSID 有什麼特性？",
+      "options": [
+        "A. converts electrical current to radio waves",
+        "B. associates a name to a WLAN",
+        "C. uses a 4-way handshake for authentication",
+        "D. provides increased protection against spyware"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "An SSID identifies and associates a name with a WLAN.",
+      "explanation_zh": "SSID 用來為 WLAN 關聯並識別一個無線網路名稱。",
+      "keywords": [
+        "SSID",
+        "WLAN"
+      ]
+    },
+    {
+      "id": "ET-Q1144",
+      "ref": "Q1144 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1144.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1145",
+      "ref": "Q1145",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q1145.png",
+      "question_en": "Which interface is used to send traffic to the destination network?",
+      "question_zh": "參考附圖，路由器會使用哪一個介面將流量送到目的地網段？",
+      "options": [
+        "A. G0/10",
+        "B. G0/24",
+        "C. G0/5",
+        "D. G0/1"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Applying longest prefix match against the exhibit routing table selects interface G0/24.",
+      "explanation_zh": "依最長前綴匹配原則比對附圖路由表，應選擇介面 G0/24。",
+      "keywords": [
+        "longest prefix match",
+        "routing table"
+      ]
+    },
+    {
+      "id": "ET-Q1146",
+      "ref": "Q1146",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特性？",
+      "options": [
+        "A. enables secure connectivity over the internet",
+        "B. complies with PCI regulations",
+        "C. provides an added level of protection against internet threats",
+        "D. is used on internal hosts that stream data solely to external resources"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Because private IPv4 addresses are not directly routable from the public Internet, they provide an added layer of isolation/protection against direct external attacks.",
+      "explanation_zh": "由於私有 IPv4 位址無法直接從網際網路路由到達，因此能多一層隔離，降低直接遭受外部攻擊的風險。",
+      "keywords": [
+        "private IPv4",
+        "protection",
+        "RFC 1918"
+      ]
+    },
+    {
+      "id": "ET-Q1147",
+      "ref": "Q1147 (Drag & Drop)",
+      "type": "single",
+      "category": "QoS",
+      "image": "images/q1147.png",
+      "question_en": "DRAG DROP - Drag and drop the traffic types from the left onto the QoS delivery mechanisms on the right.",
+      "question_zh": "拖曳題 - 將左側流量類型配對到右側對應的 QoS 傳送機制。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "QoS",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1148",
+      "ref": "Q1148",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特性？",
+      "options": [
+        "A. is used when the ISP requires the new subnet to be advertised to the internet for web services",
+        "B. provides unlimited address ranges",
+        "C. is used when the network has multiple endpoint listeners",
+        "D. is used on hosts that communicate only with other internal hosts"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Private IPv4 addresses are used on internal hosts that communicate only within the local private network (or via NAT to reach external resources).",
+      "explanation_zh": "私有 IPv4 位址主要用於僅與其他內部主機通訊的內部設備。",
+      "keywords": [
+        "private IPv4",
+        "internal hosts"
+      ]
+    },
+    {
+      "id": "ET-Q1149",
+      "ref": "Q1149",
+      "type": "single",
+      "category": "Switching / VLAN & Trunk",
+      "image": "images/q1149.png",
+      "question_en": "Refer to the exhibit. The engineer configured the VLANs on the new AccSw2 switch. A router-on-a-stick is connected to both switches. How must the ports be configured on AccSw2 to establish full connectivity between the two switches and for Server1?",
+      "question_zh": "參考附圖。工程師在新交換器 AccSw2 上設定 VLAN，兩台交換器皆連接至 Router-on-a-Stick。AccSw2 上的連接埠應如何設定才能讓兩台交換器與 Server1 完整連通？",
+      "options": [
+        "A. int Gi1/1: switchport access vlan 11 / int Gi1/24: mode trunk, allowed vlan 10,11",
+        "B. int Gi1/3: mode access, access vlan 10 / int Gi1/24: mode trunk, allowed vlan 2,10",
+        "C. int Gi1/3: mode access, access vlan 10 / int Gi1/24: mode trunk",
+        "D. int Gi1/1: mode access, access vlan 11 / int Gi1/24: mode trunk"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Server1 is connected to Gi1/3 in VLAN 10 (mode access, access vlan 10), and the uplink Gi1/24 must be configured as a trunk allowing the required VLANs.",
+      "explanation_zh": "Server1 連接於 Gi1/3 且屬於 VLAN 10（設定為 access vlan 10），上行埠 Gi1/24 則須設為 trunk 模式。",
+      "keywords": [
+        "VLAN",
+        "access port",
+        "trunk",
+        "router-on-a-stick"
+      ]
+    },
+    {
+      "id": "ET-Q1150",
+      "ref": "Q1150",
+      "type": "single",
+      "category": "Switching",
+      "question_en": "How does frame switching function on a switch?",
+      "question_zh": "交換器的訊框交換（frame switching）是如何運作的？",
+      "options": [
+        "A. floods unknown destinations to all ports except the receiving port",
+        "B. modifies frames that contain a known source VLAN",
+        "C. rewrites the source and destination MAC address",
+        "D. buffers and forwards frames with less than 5 CRCs"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "When a Layer 2 switch receives a frame with an unknown unicast destination MAC address, it floods the frame out of all ports in the same VLAN except the port on which it was received.",
+      "explanation_zh": "當交換器收到目的 MAC 位址不在位址表中的未知單播訊框時，會將該訊框泛洪（flood）到同一 VLAN 中除了接收埠以外的所有連接埠。",
+      "keywords": [
+        "unknown unicast",
+        "flooding",
+        "frame switching"
+      ]
+    },
+    {
+      "id": "ET-Q1151",
+      "ref": "Q1151",
+      "type": "single",
+      "category": "IP Services / DHCP",
+      "image": "images/q1151.png",
+      "question_en": "Refer to the exhibit. Which address will the client contact to renew their IP address when the current lease expires?",
+      "question_zh": "參考附圖。當目前租約到期時，用戶端會聯繫哪一個 IP 位址來續約（renew）它的 IP？",
+      "options": [
+        "A. 192.168.25.103",
+        "B. 192.168.25.1",
+        "C. 192.168.25.100",
+        "D. 192.168.25.254"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "When renewing a DHCP lease (at T1 = 50% of lease time), the client sends a unicast DHCPREQUEST directly to the DHCP server IP address (192.168.25.100) shown in the exhibit.",
+      "explanation_zh": "當 DHCP 用戶端進行租約續約（T1 = 租期 50%）時，會直接以單播（unicast）方式向 DHCP 伺服器位址（192.168.25.100）發送 DHCPREQUEST。",
+      "keywords": [
+        "DHCP",
+        "lease renewal",
+        "unicast"
+      ]
+    },
+    {
+      "id": "ET-Q1152",
+      "ref": "Q1152",
+      "type": "single",
+      "category": "Switching / STP",
+      "image": "images/q1152.png",
+      "question_en": "Refer to the exhibit. Which switch becomes the root bridge?",
+      "question_zh": "參考附圖，哪一台交換器會被選為 Root Bridge？",
+      "options": [
+        "A. SW4 - Bridge Priority - 8192 - mac-address 05:0f:e8:ed:b2:98",
+        "B. SW2 - Bridge Priority - 8192 - mac-address 00:ac:f0:9b:dc:72",
+        "C. SW3 - Bridge Priority - 16384 - mac-address 0e:6c:e4:b1:8a:57",
+        "D. SW4 - Bridge Priority - 16384 - mac-address 0a:45:22:26:29:77"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Lowest Bridge Priority (8192) beats 16384. Between SW4 (A) and SW2 (B), SW2 has the lower MAC address (00:ac:... < 05:0f:...).",
+      "explanation_zh": "Priority 8192 優於 16384；在 SW4（A）與 SW2（B）之間，SW2 的 MAC 位址較小（00:ac:... < 05:0f:...），故當選 Root Bridge。",
+      "keywords": [
+        "STP",
+        "root bridge",
+        "priority",
+        "MAC address"
+      ]
+    },
+    {
+      "id": "ET-Q1153",
+      "ref": "Q1153 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1153.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1154",
+      "ref": "Q1154",
+      "type": "single",
+      "category": "Wireless / WLC",
+      "question_en": "How is a configuration change made to a wireless AP in lightweight mode?",
+      "question_zh": "在輕量級模式（lightweight mode）下，要如何變更無線 AP 的設定？",
+      "options": [
+        "A. SSH connection to the management IP of the AP",
+        "B. CAPWAP/LWAPP connection via the parent WLC",
+        "C. EoIP connection via the parent WLC",
+        "D. HTTPS connection directly to the out-of-band address of the AP"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Lightweight APs (LAPs) are centrally managed and configured by the Wireless LAN Controller (WLC) over a CAPWAP (or legacy LWAPP) tunnel.",
+      "explanation_zh": "輕量級 AP（LAP）由上層 WLC 透過 CAPWAP（或舊版 LWAPP）通道進行集中管理與設定派送。",
+      "keywords": [
+        "lightweight AP",
+        "CAPWAP",
+        "WLC"
+      ]
+    },
+    {
+      "id": "ET-Q1155",
+      "ref": "Q1155 (Drag & Drop)",
+      "type": "single",
+      "category": "Automation / REST API",
+      "image": "images/q1155.png",
+      "question_en": "DRAG DROP - Drag and drop the HTTP verbs from the left onto the API operations on the right.",
+      "question_zh": "拖曳題 - 將左側的 HTTP 動詞（verbs）配對到右側對應的 API 操作。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "HTTP verbs",
+        "REST API",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1156",
+      "ref": "Q1156",
+      "type": "single",
+      "category": "Automation / SDN",
+      "question_en": "Which plane is centralized in software-defined networking?",
+      "question_zh": "在軟體定義網路（SDN）中，哪一個平面是被集中管理的？",
+      "options": [
+        "A. application",
+        "B. services",
+        "C. data",
+        "D. control"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "SDN decouples and centralizes the control plane into a software controller while leaving the data plane distributed on hardware devices.",
+      "explanation_zh": "SDN 的核心概念是將控制平面（control plane）從硬體設備分離出來並集中至控制器管理，資料平面（data plane）則保留在設備上。",
+      "keywords": [
+        "SDN",
+        "control plane",
+        "centralized"
+      ]
+    },
+    {
+      "id": "ET-Q1157",
+      "ref": "Q1157",
+      "type": "single",
+      "category": "Wireless / WLC",
+      "question_en": "What is a service that is provided by a wireless controller?",
+      "question_zh": "下列哪一項是無線控制器（WLC）提供的服務？",
+      "options": [
+        "A. It mitigates threats from the internet.",
+        "B. It manages interference in a dense network.",
+        "C. It provides Layer 3 routing between wired and wireless devices.",
+        "D. It issues IP addresses to wired devices."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "A WLC uses Radio Resource Management (RRM) to dynamically adjust channels and transmit power to manage RF interference in dense wireless deployments.",
+      "explanation_zh": "WLC 具備無線資源管理（RRM）功能，能在高密度無線環境中自動調整頻道與發射功率以管理干擾。",
+      "keywords": [
+        "WLC",
+        "RRM",
+        "interference"
+      ]
+    },
+    {
+      "id": "ET-Q1158",
+      "ref": "Q1158",
+      "type": "single",
+      "category": "Wireless / WLC",
+      "question_en": "When more than one AP-Manager interface is provisioned on a wireless LAN controller, how is the request handled by the AP?",
+      "question_zh": "當 WLC 上設定了超過一個 AP-Manager 介面時，AP 的加入請求會如何處理？",
+      "options": [
+        "A. The discovery response from the AP to the AP-Manager interface disables the WLAN port.",
+        "B. The AP join request fails and must be configured statically on the AP-Manager interface.",
+        "C. The AP-Manager with the fewest number of APs is used by the AP to join.",
+        "D. The first AP-Manager interface to respond is chosen by the AP."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "When multiple AP-Manager interfaces exist on a WLC, the controller load-balances new APs by assigning them to the AP-Manager interface currently supporting the fewest APs.",
+      "explanation_zh": "當 WLC 有多個 AP-Manager 介面時，會自動將新加入的 AP 分配給目前承載數量最少的那一個 AP-Manager 介面以達負載平衡。",
+      "keywords": [
+        "WLC",
+        "AP-Manager",
+        "load balancing"
+      ]
+    },
+    {
+      "id": "ET-Q1159",
+      "ref": "Q1159",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1159.png",
+      "question_en": "What is represented in line 2 within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，第 2 行代表什麼？",
+      "options": [
+        "A. object",
+        "B. value",
+        "C. key",
+        "D. array"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "In JSON, a structure enclosed in curly braces { } represents an object.",
+      "explanation_zh": "在 JSON 中以大括號 { } 包住的區塊代表物件（object）。",
+      "keywords": [
+        "JSON",
+        "object"
+      ]
+    },
+    {
+      "id": "ET-Q1160",
+      "ref": "Q1160",
+      "type": "single",
+      "category": "Switching",
+      "question_en": "How does MAC learning function on a switch?",
+      "question_zh": "交換器的 MAC 位址學習（MAC learning）是如何運作的？",
+      "options": [
+        "A. protects against denial of service attacks",
+        "B. sends frames with unknown destinations to a multicast group",
+        "C. adds unknown source MAC addresses to the address table",
+        "D. sends a retransmission request when a new frame is received"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Switches inspect the source MAC address of every incoming frame and record unknown source MACs alongside the ingress interface in the MAC address table.",
+      "explanation_zh": "交換器會檢查收到的訊框之來源 MAC 位址，若尚未存在於位址表中，就將該 MAC 與進入埠新增進去。",
+      "keywords": [
+        "MAC learning",
+        "source MAC",
+        "address table"
+      ]
+    },
+    {
+      "id": "ET-Q1161",
+      "ref": "Q1161",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1161.png",
+      "question_en": "What is represented by the word \"ge3/36\" within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，\"ge3/36\" 代表什麼？",
+      "options": [
+        "A. value",
+        "B. array",
+        "C. object",
+        "D. key"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "In JSON key-value pairs, the item to the right of the colon (\"ge3/36\") is a value.",
+      "explanation_zh": "在 JSON 鍵值對中，位於冒號右側的 \"ge3/36\" 代表值（value）。",
+      "keywords": [
+        "JSON",
+        "value"
+      ]
+    },
+    {
+      "id": "ET-Q1162",
+      "ref": "Q1162",
+      "type": "single",
+      "category": "IP Services / SNMP",
+      "question_en": "Which SNMP message type is reliable and precedes an acknowledgment response from the SNMP manager?",
+      "question_zh": "哪一種 SNMP 訊息類型具有可靠性，且會期待來自 SNMP Manager 的確認（ACK）回應？",
+      "options": [
+        "A. Get",
+        "B. Inform",
+        "C. Traps",
+        "D. Set"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Unlike SNMP Traps (unreliable, no ACK), SNMP Inform messages require an acknowledgment response from the SNMP manager/NMS.",
+      "explanation_zh": "與不可靠且不需確認的 Trap 不同，SNMP Inform 訊息會要求 SNMP Manager（NMS）回傳確認（ACK），屬於可靠通知。",
+      "keywords": [
+        "SNMP",
+        "Inform",
+        "Trap",
+        "reliable"
+      ]
+    },
+    {
+      "id": "ET-Q1163",
+      "ref": "Q1163",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特性？",
+      "options": [
+        "A. provides unlimited address ranges",
+        "B. is used when the network has multiple endpoint listeners",
+        "C. reduces network complexity",
+        "D. alleviates the shortage of IPv4 addresses"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Private IPv4 addresses (RFC 1918) alleviate the global shortage of public IPv4 addresses by allowing reuse across organizations.",
+      "explanation_zh": "私有 IPv4 位址（RFC 1918）允許各組織在內部重複使用，從而緩解公有 IPv4 位址不足的問題。",
+      "keywords": [
+        "private IPv4",
+        "shortage",
+        "RFC 1918"
+      ]
+    },
+    {
+      "id": "ET-Q1164",
+      "ref": "Q1164",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1164.png",
+      "question_en": "Which interface condition is occurring in this output?",
+      "question_zh": "根據附圖的介面輸出，目前正在發生哪一種狀況？",
+      "options": [
+        "A. collisions",
+        "B. bad NIC",
+        "C. duplex mismatch",
+        "D. broadcast storm"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "An abnormally high volume of broadcast packets dominating the interface input rate indicates a broadcast storm.",
+      "explanation_zh": "當介面輸入封包中有異常大量的廣播（broadcast）封包佔滿頻寬時，代表發生了廣播風暴（broadcast storm）。",
+      "keywords": [
+        "broadcast storm",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q1165",
+      "ref": "Q1165 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1165.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1166",
+      "ref": "Q1166",
+      "type": "single",
+      "category": "Switching",
+      "question_en": "How does frame switching function on a switch?",
+      "question_zh": "交換器的訊框交換（frame switching）是如何運作的？",
+      "options": [
+        "A. floods unknown destinations to all ports except the receiving port",
+        "B. buffers and forwards frames with less than 5 CRCs",
+        "C. forwards frames to a neighbor port using CDP",
+        "D. sends frames with unknown destinations to a multicast group"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Switches flood frames with unknown unicast destination MAC addresses out all ports in the same VLAN except the receiving port.",
+      "explanation_zh": "交換器會將未知單播目的地的訊框泛洪（flood）到同一 VLAN 內除了接收埠之外的所有連接埠。",
+      "keywords": [
+        "unknown unicast",
+        "flooding",
+        "frame switching"
+      ]
+    },
+    {
+      "id": "ET-Q1167",
+      "ref": "Q1167",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q1167.png",
+      "question_en": "Which interface is used to send traffic to the destination network?",
+      "question_zh": "參考附圖，路由器會使用哪一個介面將流量送到目的地網段？",
+      "options": [
+        "A. F0/9",
+        "B. F0/16",
+        "C. F0/7",
+        "D. F0/24"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Applying longest prefix match against the exhibit routing table selects interface F0/9.",
+      "explanation_zh": "依最長前綴匹配原則比對附圖路由表，應選擇介面 F0/9。",
+      "keywords": [
+        "longest prefix match",
+        "routing table"
+      ]
+    },
+    {
+      "id": "ET-Q1168",
+      "ref": "Q1168",
+      "type": "single",
+      "category": "Wireless / Security",
+      "question_en": "What is a characteristic of encryption in wireless networks?",
+      "question_zh": "無線網路中的加密（encryption）有什麼特性？",
+      "options": [
+        "A. intercepts data threats before they attack a network",
+        "B. uses policies to prevent unauthorized users",
+        "C. must include a combination of letters and numbers",
+        "D. encodes and decodes data for authorized users"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Encryption encodes data at the sender and decodes it only for authorized receivers possessing the correct key.",
+      "explanation_zh": "加密會在傳送端將資料編碼，並僅讓擁有正確金鑰的授權接收端進行解碼。",
+      "keywords": [
+        "wireless encryption",
+        "encodes and decodes"
+      ]
+    },
+    {
+      "id": "ET-Q1169",
+      "ref": "Q1169",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1169.png",
+      "question_en": "What is represented by the word \"firewall\" within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，\"firewall\" 代表什麼？",
+      "options": [
+        "A. value",
+        "B. key",
+        "C. object",
+        "D. array"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "The identifier to the left of the colon (\"firewall\": ...) is a JSON key.",
+      "explanation_zh": "位於冒號左側的 \"firewall\" 代表鍵（key）。",
+      "keywords": [
+        "JSON",
+        "key"
+      ]
+    },
+    {
+      "id": "ET-Q1170",
+      "ref": "Q1170 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1170.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1171",
+      "ref": "Q1171 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1171.png",
+      "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
+      "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1172",
+      "ref": "Q1172",
+      "type": "single",
+      "category": "Switching / STP",
+      "image": "images/q1172.png",
+      "question_en": "Refer to the exhibit. Which switch becomes the root bridge?",
+      "question_zh": "參考附圖，哪一台交換器會被選為 Root Bridge？",
+      "options": [
+        "A. SW 3 - Bridge Priority - 45056 - mac-address 02:f8:c4:07:b7:69",
+        "B. SW 2 - Bridge Priority - 49152 - mac-address 0d:d6:43:23:ac:87",
+        "C. SW 4 - Bridge Priority - 49152 - mac-address 03:be:04:5e:64:58",
+        "D. SW 1 - Bridge Priority - 45056 - mac-address 09:e6:35:f4:38:29"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Priority 45056 beats 49152. Between SW3 (A) and SW1 (D), SW3 has the lower MAC address (02:f8:... < 09:e6:...).",
+      "explanation_zh": "Priority 45056 優於 49152；在 SW3（A）與 SW1（D）之間，SW3 的 MAC 位址較小（02:f8:... < 09:e6:...），故當選 Root Bridge。",
+      "keywords": [
+        "STP",
+        "root bridge",
+        "priority",
+        "MAC address"
+      ]
+    },
+    {
+      "id": "ET-Q1173",
+      "ref": "Q1173",
+      "type": "single",
+      "category": "Automation",
+      "question_en": "What is a reason why a company would choose to use network automation in an enterprise?",
+      "question_zh": "企業選擇導入網路自動化的原因之一是什麼？",
+      "options": [
+        "A. Provide data services faster.",
+        "B. Enable network segmentation.",
+        "C. Mitigate spanning-tree loop avoidance.",
+        "D. Implement granular QoS."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Network automation speeds up provisioning and configuration deployment, allowing IT teams to deliver data services faster with fewer manual errors.",
+      "explanation_zh": "網路自動化能加速設備佈建與設定部署，減少人為錯誤並更快提供資料服務。",
+      "keywords": [
+        "network automation",
+        "faster services"
+      ]
+    },
+    {
+      "id": "ET-Q1174",
+      "ref": "Q1174",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q1174.png",
+      "question_en": "Refer to the exhibit. A packet sourced from 172.16.32.254 is destined for 172.16.32.8. What is the subnet mask of the preferred destination route?",
+      "question_zh": "參考附圖。來源 172.16.32.254、目的 172.16.32.8 的封包，會優先匹配哪一個子網路遮罩的路由？",
+      "options": [
+        "A. 255.255.224.0",
+        "B. 255.255.255.0",
+        "C. 255.255.255.192",
+        "D. 255.255.255.252"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Using longest prefix match, the /26 route (255.255.255.192) is the most specific matching route for 172.16.32.8.",
+      "explanation_zh": "依最長前綴匹配原則，/26（遮罩 255.255.255.192）是涵蓋 172.16.32.8 且最精確的路由。",
+      "keywords": [
+        "longest prefix match",
+        "subnet mask",
+        "255.255.255.192"
+      ]
+    },
+    {
+      "id": "ET-Q1175",
+      "ref": "Q1175 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / VLAN & CDP",
+      "image": "images/q1175.png",
+      "question_en": "SIMULATION - Connectivity from PC1, PC3, and the Server must be established to the switches (one VLAN per port).\n1. Configure the VLAN connecting to PC3 with the name 'SALES'.\n2. Configure the switch port connecting to Server1.\n3. Configure the switch port connecting to PC3.\n4. Ensure R1 discovers SW-1 via CDP and all other devices cannot discover SW-1.",
+      "question_zh": "實作題 (LAB) - SW-1 / PC1 / PC3 / Server1 設定任務：\n1. 將連接 PC3 的 VLAN 命名為「SALES」。\n2. 設定連接 Server1 的交換器埠。\n3. 設定連接 PC3 的交換器埠。\n4. 確保僅 R1 能透過 CDP 探索到 SW-1，其他設備皆無法透過 CDP 探索到 SW-1。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1175 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1175 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "VLAN SALES",
+        "CDP"
+      ]
+    },
+    {
+      "id": "ET-Q1176",
+      "ref": "Q1176",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1176.png",
+      "question_en": "Refer to the exhibit. The IPv6 address for the LAN segment on router R1 must be configured using the EUI-64 format. When configured which IPv6 address is produced by the router?",
+      "question_zh": "參考附圖。R1 的 LAN 網段使用 EUI-64 格式設定 IPv6 位址時，會產生哪一個位址？",
+      "options": [
+        "A. 2001:db8:1006:1968:4564:877F:FE99:1",
+        "B. 2001:db8:1006:1968:1119:BEFF:FE67:1",
+        "C. 2001:db8:1006:1968:1130:ABFF:FECC:1",
+        "D. 2001:db8:1006:1968:12D8:BAFE:FF01:1"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Modified EUI-64 splits the 48-bit MAC address in half, inserts FF:FE in the middle (BEFF:FE67), and inverts the 7th bit (U/L bit) of the first byte.",
+      "explanation_zh": "Modified EUI-64 規則：將 48-bit MAC 位址從中間切開並插入 FF:FE（BEFF:FE67），再反轉第一個位元組的第 7 個 bit（U/L bit）。",
+      "keywords": [
+        "IPv6",
+        "EUI-64",
+        "FF:FE"
+      ]
+    },
+    {
+      "id": "ET-Q1177",
+      "ref": "Q1177",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1177.png",
+      "question_en": "Refer to the exhibit. Users at a branch office are experiencing application performance issues, poor VoIP audio quality, and slow downloads. What is the cause of the issues?",
+      "question_zh": "參考附圖。分公司使用者遇到應用程式效能低落、VoIP 音質差與下載緩慢等問題，原因為何？",
+      "options": [
+        "A. QoS queuing",
+        "B. interface configuration",
+        "C. broadcast storm",
+        "D. overutilization"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Mismatched or incorrect interface configuration (such as duplex/speed mismatch) causes collisions, errors, poor VoIP quality, and slow downloads.",
+      "explanation_zh": "錯誤的介面設定（例如雙工模式或速率不匹配）會導致碰撞、封包錯誤、VoIP 音質不佳與下載速度變慢。",
+      "keywords": [
+        "interface configuration",
+        "duplex mismatch",
+        "VoIP"
+      ]
+    },
+    {
+      "id": "ET-Q1178",
+      "ref": "Q1178 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / Static Routing",
+      "image": "images/q1178.png",
+      "question_en": "SIMULATION - All physical cabling is in place. Routers R3 and R4 are fully configured and inaccessible. Configure static routes:\n1. Configure a route on R1 so R1 prefers R2 when traffic is destined to the server only.\n2. Configure a default route on R2 to the ISP.\n3. Configure a route on R1 to use R2 for the R4 LAN if the link between R3 and R4 fails (floating static route).\n4. Configure a route on R1 to prefer R3 when traffic is destined to the R4 LAN at 10.0.41.0/24.",
+      "question_zh": "實作題 (LAB) - 靜態與浮動靜態路由設定：\n1. 在 R1 設定路由，讓前往 Server 的流量優先走 R2。\n2. 在 R2 設定指向 ISP 的預設路由。\n3. 在 R1 設定浮動靜態路由，當 R3 與 R4 斷線時改走 R2 到 R4 LAN。\n4. 在 R1 設定路由，讓前往 R4 LAN（10.0.41.0/24）的流量優先走 R3。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1178 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1178 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "static route",
+        "floating static route",
+        "default route"
+      ]
+    },
+    {
+      "id": "ET-Q1179",
+      "ref": "Q1179",
+      "type": "single",
+      "category": "Wireless / WLC",
+      "question_en": "An engineer needs to configure an access point to forward all client traffic through a wireless controller. Which mode must be enabled to accomplish this task?",
+      "question_zh": "工程師需要設定 AP 將所有用戶端流量都轉發給 WLC 處理，必須啟用哪一種 AP 模式？",
+      "options": [
+        "A. local",
+        "B. monitor",
+        "C. autonomous",
+        "D. rogue detector"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "In Local mode (the default lightweight AP mode), all wireless client traffic is tunneled via CAPWAP back to the WLC for centralized switching.",
+      "explanation_zh": "在 Local 模式（輕量級 AP 的預設模式）下，所有無線用戶端流量都會透過 CAPWAP 通道送回 WLC 集中處理與轉發。",
+      "keywords": [
+        "WLC",
+        "local mode",
+        "CAPWAP"
+      ]
+    },
+    {
+      "id": "ET-Q1180",
+      "ref": "Q1180",
+      "type": "single",
+      "category": "Switching",
+      "question_en": "An Ethernet frame arrived at switch interface G0/1, but the destination MAC address is missing from the MAC address table. How does the switch process the frame?",
+      "question_zh": "一個乙太網路訊框抵達交換器 G0/1，但目的 MAC 位址不在 MAC 位址表中。交換器會如何處理？",
+      "options": [
+        "A. It sends an ARP request to attempt to locate the destination",
+        "B. It updates the destination to FFFF.FFFF.FFFF.",
+        "C. It drops the frame and notifies the sending host.",
+        "D. It floods the frame out of the remaining switch interfaces."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Unknown unicast frames are flooded out of all other interfaces in the same VLAN except the receiving interface (G0/1).",
+      "explanation_zh": "對於未知單播（unknown unicast）訊框，交換器會將它泛洪（flood）到同一 VLAN 中除了接收埠（G0/1）以外的所有介面。",
+      "keywords": [
+        "unknown unicast",
+        "floods",
+        "MAC address table"
+      ]
+    },
+    {
+      "id": "ET-Q1181",
+      "ref": "Q1181",
+      "type": "single",
+      "category": "IPv6",
+      "question_en": "In which circumstance would a network architect decide to implement a global unicast subnet instead of a unique local unicast subnet?",
+      "question_zh": "在什麼情況下，網路架構師會選擇部署 IPv6 Global Unicast 網段，而不是 Unique Local 網段？",
+      "options": [
+        "A. when the subnet must be available only within an organization",
+        "B. when the subnet does not need to be routable",
+        "C. when the addresses on the subnet must be equivalent to private IPv4 addresses",
+        "D. when the subnet must be routable over the internet"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "IPv6 Global Unicast Addresses (GUAs, 2000::/3) are globally unique and routable on the public Internet, whereas Unique Local Addresses (ULAs, FC00::/7) are for internal use only.",
+      "explanation_zh": "IPv6 全球單播位址（GUA，2000::/3）是全球唯一且可在網際網路上路由的；唯一區域位址（ULA，FC00::/7）則僅限內部使用（類似私有 IPv4）。",
+      "keywords": [
+        "IPv6",
+        "Global Unicast",
+        "Unique Local",
+        "routable"
+      ]
+    },
+    {
+      "id": "ET-Q1182",
+      "ref": "Q1182 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / IPv4 & IPv6 Subnetting",
+      "image": "images/q1182.png",
+      "question_en": "SIMULATION - A company plans to deploy 16 new sites using IPv4 and IPv6:\n1. Subnet 172.16.0.0/16 for 16 subnets (maximize hosts → /20). Using the second subnet (172.16.16.0/20):\n   - Assign first usable IP to e0/0 on Sw101 (172.16.16.1/20)\n   - Assign last usable IP to e0/0 on Sw102 (172.16.31.254/20)\n2. Subnet 2001:DB8::/50 for 16 subnets (maximize hosts → /54). Using the second subnet, assign an IPv6 GUA with a unique 64-bit interface ID to e0/0 on Sw101 and Sw102.",
+      "question_zh": "實作題 (LAB) - 16 個新站點的 IPv4 / IPv6 子網路切分：\n1. 將 172.16.0.0/16 切成 16 個子網路（/20），使用第 2 個子網路（172.16.16.0/20）：Sw101 e0/0 設第一個可用 IP（.16.1），Sw102 e0/0 設最後一個可用 IP（.31.254）。\n2. 將 2001:DB8::/50 切成 16 個子網路（/54），使用第 2 個子網路設定 Sw101 與 Sw102 的 IPv6 GUA。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1182 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1182 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "IPv4 subnetting",
+        "IPv6 subnetting",
+        "/20",
+        "/54"
+      ]
+    },
+    {
+      "id": "ET-Q1183",
+      "ref": "Q1183",
+      "type": "single",
+      "category": "Switching",
+      "question_en": "How does MAC learning function on a switch?",
+      "question_zh": "交換器的 MAC 位址學習（MAC learning）是如何運作的？",
+      "options": [
+        "A. associates the MAC address with the port on which it is received",
+        "B. rewrites the source and destination MAC address",
+        "C. broadcasts frames to all ports without queueing",
+        "D. sends an ARP request to locate unknown destinations"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Switches learn source MAC addresses by mapping each incoming frame's source MAC to the port on which the frame was received.",
+      "explanation_zh": "交換器會將收到訊框的來源 MAC 位址，與接收該訊框的連接埠建立對應並存入位址表。",
+      "keywords": [
+        "MAC learning",
+        "source MAC",
+        "port"
+      ]
+    },
+    {
+      "id": "ET-Q1184",
+      "ref": "Q1184",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q1184.png",
+      "question_en": "Which interface is used to send traffic to the destination network?",
+      "question_zh": "參考附圖，路由器會使用哪一個介面將流量送到目的地網段？",
+      "options": [
+        "A. G0/21",
+        "B. G0/4",
+        "C. G0/5",
+        "D. G0/16"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Applying longest prefix match against the exhibit routing table selects interface G0/16.",
+      "explanation_zh": "依最長前綴匹配原則比對附圖路由表，應選擇介面 G0/16。",
+      "keywords": [
+        "longest prefix match",
+        "routing table"
+      ]
+    },
+    {
+      "id": "ET-Q1185",
+      "ref": "Q1185",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is a characteristic of an SSID in wireless networks?",
+      "question_zh": "無線網路中 SSID 有什麼特性？",
+      "options": [
+        "A. must include a combination of letters and numbers",
+        "B. uses policies to prevent unauthorized users",
+        "C. prompts a user for a login ID",
+        "D. associates a name to a WLAN"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "An SSID identifies a WLAN by associating a readable network name with it.",
+      "explanation_zh": "SSID 用來為 WLAN 關聯一個可識別的無線網路名稱。",
+      "keywords": [
+        "SSID",
+        "WLAN"
+      ]
+    },
+    {
+      "id": "ET-Q1186",
+      "ref": "Q1186 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1186.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1187",
+      "ref": "Q1187",
+      "type": "single",
+      "category": "Switching / STP",
+      "image": "images/q1187.png",
+      "question_en": "Refer to the exhibit. Which switch becomes the root bridge?",
+      "question_zh": "參考附圖，哪一台交換器會被選為 Root Bridge？",
+      "options": [
+        "A. SW 4 - Bridge Priority - 49152 - mac-address 06:8e:bc:7e:5b:85",
+        "B. SW 3 - Bridge Priority - 49152 - mac-address 0d:e4:96:da:ee:95",
+        "C. SW 1 - Bridge Priority - 36864 - mac-address 05:a7:23:5b:52:25",
+        "D. SW 2 - Bridge Priority - 36864 - mac-address 04:1e:c4:bf:02:55"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Priority 36864 beats 49152. Between SW1 (C) and SW2 (D), SW2 has the lower MAC address (04:1e:... < 05:a7:...).",
+      "explanation_zh": "Priority 36864 優於 49152；在 SW1（C）與 SW2（D）之間，SW2 的 MAC 位址較小（04:1e:... < 05:a7:...），故當選 Root Bridge。",
+      "keywords": [
+        "STP",
+        "root bridge",
+        "priority",
+        "MAC address"
+      ]
+    },
+    {
+      "id": "ET-Q1188",
+      "ref": "Q1188 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1188.png",
+      "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
+      "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1189",
+      "ref": "Q1189",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1189.png",
+      "question_en": "Which interface condition is occurring in this output?",
+      "question_zh": "根據附圖的介面輸出，目前正在發生哪一種狀況？",
+      "options": [
+        "A. duplex mismatch",
+        "B. high throughput",
+        "C. bad NIC",
+        "D. broadcast storm"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "High input/output bit rates without excessive errors or collisions indicate high throughput.",
+      "explanation_zh": "介面有很高的輸入/輸出速率且無異常錯誤或碰撞，代表正在進行高吞吐量（high throughput）傳輸。",
+      "keywords": [
+        "high throughput",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q1190",
+      "ref": "Q1190 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1190.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1191",
+      "ref": "Q1191",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特性？",
+      "options": [
+        "A. used when traffic on a subnet must traverse a site-to-site VPN to an outside organization",
+        "B. supplies redundancy in the case of failure",
+        "C. alleviates the shortage of IPv4 addresses",
+        "D. reduces the forwarding table on network routers"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Private IPv4 addresses (RFC 1918) alleviate the shortage of globally unique public IPv4 addresses by allowing reuse across organizations.",
+      "explanation_zh": "私有 IPv4 位址可讓不同機構重複使用相同網段，藉此緩解公有 IPv4 位址短缺的問題。",
+      "keywords": [
+        "private IPv4",
+        "shortage",
+        "RFC 1918"
+      ]
+    },
+    {
+      "id": "ET-Q1192",
+      "ref": "Q1192",
+      "type": "multi",
+      "category": "IP Services / DHCP",
+      "question_en": "What are two functions of DHCP servers? (Choose two.)",
+      "question_zh": "DHCP 伺服器的兩項功能是什麼？（選兩項）",
+      "options": [
+        "A. issue DHCPDISCOVER messages when added to the network",
+        "B. respond to client DHCPOFFER requests by issuing an IP address",
+        "C. support centralized IP management",
+        "D. assign dynamic IP configurations to hosts in a network",
+        "E. prevent users from assigning their own IP addresses to hosts"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation_en": "DHCP servers provide centralized IP address management (C) and dynamically assign IP parameters (IP, mask, gateway, DNS) to hosts (D). (Clients, not servers, send DHCPDISCOVER.)",
+      "explanation_zh": "DHCP 伺服器提供集中式 IP 位址管理（C），並動態分配 IP 設定給網路中的主機（D）。（發送 DHCPDISCOVER 的是用戶端。）",
+      "keywords": [
+        "DHCP server",
+        "centralized IP management",
+        "dynamic IP"
+      ]
+    },
+    {
+      "id": "ET-Q1193",
+      "ref": "Q1193",
+      "type": "single",
+      "category": "Switching / STP",
+      "question_en": "What is the operating mode and role of a backup port on a shared LAN segment in Rapid PVST+?",
+      "question_zh": "在 Rapid PVST+ 的共享區域網路區段上，Backup Port 的運作模式與角色是什麼？",
+      "options": [
+        "A. learning mode and provides the shortest path toward the root bridge handling traffic away from the LAN",
+        "B. blocking mode and provides an alternate path toward the designated bridge",
+        "C. forwarding mode and provides the lowest-cost path to the root bridge for each VLAN",
+        "D. listening mode and provides an alternate path toward the root bridge"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "In RSTP/Rapid PVST+, a backup port is in the discarding/blocking state and provides a redundant backup path to the same shared segment as a designated port on the same switch.",
+      "explanation_zh": "在 RSTP / Rapid PVST+ 中，Backup Port 處於 discarding/blocking 狀態，作為同一台交換器上另一個 Designated Port 在共享網段的備援路徑。",
+      "keywords": [
+        "Rapid PVST+",
+        "backup port",
+        "blocking"
+      ]
+    },
+    {
+      "id": "ET-Q1194",
+      "ref": "Q1194",
+      "type": "single",
+      "category": "Wireless / WLC",
+      "question_en": "A network architect is deciding whether to implement Cisco autonomous access points or lightweight access points. Which fact about firmware updates must the architect consider?",
+      "question_zh": "網路架構師在評估部署自主型 AP（autonomous AP）或輕量級 AP（lightweight AP）時，關於韌體更新應考量哪一點？",
+      "options": [
+        "A. Unlike lightweight access points, which require redundant WLCs to support firmware upgrades, autonomous access points require only one WLC.",
+        "B. Unlike autonomous access points, lightweight access points require a WLC to implement remote firmware updates.",
+        "C. Unlike autonomous access points, lightweight access points can recover automatically from a corrupt firmware update.",
+        "D. Unlike lightweight access points, autonomous access points store a complete copy of the current firmware for backup."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Lightweight APs rely on a WLC to push and manage firmware images centrally, whereas autonomous APs are upgraded individually.",
+      "explanation_zh": "輕量級 AP（LAP）必須透過 WLC 集中派送與更新韌體；自主型 AP 則需逐台自行管理與升級。",
+      "keywords": [
+        "lightweight AP",
+        "autonomous AP",
+        "WLC",
+        "firmware"
+      ]
+    },
+    {
+      "id": "ET-Q1195",
+      "ref": "Q1195",
+      "type": "single",
+      "category": "IP Services / SNMP",
+      "question_en": "What is the role of SNMP in the network?",
+      "question_zh": "SNMP 在網路中的角色是什麼？",
+      "options": [
+        "A. to monitor and manage network devices using a UDP underlay that operates on the application layer",
+        "B. to collect data directly from network devices using an SSL underlay that operates on the transport layer",
+        "C. to monitor network devices and functions using a TCP underlay that operates on the presentation layer",
+        "D. to collect telemetry and critical information from network devices using an SSH underlay that operates on the network layer"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "SNMP is an application-layer protocol that uses UDP (ports 161 and 162) to monitor and manage network devices.",
+      "explanation_zh": "SNMP 是運作於應用層（Application Layer）的協定，底層使用 UDP（Port 161/162）來監控與管理網路設備。",
+      "keywords": [
+        "SNMP",
+        "UDP",
+        "application layer"
+      ]
+    },
+    {
+      "id": "ET-Q1196",
+      "ref": "Q1196",
+      "type": "single",
+      "category": "Switching / EtherChannel",
+      "image": "images/q1196.png",
+      "question_en": "Refer to the exhibit. Which configuration enables SW2 to establish an LACP EtherChannel?",
+      "question_zh": "參考附圖。哪一組設定能讓 SW2 成功建立 LACP EtherChannel？",
+      "options": [
+        "A. Option A (refer to exhibit image)",
+        "B. Option B (refer to exhibit image)",
+        "C. Option C (refer to exhibit image)",
+        "D. Option D (refer to exhibit image)"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Refer to the exhibit image for the exact CLI snippets. LACP requires compatible active/passive mode settings matching SW1.",
+      "explanation_zh": "選項指令位於附圖中。LACP 必須在兩端設定相容的 active / passive 模式才能成功協商建立 EtherChannel。",
+      "keywords": [
+        "LACP",
+        "EtherChannel",
+        "active",
+        "passive"
+      ]
+    },
+    {
+      "id": "ET-Q1197",
+      "ref": "Q1197",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1197.png",
+      "question_en": "Refer to the exhibit. What is the issue with the interface GigabitEthernet0/0/1?",
+      "question_zh": "參考附圖。介面 GigabitEthernet0/0/1 發生了什麼問題？",
+      "options": [
+        "A. port security",
+        "B. cable disconnect",
+        "C. high throughput",
+        "D. duplex mismatch"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 69% B (cable disconnect). Check whether the interface shows 'down/down' (notconnect) in the exhibit.",
+      "explanation_zh": "註：題庫官方標示 D，但社群投票 69% 支持 B（cable disconnect）。請對照附圖確認是否為 down/down（纜線未連接）。",
+      "keywords": [
+        "cable disconnect",
+        "duplex mismatch",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q1198",
+      "ref": "Q1198",
+      "type": "single",
+      "category": "OSPF / Route Summarization",
+      "image": "images/q1198.png",
+      "question_en": "Refer to the exhibit. Router R1 receives static routing updates from routers A, B, C, and D. The network engineer wants R1 to advertise static routes in OSPF area 1. Which summary address must be advertised in OSPF?",
+      "question_zh": "參考附圖。工程師希望 R1 在 OSPF Area 1 中通告這些靜態路由的彙總位址（summary address），應使用哪一個？",
+      "options": [
+        "A. 10.1.41.0/25",
+        "B. 10.1.40.0/24",
+        "C. 10.1.40.0/25",
+        "D. 10.1.40.0/23"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Summarizing routes spanning 10.1.40.x through 10.1.41.x requires a /23 prefix: 10.1.40.0/23 (covers 10.1.40.0–10.1.41.255).",
+      "explanation_zh": "若要同時涵蓋 10.1.40.x 與 10.1.41.x，必須彙總為 /23 網段：10.1.40.0/23（範圍 10.1.40.0～10.1.41.255）。",
+      "keywords": [
+        "OSPF",
+        "route summarization",
+        "10.1.40.0/23"
+      ]
+    },
+    {
+      "id": "ET-Q1199",
+      "ref": "Q1199",
+      "type": "single",
+      "category": "Network Fundamentals / CLI",
+      "question_en": "An on-site service desk technician must verify the IP address and DNS server information on a user's Windows computer. Which command must the technician enter at the command prompt on the user's computer?",
+      "question_zh": "技術人員要在 Windows 電腦的命令提示字元中確認 IP 位址與 DNS 伺服器資訊，應輸入哪一個指令？",
+      "options": [
+        "A. show interface",
+        "B. ipconfig /all",
+        "C. netstat -r",
+        "D. ifconfig -a"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "On Windows, 'ipconfig /all' displays full TCP/IP configuration including IP address, subnet mask, default gateway, MAC address, and DNS servers.",
+      "explanation_zh": "在 Windows 中，ipconfig /all 會顯示完整的網路設定資訊，包含 IP 位址、子網路遮罩、預設閘道、MAC 位址與 DNS 伺服器。",
+      "keywords": [
+        "Windows",
+        "ipconfig /all",
+        "DNS"
+      ]
+    },
+    {
+      "id": "ET-Q1200",
+      "ref": "Q1200",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "Which type of IPv4 address must be assigned to a server to protect it from external access and allow only internal users access while restricting internet access?",
+      "question_zh": "為了保護伺服器不被外部存取，並僅允許內部使用者存取、限制連網，應指派哪一種類型的 IPv4 位址？",
+      "options": [
+        "A. private",
+        "B. public",
+        "C. global unicast",
+        "D. multicast"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote is 100% A. Private IPv4 addresses are non-routable on the public Internet and restrict access to internal users only.",
+      "explanation_zh": "註：題庫官方誤標為 B，社群投票 100% 支持 A。私有（private）IPv4 位址無法在公有網際網路上路由，可限制僅供內部使用者存取。",
+      "keywords": [
+        "private IPv4",
+        "internal access"
+      ]
+    }
+  ]
+}
