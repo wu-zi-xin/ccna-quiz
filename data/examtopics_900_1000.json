@@ -1357,7 +1357,7 @@
         3
       ],
       "explanation_en": "Note: ExamTopics lists AB, while the community vote is 100% BD. Configuring 'ip helper-address' on the Layer 3 interface of the client subnet minimizes the number of DHCP servers needed across multiple subnets.",
-      "explanation_zh": "註：題庫官方標示 AB，但社群投票 100% 支持 BD。DHCP 中繼代理（ip helper-address）設定於用戶端所在網段的 Layer 3 介面上，能減少各子網各自架設 DHCP 伺服器的需求。",
+      "explanation_zh": "註：題庫官方標示 AB，但社群投票 100% 支持 BD。DHCP 中繼代理（ip helper-address）設定於用戶端所在網段的 Layer 3 介面上，能減少各子網各自架設 DHCP 伺服器的需求。看到 drop probability（丟棄機率：Low / Medium / High） $\rightarrow$ 秒選 Assured Forwarding (AF)   看到 Voice / VoIP / low latency $\rightarrow$ 秒選 Expedited Forwarding (EF, DSCP 46)看到 backward compatibility with IP Precedence $\rightarrow$ 秒選 Class Selector (CS)",
       "keywords": [
         "DHCP relay agent",
         "ip helper-address",
@@ -1697,6 +1697,7 @@
       "ref": "Q965",
       "type": "multi",
       "category": "Security / SSH",
+	  "image": "images/q965.png",
       "code": "hostname CPE\nservice password-encryption\nip domain name ccna.cisco.com\nip name-server 198.51.100.210\ncrypto key generate rsa modulus 1024\nusername admin privilege 15 secret s0m3s3cr3t\nline vty 0 4\n transport input ssh\n login local",
       "question_en": "Refer to the exhibit. An engineer executed the script and added commands that were not necessary for SSH and now must remove the commands. Which two commands must be executed to correct the configuration? (Choose two.)",
       "question_zh": "參考附圖。工程師在設定 SSH 時多加了不必要的指令。應執行哪兩個指令來移除這些非必要設定？（選兩項）",
@@ -1941,7 +1942,7 @@
         2
       ],
       "explanation_en": "Note: ExamTopics lists B, while the community vote is 91% C. Please check the exact ACL syntax and interface application command in the exhibit image.",
-      "explanation_zh": "註：題庫官方標示 B，但社群投票 91% 支持 C。請對照附圖確認 ACL 語法與套用至介面的指令。",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票 91% 支持 C。請對照附圖確認 ACL 語法與套用至介面的指令。考場速記看到 ACL \n題目先掃一眼介面模式下的關鍵字：\n建立（Global）：ip access-list ...\n套用（Interface）：ip access-group <號碼/名稱> <in/out>",
       "keywords": [
         "ACL",
         "Serial0",

@@ -1,5 +1,6 @@
 [
   { "id": "examtopics_001_100", "file": "examtopics_001_100.json" },
   { "id": "examtopics_900_1000", "file": "examtopics_900_1000.json" },
+  { "id": "examtopics_1001_1100", "file": "examtopics_1001_1100.json" },
   { "id": "ccna_labs", "file": "labs.json" }
 ]

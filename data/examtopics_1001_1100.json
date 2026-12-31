@@ -1,0 +1,2392 @@
+{
+  "id": "examtopics_1001_1100",
+  "title": "ExamTopics 200-301 (Q1001–Q1100)",
+  "source": "q1000_1100.txt",
+  "questions": [
+    {
+      "id": "ET-Q1001",
+      "ref": "Q1001 (Drag & Drop)",
+      "type": "single",
+      "category": "Automation / SDN",
+      "image": "images/q1001.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristics of northbound APIs from the left onto any position on the right. Not all characteristics are used.",
+      "question_zh": "拖曳題 - 將左側屬於 Northbound API（北向介面）的特性配對到右側（並非所有選項都會用到）。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
+      "keywords": [
+        "northbound API",
+        "SDN",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1002",
+      "ref": "Q1002",
+      "type": "single",
+      "category": "Automation / DNA Center",
+      "question_en": "Which benefit does Cisco DNA Center provide over traditional campus management?",
+      "question_zh": "相較於傳統校園網路管理，Cisco DNA Center 提供了哪一項優勢？",
+      "options": [
+        "A. Cisco DNA Center automates HTTPS for secure web access, and traditional campus management uses HTTP.",
+        "B. Cisco DNA Center leverages SNMPv3 for encrypted management, and traditional campus management uses SNMPv2.",
+        "C. Cisco DNA Center leverages APIs, and traditional campus management requires manual data gathering.",
+        "D. Cisco DNA Center automates SSH access for encrypted entry, and SSH is absent from traditional campus management."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Cisco DNA Center leverages APIs for programmatic automation and centralized data collection, whereas traditional management relies on manual CLI/SNMP data gathering.",
+      "explanation_zh": "Cisco DNA Center 透過 API 進行自動化管理與集中資料收集，而傳統管理通常需要手動登入設備蒐集資料。",
+      "keywords": [
+        "Cisco DNA Center",
+        "API",
+        "automation"
+      ]
+    },
+    {
+      "id": "ET-Q1003",
+      "ref": "Q1003",
+      "type": "single",
+      "category": "Automation / Chef",
+      "question_en": "How does Chef configuration management enforce a required device configuration?",
+      "question_zh": "Chef 組態管理工具是如何將所需的設定套用到受管設備上？",
+      "options": [
+        "A. The Chef Infra Server uses its configured cookbook to push the required configuration to the remote device requesting updates.",
+        "B. The installed agent on the device connects to the Chef Infra Server and pulls its required configuration from the cookbook.",
+        "C. The Chef Infra Server uses its configured cookbook to alert each remote device when it is time for the device to pull a new configuration.",
+        "D. The installed agent on the device queries the Chef Infra Server and the server responds by pushing the configuration from the cookbook."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 96% B. Chef uses a pull-based model where an agent installed on the managed node periodically connects to the Chef Infra Server and pulls its configuration from cookbooks.",
+      "explanation_zh": "註：題庫官方標示 D，但社群投票 96% 支持 B。Chef 屬於 Pull（拉取）模式，由安裝在設備上的 Agent 主動連線至 Chef Infra Server 並拉取 cookbook 中的設定。",
+      "keywords": [
+        "Chef",
+        "pull model",
+        "agent",
+        "cookbook"
+      ]
+    },
+    {
+      "id": "ET-Q1004",
+      "ref": "Q1004",
+      "type": "single",
+      "category": "Automation / REST API",
+      "question_en": "What is the PUT method within HTTP?",
+      "question_zh": "HTTP 中的 PUT 方法有什麼作用？",
+      "options": [
+        "A. It replaces data at the destination.",
+        "B. It is a nonidempotent operation.",
+        "C. It is a read-only operation.",
+        "D. It displays a web site."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "In RESTful APIs, the HTTP PUT method creates or replaces data at the specified destination URI and is idempotent.",
+      "explanation_zh": "在 RESTful API 中，HTTP PUT 用於建立或「取代」（replace）目的端的資料，且屬於冪等（idempotent）操作。",
+      "keywords": [
+        "HTTP PUT",
+        "REST API",
+        "replaces data"
+      ]
+    },
+    {
+      "id": "ET-Q1005",
+      "ref": "Q1005",
+      "type": "single",
+      "category": "Automation / DNA Center",
+      "image": "images/q1005.png",
+      "question_en": "Which advantage does the network assurance capability of Cisco DNA Center provide over traditional campus management?",
+      "question_zh": "Cisco DNA Center 的 Network Assurance（網路保證）功能相較於傳統校園網路管理有什麼優勢？",
+      "options": [
+        "A. Cisco DNA Center leverages YANG and NETCONF to assess the status of fabric and nonfabric devices, and traditional campus management uses CLI exclusively.",
+        "B. Cisco DNA Center handles management tasks at the controller to reduce the load on infrastructure devices, and traditional campus management uses the data backbone.",
+        "C. Cisco DNA Center automatically compares security postures among network devices, and traditional campus management needs manual comparisons.",
+        "D. Cisco DNA Center correlates information from different management protocols to obtain insights, and traditional campus management requires manual analysis."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists A, while the community vote is 100% D. Cisco DNA Center Assurance collects and correlates telemetry/data from multiple management protocols (SNMP, syslog, streaming telemetry, etc.) to generate actionable insights.",
+      "explanation_zh": "註：題庫官方標示 A，但社群投票 100% 支持 D。Cisco DNA Center 的 Assurance 會整合並關聯來自多種管理協定的資料以產生分析洞察，傳統管理則需人工分析。",
+      "keywords": [
+        "Cisco DNA Center",
+        "Assurance",
+        "correlates"
+      ]
+    },
+    {
+      "id": "ET-Q1006",
+      "ref": "Q1006",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1006.png",
+      "question_en": "Refer to the exhibit. In which structure does the word \"warning\" directly reside?",
+      "question_zh": "參考附圖的 JSON 結構。單字 \"warning\" 直接位於哪一種資料結構中？",
+      "options": [
+        "A. array",
+        "B. object",
+        "C. Boolean",
+        "D. string"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote is 87% A. Check whether \"warning\" is directly enclosed inside square brackets [ ] (an array) in the exhibit image.",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票 87% 支持 A。在 JSON 中，方括號 [ ] 代表陣列（array），大括號 { } 代表物件（object），請對照附圖確認。",
+      "keywords": [
+        "JSON",
+        "array",
+        "object"
+      ]
+    },
+    {
+      "id": "ET-Q1007",
+      "ref": "Q1007",
+      "type": "single",
+      "category": "Automation / SDN",
+      "question_en": "What is the purpose of a southbound API in a controller-based networking architecture?",
+      "question_zh": "在控制器導向的網路架構（SDN）中，Southbound API（南向介面）的目的是什麼？",
+      "options": [
+        "A. facilitates communication between the controller and the applications",
+        "B. allows application developers to interact with the network",
+        "C. integrates a controller with other automation and orchestration tools",
+        "D. facilitates communication between the controller and the networking hardware"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Southbound APIs (such as OpenFlow, NETCONF, RESTCONF, OpFlex) allow the SDN controller to communicate downward with the underlying networking devices/hardware.",
+      "explanation_zh": "Southbound API（南向介面，如 OpenFlow、NETCONF）負責讓控制器向下與網路硬體設備（交換器、路由器）通訊。",
+      "keywords": [
+        "southbound API",
+        "SDN controller",
+        "networking hardware"
+      ]
+    },
+    {
+      "id": "ET-Q1008",
+      "ref": "Q1008 (Drag & Drop)",
+      "type": "single",
+      "category": "Automation / SDN",
+      "image": "images/q1008.png",
+      "question_en": "DRAG DROP - Drag and drop the statements about device management from the left onto the corresponding types on the right.",
+      "question_zh": "拖曳題 - 將左側關於設備管理的敘述配對到右側對應的類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
+      "keywords": [
+        "device management",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1009",
+      "ref": "Q1009",
+      "type": "multi",
+      "category": "Automation / SDN",
+      "question_en": "Which two northbound APIs are found in a software-defined network? (Choose two.)",
+      "question_zh": "在軟體定義網路（SDN）中，哪兩個屬於 Northbound API（北向介面）？（選兩項）",
+      "options": [
+        "A. REST",
+        "B. OpenFlow",
+        "C. SOAP",
+        "D. NETCONF",
+        "E. OpFlex"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists AD, while the community vote is 83% AC. REST and SOAP are commonly used northbound APIs (controller to applications). OpenFlow, NETCONF, and OpFlex are southbound APIs.",
+      "explanation_zh": "註：題庫官方標示 AD，但社群投票 83% 支持 AC。REST 與 SOAP 屬於北向 API（控制器對上層應用）；OpenFlow、NETCONF 與 OpFlex 則屬於南向 API。",
+      "keywords": [
+        "northbound API",
+        "REST",
+        "SOAP",
+        "SDN"
+      ]
+    },
+    {
+      "id": "ET-Q1010",
+      "ref": "Q1010",
+      "type": "single",
+      "category": "Automation / SDN",
+      "question_en": "Which function generally performed by a traditional network device is replaced by a software-defined controller?",
+      "question_zh": "傳統網路設備中，哪一項功能會被 SDN 控制器取代？",
+      "options": [
+        "A. building route tables and updating the forwarding table",
+        "B. encapsulation and decapsulation of packets in a data-link frame",
+        "C. changing the source or destination address during NAT operations",
+        "D. encryption and decryption for VPN link processing"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 100% A. An SDN controller centralizes the control plane, which builds routing tables and programs the forwarding table on devices.",
+      "explanation_zh": "註：題庫官方誤標為 D，社群投票 100% 支持 A。SDN 控制器集中了控制平面（control plane），負責建立路由表並更新設備的轉發表。",
+      "keywords": [
+        "SDN controller",
+        "control plane",
+        "route tables"
+      ]
+    },
+    {
+      "id": "ET-Q1011",
+      "ref": "Q1011",
+      "type": "single",
+      "category": "Automation / REST API",
+      "question_en": "What describes a northbound REST API for SDN?",
+      "question_zh": "下列哪一項正確描述了 SDN 中的 Northbound REST API？",
+      "options": [
+        "A. network-element-facing interface for GET, POST, PUT, and DELETE methods",
+        "B. application-facing interface for SNMP GET requests",
+        "C. application-facing interface for GET, POST, PUT, and DELETE methods",
+        "D. network-element-facing interface for the control and data planes"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Northbound APIs face applications (application-facing), and REST APIs use HTTP verbs such as GET, POST, PUT, and DELETE.",
+      "explanation_zh": "Northbound（北向）介面面向應用程式（application-facing），而 REST API 使用 HTTP 方法（GET、POST、PUT、DELETE）。",
+      "keywords": [
+        "northbound REST API",
+        "application-facing",
+        "GET POST PUT DELETE"
+      ]
+    },
+    {
+      "id": "ET-Q1012",
+      "ref": "Q1012",
+      "type": "single",
+      "category": "Automation / REST API",
+      "question_en": "When is the PUT method used within HTTP?",
+      "question_zh": "什麼時候會使用 HTTP 的 PUT 方法？",
+      "options": [
+        "A. to update a DNS server",
+        "B. when a nonidempotent operation is needed",
+        "C. to display a web site",
+        "D. when a read-only operation is required"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote is 95% A. PUT is an idempotent update operation (not nonidempotent, not read-only, and not displaying a site). By elimination, A is the only update action listed.",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票 95% 支持 A。PUT 屬於冪等（idempotent）的更新/取代操作，並非非冪等或唯讀，排除法下僅 A 符合「更新」概念。",
+      "keywords": [
+        "HTTP PUT",
+        "idempotent",
+        "update"
+      ]
+    },
+    {
+      "id": "ET-Q1013",
+      "ref": "Q1013",
+      "type": "multi",
+      "category": "Automation / REST API",
+      "question_en": "Which two HTTP methods are suitable for actions performed by REST-based APIs? (Choose two.)",
+      "question_zh": "哪兩個 HTTP 方法適用於 REST-based API 的操作？（選兩項）",
+      "options": [
+        "A. REMOVE",
+        "B. REDIRECT",
+        "C. POST",
+        "D. GET",
+        "E. POP"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation_en": "Standard HTTP methods used in REST APIs include GET, POST, PUT, PATCH, and DELETE. REMOVE, REDIRECT, and POP are not standard HTTP methods.",
+      "explanation_zh": "REST API 常用的標準 HTTP 方法包含 GET、POST、PUT、PATCH、DELETE。REMOVE、REDIRECT 與 POP 並非標準 HTTP 方法。",
+      "keywords": [
+        "REST API",
+        "POST",
+        "GET"
+      ]
+    },
+    {
+      "id": "ET-Q1014",
+      "ref": "Q1014",
+      "type": "single",
+      "category": "Automation / SDN",
+      "question_en": "What is the advantage of separating the control plane from the data plane within an SDN network?",
+      "question_zh": "在 SDN 網路中將控制平面（control plane）與資料平面（data plane）分離有什麼好處？",
+      "options": [
+        "A. limits data queries to the control plane",
+        "B. reduces cost",
+        "C. decreases overall network complexity",
+        "D. offloads the creation of virtual machines to the data plane"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 83% C. Separating and centralizing the control plane simplifies management and decreases overall network complexity.",
+      "explanation_zh": "註：題庫官方誤標為 D，社群投票 83% 支持 C。將控制平面分離並集中管理，可降低整體網路的複雜度。",
+      "keywords": [
+        "SDN",
+        "control plane",
+        "data plane"
+      ]
+    },
+    {
+      "id": "ET-Q1015",
+      "ref": "Q1015",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1015.png",
+      "question_en": "Refer to the exhibit. What is missing from this output for it to be executed?",
+      "question_zh": "參考附圖。這段 JSON 輸出缺少了什麼符號才能正常執行/解析？",
+      "options": [
+        "A. double quotes (\" \") around the \"Cisco Devices\" string",
+        "B. exclamation point (!) at the beginning of each line",
+        "C. square bracket ( [ ) at the beginning",
+        "D. curly bracket ( } ) at the end"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Every JSON object opened with '{' must be properly closed with a matching curly bracket '}' at the end.",
+      "explanation_zh": "JSON 物件以左大括號 { 開頭時，結尾必須有對應的右大括號 } 閉合。",
+      "keywords": [
+        "JSON syntax",
+        "curly bracket"
+      ]
+    },
+    {
+      "id": "ET-Q1016",
+      "ref": "Q1016",
+      "type": "single",
+      "category": "Automation / SDN",
+      "question_en": "What is a function of a northbound API in an SDN environment?",
+      "question_zh": "SDN 環境中 Northbound API 的功能是什麼？",
+      "options": [
+        "A. It relies on global provisioning and configuration.",
+        "B. It upgrades software and restores files.",
+        "C. It supports distributed processing for configuration.",
+        "D. It provides orchestration and network automation services."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Northbound APIs allow SDN controllers to communicate with orchestration and network automation applications.",
+      "explanation_zh": "Northbound API 讓 SDN 控制器能與編排（orchestration）及網路自動化應用程式互動。",
+      "keywords": [
+        "northbound API",
+        "orchestration",
+        "automation"
+      ]
+    },
+    {
+      "id": "ET-Q1017",
+      "ref": "Q1017",
+      "type": "single",
+      "category": "Automation / Ansible",
+      "image": "images/q1017.png",
+      "question_en": "What is an Ansible inventory?",
+      "question_zh": "什麼是 Ansible 的 inventory（清單檔）？",
+      "options": [
+        "A. unit of Python code to be executed within Ansible",
+        "B. file that defines the target devices upon which commands and tasks are executed",
+        "C. device with Ansible installed that manages target devices",
+        "D. collection of actions to perform on target devices, expressed in YAML format"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "An Ansible inventory file lists and groups the target managed hosts/devices on which playbooks and tasks are executed. (Option D describes a playbook.)",
+      "explanation_zh": "Ansible inventory 檔案用來定義與分組目標受管設備清單。（選項 D 是 playbook。）",
+      "keywords": [
+        "Ansible",
+        "inventory",
+        "playbook"
+      ]
+    },
+    {
+      "id": "ET-Q1018",
+      "ref": "Q1018 (Drag & Drop)",
+      "type": "single",
+      "category": "Automation / Ansible",
+      "image": "images/q1018.png",
+      "question_en": "DRAG DROP - Drag and drop the Ansible features from the left to the right. Not all features are used.",
+      "question_zh": "拖曳題 - 將左側屬於 Ansible 的特性配對到右側（並非所有選項都會用到）。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "Ansible",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1019",
+      "ref": "Q1019",
+      "type": "single",
+      "category": "Automation / SDN",
+      "image": "images/q1019.png",
+      "question_en": "What is a function of a northbound API?",
+      "question_zh": "Northbound API 的功能是什麼？",
+      "options": [
+        "A. It relies on global provisioning and configuration.",
+        "B. It upgrades software and restores files.",
+        "C. It supports distributed processing for configuration.",
+        "D. It provides a path between an SDN controller and network applications."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists A, while the community vote is 100% D. A northbound API connects the SDN controller upward to network applications.",
+      "explanation_zh": "註：題庫官方誤標為 A，社群投票 100% 支持 D。Northbound API 提供 SDN 控制器與上層網路應用程式之間的溝通介面。",
+      "keywords": [
+        "northbound API",
+        "SDN controller",
+        "applications"
+      ]
+    },
+    {
+      "id": "ET-Q1020",
+      "ref": "Q1020",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1020.png",
+      "question_en": "Refer to the exhibit. What does apple represent within the JSON data?",
+      "question_zh": "參考附圖的 JSON 資料。\"apple\" 在此結構中代表什麼？",
+      "options": [
+        "A. array",
+        "B. object",
+        "C. number",
+        "D. string"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists B, while the community vote is 69% D (string). Values enclosed in double quotes (\"apple\") are JSON strings.",
+      "explanation_zh": "註：題庫官方標示 B，但社群投票 69% 支持 D（string）。在 JSON 中以雙引號包住的文字值屬於字串（string）。",
+      "keywords": [
+        "JSON",
+        "string"
+      ]
+    },
+    {
+      "id": "ET-Q1021",
+      "ref": "Q1021 (Drag & Drop)",
+      "type": "single",
+      "category": "Automation / SDN",
+      "image": "images/q1021.png",
+      "question_en": "DRAG DROP - Drag and drop the use cases of device-management technologies from the left onto the corresponding types on the right.",
+      "question_zh": "拖曳題 - 將左側設備管理技術的使用情境配對到右側對應的類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "device management",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1022",
+      "ref": "Q1022",
+      "type": "multi",
+      "category": "Automation / REST API",
+      "question_en": "Under the CRUD model, which two HTTP methods support the UPDATE operation? (Choose two.)",
+      "question_zh": "在 CRUD 模型中，哪兩個 HTTP 方法對應 UPDATE（更新）操作？（選兩項）",
+      "options": [
+        "A. PATCH",
+        "B. DELETE",
+        "C. GET",
+        "D. POST",
+        "E. PUT"
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation_en": "In CRUD: Create=POST, Read=GET, Update=PUT/PATCH, Delete=DELETE.",
+      "explanation_zh": "CRUD 對應：Create=POST、Read=GET、Update=PUT/PATCH、Delete=DELETE。",
+      "keywords": [
+        "CRUD",
+        "PATCH",
+        "PUT",
+        "UPDATE"
+      ]
+    },
+    {
+      "id": "ET-Q1023",
+      "ref": "Q1023",
+      "type": "single",
+      "category": "Automation / DNA Center",
+      "question_en": "A network architect is considering whether to implement Cisco DNA Center to deploy devices on a new network. The organization is focused on reducing the time it currently takes to deploy devices in a traditional campus design. For which reason would Cisco DNA Center be more appropriate than traditional management options?",
+      "question_zh": "企業希望縮短新網路的設備部署時間，為何選擇 Cisco DNA Center 比傳統管理方式更合適？",
+      "options": [
+        "A. Cisco DNA Center supports deployment with a single pane of glass.",
+        "B. Cisco DNA Center provides zero-touch provisioning to third-party devices.",
+        "C. Cisco DNA Center reduces the need for analytics on third-party access points and devices.",
+        "D. Cisco DNA Center minimizes the level of syslog output when reporting on Cisco devices."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Cisco DNA Center provides centralized, automated provisioning and management through a 'single pane of glass' dashboard.",
+      "explanation_zh": "Cisco DNA Center 透過單一管理介面（single pane of glass）提供集中式自動化部署與管理。",
+      "keywords": [
+        "Cisco DNA Center",
+        "single pane of glass"
+      ]
+    },
+    {
+      "id": "ET-Q1024",
+      "ref": "Q1024 (Drag & Drop)",
+      "type": "single",
+      "category": "Automation / SDN",
+      "image": "images/q1024.png",
+      "question_en": "DRAG DROP - Drag and drop the statements about device management from the left onto the corresponding device-management types on the right.",
+      "question_zh": "拖曳題 - 將左側關於設備管理的敘述配對到右側對應的設備管理類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "device management",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1025",
+      "ref": "Q1025",
+      "type": "single",
+      "category": "Cloud / Architecture",
+      "question_en": "In a cloud-computing environment, what is rapid elasticity?",
+      "question_zh": "在雲端運算環境中，什麼是「快速彈性」（rapid elasticity）？",
+      "options": [
+        "A. control and monitoring or resource consumption by the tenant",
+        "B. automatic adjustment of capacity based on need",
+        "C. pooling resources in a multitenant model based on need",
+        "D. self-service of computing resources by the tenant"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Rapid elasticity means cloud computing resources/capacity can be automatically scaled up or down based on current demand.",
+      "explanation_zh": "快速彈性（rapid elasticity）代表雲端資源與容量能依據需求自動擴充或縮減。",
+      "keywords": [
+        "rapid elasticity",
+        "cloud computing"
+      ]
+    },
+    {
+      "id": "ET-Q1026",
+      "ref": "Q1026",
+      "type": "single",
+      "category": "Automation / SDN",
+      "question_en": "Which interface enables communication between a program on the controller and a program on the networking device?",
+      "question_zh": "哪一種介面讓控制器上的程式能與網路設備上的程式進行通訊？",
+      "options": [
+        "A. software virtual interface",
+        "B. tunnel interface",
+        "C. northbound interface",
+        "D. southbound interface"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Southbound interfaces (SBIs) such as OpenFlow, NETCONF, and RESTCONF enable communication between the SDN controller and the underlying network devices.",
+      "explanation_zh": "南向介面（Southbound Interface，如 OpenFlow、NETCONF、RESTCONF）負責控制器與底層網路設備之間的通訊。",
+      "keywords": [
+        "southbound interface",
+        "SDN controller"
+      ]
+    },
+    {
+      "id": "ET-Q1027",
+      "ref": "Q1027",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1027.png",
+      "question_en": "Refer to the exhibit. How many arrays are present in the JSON data?",
+      "question_zh": "參考附圖的 JSON 資料，裡面總共有幾個陣列（array）？",
+      "options": [
+        "A. one",
+        "B. three",
+        "C. six",
+        "D. nine"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "In JSON, arrays are enclosed in square brackets [ ]. Counting the matching pairs of [ ] in the exhibit gives three arrays.",
+      "explanation_zh": "在 JSON 中陣列以方括號 [ ] 表示，計算附圖中的成對方括號數量即可得到共有 3 個陣列。",
+      "keywords": [
+        "JSON",
+        "array",
+        "square brackets"
+      ]
+    },
+    {
+      "id": "ET-Q1028",
+      "ref": "Q1028 (Drag & Drop)",
+      "type": "single",
+      "category": "Automation / Config Mgmt",
+      "image": "images/q1028.png",
+      "question_en": "DRAG DROP - Drag and drop the configuration management terms from the left onto the descriptions on the right. Not all terms are used.",
+      "question_zh": "拖曳題 - 將左側組態管理術語配對到右側對應的描述（並非所有選項都會用到）。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
+      "keywords": [
+        "configuration management",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1029",
+      "ref": "Q1029",
+      "type": "single",
+      "category": "Automation / API",
+      "question_en": "Which interface type enables an application running on a client to send data over an IP network to a server?",
+      "question_zh": "哪一種介面類型讓用戶端上的應用程式能透過 IP 網路將資料傳送到伺服器？",
+      "options": [
+        "A. northbound interface",
+        "B. application programming interface",
+        "C. southbound interface",
+        "D. Representational State Transfer application programming interface"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "An Application Programming Interface (API) defines the standard interface allowing client applications and servers to exchange data over a network.",
+      "explanation_zh": "應用程式介面（API）定義了用戶端應用程式與伺服器透過網路交換資料的標準方式。",
+      "keywords": [
+        "API",
+        "client",
+        "server"
+      ]
+    },
+    {
+      "id": "ET-Q1030",
+      "ref": "Q1030",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1030.png",
+      "question_en": "Refer to the exhibit. The IPv6 address for the LAN segment on router R2 must be configured using the EUI-64 format. When configured which ipv6 address is produced by the router?",
+      "question_zh": "參考附圖。R2 的 LAN 網段使用 EUI-64 格式設定 IPv6 位址時，會產生哪一個位址？",
+      "options": [
+        "A. 2001:db8:9aa6:6aa9:C801:A6FF:FEA4:1",
+        "B. 2001:db8:9aa6:6aa9:C081:A6FF:FF4A:1",
+        "C. 2001:db8:9aa6:6aa9:C001:6AFE:FF00:1",
+        "D. 2001:db8:9aa6:6aa9:4642:823F:FE47:1"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Modified EUI-64 splits the 48-bit MAC address in half, inserts FF:FE in the middle (seen as FF:FE in A6FF:FEA4), and inverts the 7th bit (U/L bit) of the first byte.",
+      "explanation_zh": "Modified EUI-64 規則：將 48-bit MAC 位址從中間切開並插入 FF:FE，再反轉第一個位元組的第 7 個 bit（U/L bit）。",
+      "keywords": [
+        "IPv6",
+        "EUI-64",
+        "FF:FE"
+      ]
+    },
+    {
+      "id": "ET-Q1031",
+      "ref": "Q1031",
+      "type": "single",
+      "category": "QoS",
+      "question_en": "Which QoS feature drops traffic that exceeds the committed access rate?",
+      "question_zh": "哪一項 QoS 功能會丟棄超過保證存取速率（CAR）的流量？",
+      "options": [
+        "A. policing",
+        "B. FIFO",
+        "C. shaping",
+        "D. weighted fair queuing"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Traffic policing enforces rate limits by dropping or remarking excess packets immediately, whereas traffic shaping buffers (queues) excess packets.",
+      "explanation_zh": "流量管制（policing）會在流量超過速率上限時直接丟棄或重新標記超額封包；流量整形（shaping）則會將超額封包暫存排隊。",
+      "keywords": [
+        "QoS",
+        "policing",
+        "shaping"
+      ]
+    },
+    {
+      "id": "ET-Q1032",
+      "ref": "Q1032",
+      "type": "single",
+      "category": "QoS",
+      "question_en": "What does traffic shaping do?",
+      "question_zh": "流量整形（traffic shaping）的作用是什麼？",
+      "options": [
+        "A. It queues excess traffic",
+        "B. It sets QoS attributes within a packet",
+        "C. It organizes traffic into classes",
+        "D. It modifies the QoS attributes of a packet"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Traffic shaping delays and queues excess traffic in buffers to smooth out bursts and conform to a configured bandwidth rate.",
+      "explanation_zh": "流量整形（traffic shaping）會將超額流量暫存在緩衝佇列中排隊，使突發流量平滑化並符合頻寬限制。",
+      "keywords": [
+        "traffic shaping",
+        "queues excess traffic",
+        "QoS"
+      ]
+    },
+    {
+      "id": "ET-Q1033",
+      "ref": "Q1033",
+      "type": "single",
+      "category": "Switching / EtherChannel",
+      "image": "images/q1033.png",
+      "question_en": "Refer to the exhibit. A Cisco engineer is asked to update the configuration on switch 1 so that the EtherChannel stays up when one of the links fails. Which configuration meets this requirement?",
+      "question_zh": "參考附圖。必須更新 Switch1 設定，讓其中一條成員鏈路故障時 EtherChannel 仍能維持運作（up）。應選擇哪一組設定？",
+      "options": [
+        "A. interface Fa0/0 / lacp port-priority 100 / interface Fa0/1 / lacp port-priority 200",
+        "B. interface port-channel 1 / port-channel min-links 1",
+        "C. interface Fa0/0 / lacp port-priority 200 / interface Fa0/1 / lacp port-priority 100",
+        "D. interface port-channel 1 / lacp max-bundle 1"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "The 'port-channel min-links 1' command under the Port-channel interface specifies that at least 1 active member link is enough to keep the EtherChannel bundle up.",
+      "explanation_zh": "在 Port-channel 介面下設定 port-channel min-links 1，表示只要至少還有 1 條成員鏈路正常，EtherChannel 就能維持 up 狀態。",
+      "keywords": [
+        "EtherChannel",
+        "port-channel min-links",
+        "LACP"
+      ]
+    },
+    {
+      "id": "ET-Q1034",
+      "ref": "Q1034",
+      "type": "multi",
+      "category": "Wireless / WLC",
+      "question_en": "Which two protocols are supported on service-port interfaces? (Choose two.)",
+      "question_zh": "WLC 的 service-port（服務埠）介面支援哪兩個協定？（選兩項）",
+      "options": [
+        "A. Telnet",
+        "B. SCP",
+        "C. TACACS+",
+        "D. SSH",
+        "E. RADIUS"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation_en": "A WLC service port is used for out-of-band management and supports HTTP, HTTPS, Telnet, and SSH for administrative access.",
+      "explanation_zh": "WLC 的 service port 用於帶外（out-of-band）管理，支援透過 Telnet、SSH（及 HTTP/HTTPS）進行管理連線。",
+      "keywords": [
+        "WLC",
+        "service-port",
+        "Telnet",
+        "SSH"
+      ]
+    },
+    {
+      "id": "ET-Q1035",
+      "ref": "Q1035",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is the benefit of using private IPv4 addressing?",
+      "question_zh": "使用私有 IPv4 位址有什麼優點？",
+      "options": [
+        "A. to enable secure connectivity over the Internet",
+        "B. to shield internal network devices from external access",
+        "C. to provide reliable connectivity between like devices",
+        "D. to be routable over an external network"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Because private IPv4 addresses are not routable on the public Internet, they help shield internal hosts from direct external access.",
+      "explanation_zh": "由於私有 IPv4 位址無法在公有網際網路上路由，能避免內部設備直接暴露給外部存取。",
+      "keywords": [
+        "private IPv4",
+        "RFC 1918",
+        "internal devices"
+      ]
+    },
+    {
+      "id": "ET-Q1036",
+      "ref": "Q1036",
+      "type": "single",
+      "category": "Switching / VLAN & Trunk",
+      "question_en": "Two switches have been implemented and all interfaces are at the default configuration level. A trunk link must be implemented between two switches using an industry-standard trunking protocol, permitting VLANs 1-10 and denying other VLANs. How must the interconnecting ports be configured?",
+      "question_zh": "兩台預設狀態的交換器之間要建立 Trunk 鏈路，需求：使用開放標準封裝協定、僅允許 VLAN 1-10。應如何設定？",
+      "options": [
+        "A. switchport mode dynamic / channel-protocol lacp / switchport trunk allowed vlans 1-10",
+        "B. switchport mode trunk / switchport trunk allowed vlans 1-10 / switchport trunk native vlan 11",
+        "C. switchport mode trunk / switchport trunk encapsulation dot1q / switchport trunk allowed vlans 1-10",
+        "D. switchport mode dynamic desirable / channel-group 1 mode desirable / switchport trunk encapsulation isl / switchport trunk allowed vlan except 11-4094"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "IEEE 802.1Q (dot1q) is the industry-standard trunking protocol (unlike Cisco-proprietary ISL). Use 'switchport trunk encapsulation dot1q', 'switchport mode trunk', and 'switchport trunk allowed vlan 1-10'.",
+      "explanation_zh": "IEEE 802.1Q（dot1q）為業界標準 Trunk 封裝協定，搭配 switchport mode trunk 與 allowed vlan 1-10 即可符合需求。",
+      "keywords": [
+        "dot1q",
+        "trunk",
+        "allowed vlan"
+      ]
+    },
+    {
+      "id": "ET-Q1037",
+      "ref": "Q1037",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1037.png",
+      "question_en": "Refer to the exhibit. Traffic that is flowing over interface TenGigabitEthernet0/0/0 experiences slow transfer speeds. What is the cause of this issue?",
+      "question_zh": "參考附圖。經過 TenGigabitEthernet0/0/0 的流量傳輸速度很慢，造成此問題的原因是什麼？",
+      "options": [
+        "A. speed conflict",
+        "B. queuing drops",
+        "C. duplex incompatibility",
+        "D. heavy traffic congestion"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Late collisions and poor transfer performance on a link typically indicate a duplex mismatch (one side half-duplex, the other full-duplex).",
+      "explanation_zh": "鏈路上出現 late collision 與傳輸效能低落，通常是雙工模式不匹配（duplex mismatch / incompatibility）所致。",
+      "keywords": [
+        "duplex mismatch",
+        "late collision",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q1038",
+      "ref": "Q1038",
+      "type": "multi",
+      "category": "IPv4 Addressing",
+      "question_en": "Which two host addresses are reserved for private use within an enterprise network? (Choose two.)",
+      "question_zh": "下列哪兩個主機位址保留供企業內部私有網路使用？（選兩項）",
+      "options": [
+        "A. 10.172.76.200",
+        "B. 12.17.1.20",
+        "C. 172.15.2.250",
+        "D. 172.31.255.100",
+        "E. 192.169.32.10"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation_en": "Note: ExamTopics lists AC, while the community vote is 98% AD. RFC 1918 private ranges are 10.0.0.0–10.255.255.255 (A), 172.16.0.0–172.31.255.255 (D), and 192.168.0.0–192.168.255.255.",
+      "explanation_zh": "註：題庫官方誤標為 AC，社群投票 98% 支持 AD。RFC 1918 私有範圍為 10.0.0.0/8（A）、172.16.0.0/12（172.16–172.31，故 D 正確；172.15 為公有 IP）與 192.168.0.0/16。",
+      "keywords": [
+        "RFC 1918",
+        "private IPv4",
+        "172.16.0.0/12"
+      ]
+    },
+    {
+      "id": "ET-Q1039",
+      "ref": "Q1039",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1039.png",
+      "question_en": "Refer to the exhibit. The IPv6 address for the LAN segment on router R2 must be configured using the EUI-64 format. Which address must be used?",
+      "question_zh": "參考附圖。必須使用 EUI-64 格式設定 R2 LAN 網段的 IPv6 位址。應使用哪一個？",
+      "options": [
+        "A. ipv6 address 2001:DB8:D8D2:1009:10A0:ABFF:FECC:1 eui-64",
+        "B. ipv6 address 2001:DB8:D8D2:1009:1230:ABFF:FECC:1 eui-64",
+        "C. ipv6 address 2001:DB8:D8D2:1009:4347:31FF:FF47:0 eui-64",
+        "D. ipv6 address 2001:DB8:D8D2:1009:12A0:AB34:FFCC:1 eui-64"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Remember Modified EUI-64 inserts FF:FE in the middle (ABFF:FECC) and flips the 7th bit of the first byte.",
+      "explanation_zh": "Modified EUI-64 規則是在 MAC 中間插入 FF:FE（ABFF:FECC），並反轉第一個位元組的第 7 個 bit。",
+      "keywords": [
+        "IPv6",
+        "EUI-64",
+        "FF:FE"
+      ]
+    },
+    {
+      "id": "ET-Q1040",
+      "ref": "Q1040",
+      "type": "multi",
+      "category": "Switching / STP",
+      "question_en": "What are two reasons to configure PortFast on a switch port attached to an end host? (Choose two.)",
+      "question_zh": "在連接終端主機的交換器埠上設定 PortFast 的兩個原因是什麼？（選兩項）",
+      "options": [
+        "A. to block another switch or host from communicating through the port",
+        "B. to enable the port to enter the forwarding state immediately when the host boots up",
+        "C. to prevent the port from participating in Spanning Tree Protocol operations",
+        "D. to protect the operation of the port from topology change processes",
+        "E. to limit the number of MAC addresses learned on the port to 1"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation_en": "PortFast transitions access ports immediately to the STP forwarding state (bypassing listening/learning) and prevents link up/down events on end-host ports from generating STP Topology Change Notifications (TCNs).",
+      "explanation_zh": "PortFast 讓存取埠直接進入 forwarding 狀態（跳過 listening 與 learning），且連接端主機的埠在插拔或開關機時不會觸發 STP 拓撲變更通知（TCN）。",
+      "keywords": [
+        "PortFast",
+        "forwarding state",
+        "TCN"
+      ]
+    },
+    {
+      "id": "ET-Q1041",
+      "ref": "Q1041 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / EtherChannel",
+      "image": "images/q1041.png",
+      "question_en": "SIMULATION - Physical connectivity is implemented between SW1 and SW2.\n1. Configure an LACP EtherChannel numbered 44 between SW1 and SW2 using Ethernet0/0 and Ethernet0/1 (matching LACP mode).\n2. Configure the EtherChannel as a trunk link with 802.1q tags.\n3. Configure VLAN 'MONITORING' as the untagged (native) VLAN of the EtherChannel.",
+      "question_zh": "實作題 (LAB) - SW1 與 SW2 設定任務：\n1. 在 e0/0 與 e0/1 建立編號 44 的 LACP EtherChannel（兩端模式需匹配）。\n2. 將該 EtherChannel 設為 802.1Q Trunk。\n3. 將 VLAN 'MONITORING' 設為該 EtherChannel 的 untagged（native）VLAN。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1041 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1041 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "LACP",
+        "EtherChannel 44",
+        "native VLAN"
+      ]
+    },
+    {
+      "id": "ET-Q1042",
+      "ref": "Q1042",
+      "type": "single",
+      "category": "IP Services / Syslog",
+      "question_en": "A network administrator wants the syslog server to filter incoming messages into different files based on their importance. Which filtering criteria must be used?",
+      "question_zh": "網路管理員希望 Syslog 伺服器依訊息「重要性」將收到的訊息過濾分類到不同檔案中，應使用哪一個過濾條件？",
+      "options": [
+        "A. message body",
+        "B. level",
+        "C. facility",
+        "D. process ID"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Syslog severity level (0–7) classifies messages by their importance/severity.",
+      "explanation_zh": "Syslog 的嚴重等級（level 0–7）用來區分訊息的重要性。",
+      "keywords": [
+        "Syslog",
+        "severity level",
+        "filtering"
+      ]
+    },
+    {
+      "id": "ET-Q1043",
+      "ref": "Q1043 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / Static Routing",
+      "image": "images/q1043.png",
+      "question_en": "SIMULATION - Connectivity between four routers has been established.\n1. Configure static routing using host routes from R3 to R1's Loopback address using source IP 209.165.200.230.\n2. Configure an IPv4 default route on R2 destined for R4.\n3. Configure an IPv6 default route on R2 destined for R4.",
+      "question_zh": "實作題 (LAB) - 四台路由器靜態路由任務：\n1. 使用主機路由（host route）建立 R3 到 R1 Loopback 的連線（來源 IP 209.165.200.230）。\n2. 在 R2 設定指向 R4 的 IPv4 預設路由。\n3. 在 R2 設定指向 R4 的 IPv6 預設路由。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1043 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1043 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "host route",
+        "IPv4 default route",
+        "IPv6 default route"
+      ]
+    },
+    {
+      "id": "ET-Q1044",
+      "ref": "Q1044",
+      "type": "single",
+      "category": "Wireless / WLC",
+      "question_en": "Which interface or port on the WLC is the default for in-band device administration and communications between the controller and access points?",
+      "question_zh": "WLC 上哪一個介面或連接埠預設用於頻內（in-band）管理以及控制器與 AP 之間的通訊？",
+      "options": [
+        "A. console port",
+        "B. management interface",
+        "C. virtual interface",
+        "D. service port"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "The management interface is the default interface for in-band management and CAPWAP communication between the WLC and lightweight APs.",
+      "explanation_zh": "Management Interface（管理介面）是 WLC 用於頻內管理與 AP 之間 CAPWAP 通訊的預設介面。",
+      "keywords": [
+        "WLC",
+        "management interface",
+        "in-band"
+      ]
+    },
+    {
+      "id": "ET-Q1045",
+      "ref": "Q1045",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q1045.png",
+      "question_en": "Refer to the exhibit. A network administrator configures the CPE to provide internet access to the company headquarters. Traffic must be load-balanced via ISP1 and ISP2 to ensure redundancy. Which command set must be configured on the CPE router?",
+      "question_zh": "參考附圖。CPE 必須透過 ISP1 與 ISP2 進行網際網路流量的負載平衡與備援，應設定哪一組指令？",
+      "options": [
+        "A. ip route 0.0.0.0 0.0.0.0 198.51.100.1 255 / ip route 0.0.0.0 0.0.0.0 203.0.113.1 255 / ip route 128.0.0.0 128.0.0.0 203.0.113.1",
+        "B. ip route 0.0.0.0 128.0.0.0 198.51.100.1 / ip route 128.0.0.0 128.0.0.0 203.0.113.1 / plus 0.0.0.0 routes",
+        "C. ip route 0.0.0.0 0.0.0.0 198.51.100.1 / ip route 0.0.0.0 0.0.0.0 203.0.113.1",
+        "D. ip route 0.0.0.0 128.0.0.0 198.51.100.1 / ip route 128.0.0.0 128.0.0.0 203.0.113.1",
+        "E. ip route 0.0.0.0 0.0.0.0 198.51.100.1 / ip route 0.0.0.0 0.0.0.0 203.0.113.1 2"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Two static default routes (0.0.0.0 0.0.0.0) with the same default AD (1) pointing to ISP1 (198.51.100.1) and ISP2 (203.0.113.1) provide equal-cost load balancing and redundancy.",
+      "explanation_zh": "設定兩條相同管理距離（預設 AD = 1）的靜態預設路由（0.0.0.0 0.0.0.0），分別指向 ISP1 與 ISP2，即可實現等價負載平衡與備援。",
+      "keywords": [
+        "load balancing",
+        "default route",
+        "static route"
+      ]
+    },
+    {
+      "id": "ET-Q1046",
+      "ref": "Q1046",
+      "type": "single",
+      "category": "Switching / EtherChannel",
+      "image": "images/q1046.png",
+      "question_en": "Refer to the exhibit. A network engineer updates the existing configuration on interface FastEthernet1/1 of SW1. It must establish an EtherChannel using the same group designation with another vendor switch. Which configuration must be performed?",
+      "question_zh": "參考附圖。SW1 的 Fa1/1 必須與「另一家廠牌」的交換器建立 EtherChannel，應設定哪一個指令？",
+      "options": [
+        "A. interface port-channel 2 / channel-group 2 mode desirable",
+        "B. interface fastethernet 1/1 / channel-group 2 mode on",
+        "C. interface fastethernet 1/1 / channel-group 2 mode active",
+        "D. interface port-channel 2 / channel-group 2 mode auto"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists A, while the community vote is 91% C. Interoperating with another vendor requires the open-standard LACP protocol ('channel-group 2 mode active' on the physical interface), not Cisco-proprietary PAgP (desirable/auto).",
+      "explanation_zh": "註：題庫官方標示 A，但社群投票 91% 支持 C。與異質廠牌交換器互通必須在實體介面上使用開放標準 LACP（channel-group 2 mode active），而非 Cisco 專有的 PAgP。",
+      "keywords": [
+        "LACP",
+        "mode active",
+        "multi-vendor"
+      ]
+    },
+    {
+      "id": "ET-Q1047",
+      "ref": "Q1047",
+      "type": "multi",
+      "category": "Virtualization",
+      "question_en": "Which two characteristics are representative of virtual machines (VMs)? (Choose two.)",
+      "question_zh": "哪兩個特性代表虛擬機（VM）的特徵？（選兩項）",
+      "options": [
+        "A. multiple VMs operate on the same underlying hardware",
+        "B. Each VM's operating system depends on its hypervisor",
+        "C. A VM on a hypervisor is automatically interconnected to other VMs",
+        "D. A VM on an individual hypervisor shares resources equally",
+        "E. Each VM runs independently of any other VM in the same hypervisor"
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation_en": "Multiple VMs can share the same physical server hardware while remaining isolated and running independently of one another.",
+      "explanation_zh": "多台虛擬機可以同時運行在相同的底層實體硬體上，且彼此隔離、獨立運作。",
+      "keywords": [
+        "VM",
+        "virtual machine",
+        "hypervisor"
+      ]
+    },
+    {
+      "id": "ET-Q1048",
+      "ref": "Q1048",
+      "type": "single",
+      "category": "Wireless / WLC",
+      "question_en": "What is the recommended switch load-balancing mode for Cisco WLCs?",
+      "question_zh": "連接 Cisco WLC 時，交換器建議使用的 EtherChannel 負載平衡模式是什麼？",
+      "options": [
+        "A. source-destination IP address",
+        "B. destination IP address",
+        "C. destination MAC address",
+        "D. source-destination MAC address"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Cisco recommends using source-destination IP address (src-dst-ip) load balancing on switch EtherChannels connected to WLCs.",
+      "explanation_zh": "Cisco 官方建議連接 WLC 的交換器 EtherChannel 使用 source-destination IP address（src-dst-ip）作為負載平衡模式。",
+      "keywords": [
+        "WLC",
+        "load balancing",
+        "src-dst-ip"
+      ]
+    },
+    {
+      "id": "ET-Q1049",
+      "ref": "Q1049",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What must be considered when using 802.11a?",
+      "question_zh": "使用 802.11a 無線標準時，應考量哪一點？",
+      "options": [
+        "A. It is chosen over 802.11b when a lower-cost solution is necessary",
+        "B. It is susceptible to interference from 2.4 GHz devices such as microwave ovens",
+        "C. It is compatible with 802.11b- and 802.11g-compliant wireless devices",
+        "D. It is used in place of 802.11b/g when many nonoverlapping channels are required"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "802.11a operates in the 5 GHz band, which offers significantly more nonoverlapping channels than the crowded 2.4 GHz band used by 802.11b/g.",
+      "explanation_zh": "802.11a 運作於 5 GHz 頻段，相較於 802.11b/g 使用的 2.4 GHz 頻段，提供更多不重疊的頻道。",
+      "keywords": [
+        "802.11a",
+        "5 GHz",
+        "nonoverlapping channels"
+      ]
+    },
+    {
+      "id": "ET-Q1050",
+      "ref": "Q1050",
+      "type": "single",
+      "category": "Switching / VLAN & Trunk",
+      "image": "images/q1050.png",
+      "question_en": "Refer to the exhibit. An engineer configures interface fa0/1 on SW1 and SW2 to pass traffic from two different VLANs. For security reasons, company policy requires the native VLAN to be set to a nondefault value. Which configuration meets this requirement?",
+      "question_zh": "參考附圖。SW1 與 SW2 的 Fa0/1 需傳遞兩個不同 VLAN 的流量，且基於資安政策必須將 Native VLAN 改為非預設值（非 VLAN 1）。應選擇哪一組設定？",
+      "options": [
+        "A. switchport mode trunk / switchport trunk encapsulation dot1q / switchport trunk allowed vlan 100,105 / switchport trunk native vlan 3",
+        "B. switchport mode trunk / switchport trunk encapsulation isl / switchport trunk allowed vlan 100,105 / switchport trunk native vlan 1",
+        "C. switchport mode dynamic / switchport access vlan 100,105 / switchport trunk native vlan 1",
+        "D. switchport mode access / switchport trunk encapsulation dot1q / switchport access vlan 100,105 / switchport trunk native vlan 3"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Use 802.1Q trunk mode ('switchport trunk encapsulation dot1q' + 'switchport mode trunk'), allow the required VLANs (100,105), and change the native VLAN to a nondefault ID (3).",
+      "explanation_zh": "設定 dot1q 封裝與 Trunk 模式，允許 VLAN 100,105，並將 Native VLAN 改為非預設值（VLAN 3）。",
+      "keywords": [
+        "native VLAN",
+        "dot1q",
+        "trunk"
+      ]
+    },
+    {
+      "id": "ET-Q1051",
+      "ref": "Q1051",
+      "type": "single",
+      "category": "Switching / VLAN & Trunk",
+      "image": "images/q1051.png",
+      "question_en": "Refer to the exhibit. A new VLAN and switch are added to the network. A remote engineer configures OldSwitch and must ensure that the configuration accommodates current configured VLANs, expands the range to include VLAN 20, and allows for IEEE standard support for virtual LANs. Which configuration on the NewSwitch side of the link meets these requirements?",
+      "question_zh": "參考附圖。新增 VLAN 20 與新交換器後，必須保留原有 VLAN、加入 VLAN 20 並支援 IEEE 標準 VLAN 封裝（dot1q）。NewSwitch 端應設定哪一組指令？",
+      "options": [
+        "A. switchport mode dynamic / channel group 1 mode active / switchport trunk allowed vlan 5,10,15,20",
+        "B. no switchport mode trunk / switchport trunk encapsulation isl / switchport mode access vlan 20",
+        "C. switchport nonegotiate / no switchport trunk allowed vlan 5,10 / switchport trunk allowed vlan 5,10,15,20",
+        "D. no switchport trunk encapsulation isl / switchport trunk encapsulation dot1q / switchport trunk allowed vlan add 20"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Replace Cisco-proprietary ISL with IEEE standard 802.1Q ('switchport trunk encapsulation dot1q') and use the 'add' keyword ('switchport trunk allowed vlan add 20') so existing VLANs are not overwritten.",
+      "explanation_zh": "移除 Cisco 專有的 ISL 並改用 IEEE 標準 802.1Q（dot1q），且必須加上 add 關鍵字（switchport trunk allowed vlan add 20）才不會覆蓋原本已允許的 VLAN。",
+      "keywords": [
+        "dot1q",
+        "allowed vlan add",
+        "trunk"
+      ]
+    },
+    {
+      "id": "ET-Q1052",
+      "ref": "Q1052 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / IP Services & SSH",
+      "image": "images/q1052.png",
+      "question_en": "SIMULATION - Configure NAT, NTP, DHCP, and SSH services across R1, R2, and R3:\n1. On R2, NAT traffic from R3 to R1's Loopback using R2's E0/0 IP and a standard ACL named PUBNET.\n2. Configure R1 as NTP server (midnight May 1, 2018) and R2 as NTP client using R1's E0/2 IP.\n3. Configure R1 as DHCP server for 10.1.3.0/24 (pool NETPOOL, exclude 1-10) so R3 E0/2 gets 10.1.3.11.\n4. Configure SSH only on R3 (user netadmin / password N3t4ccess, RSA 1024) and verify from R1.",
+      "question_zh": "實作題 (LAB) - R1/R2/R3 綜合服務任務：\n1. 在 R2 使用標準具名 ACL PUBNET，將 R3 往 R1 Loopback 的流量 NAT 成 R2 e0/0 IP。\n2. R1 設為 NTP server（2018/5/1 00:00），R2 設為 NTP client 指向 R1 e0/2。\n3. R1 設為 DHCP server（pool NETPOOL、10.1.3.0/24、排除 1-10）。\n4. R3 僅允許 SSH 登入（netadmin / N3t4ccess、RSA 1024）。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1052 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1052 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "NAT",
+        "NTP",
+        "DHCP",
+        "SSH"
+      ]
+    },
+    {
+      "id": "ET-Q1053",
+      "ref": "Q1053",
+      "type": "single",
+      "category": "Switching / EtherChannel",
+      "image": "images/q1053.png",
+      "question_en": "Refer to the exhibit. A network engineer is adding another physical interface as a new member to the existing Port-Channel1 bundle. Which command set must be configured on the new interface to complete the process?",
+      "question_zh": "參考附圖。工程師要將另一條實體介面加入現有的 Port-Channel1 群組。應在新介面上輸入哪一組指令？",
+      "options": [
+        "A. no switchport / channel-group 1 mode active",
+        "B. no switchport / channel-group 1 mode on",
+        "C. switchport mode trunk / channel-group 1 mode active",
+        "D. switchport / switchport mode trunk"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "For a Layer 3 LACP EtherChannel, the new member physical interface must be configured with 'no switchport' and matching mode 'channel-group 1 mode active'.",
+      "explanation_zh": "若為 Layer 3 的 LACP EtherChannel，新加入的實體成員介面必須設定 no switchport 以及相同的 channel-group 1 mode active。",
+      "keywords": [
+        "EtherChannel",
+        "no switchport",
+        "LACP",
+        "mode active"
+      ]
+    },
+    {
+      "id": "ET-Q1054",
+      "ref": "Q1054 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / VLAN & Voice",
+      "image": "images/q1054.png",
+      "question_en": "SIMULATION - Configure SW1 and SW2:\n1. Create VLAN 12 (Compute) and VLAN 34 (Telephony) where required.\n2. Configure SW2 E0/1 to use existing VLAN 'Available'.\n3. Configure the inter-switch link using access ports.\n4. Configure SW1 E0/1 with data and voice VLANs.\n5. Disable CDP on SW2 E0/1 only.",
+      "question_zh": "實作題 (LAB) - SW1 與 SW2 設定任務：\n1. 建立 VLAN 12（Compute）與 VLAN 34（Telephony）。\n2. SW2 e0/1 使用現有 VLAN Available。\n3. 交換器互連使用 access 埠。\n4. SW1 e0/1 設定 data 與 voice VLAN。\n5. 僅在 SW2 e0/1 關閉 CDP。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1054 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1054 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "VLAN",
+        "voice VLAN",
+        "CDP"
+      ]
+    },
+    {
+      "id": "ET-Q1055",
+      "ref": "Q1055",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1055.png",
+      "question_en": "Refer to the exhibit. What is occurring on this switch?",
+      "question_zh": "參考附圖。這台交換器介面上正在發生什麼狀況？",
+      "options": [
+        "A. Frames are dropped after 16 failed transmission attempts",
+        "B. The internal transmit buffer is overloaded",
+        "C. A high number of frames smaller than 64 bytes are received",
+        "D. An excessive number of frames greater than 1518 bytes are received"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Excessive collisions / deferred transmission counters indicate frames are being dropped after 16 failed collision/retransmission attempts under Ethernet half-duplex backoff rules.",
+      "explanation_zh": "在半雙工乙太網路的 CSMA/CD 退避規則中，若連續碰撞重試 16 次仍失敗，封包就會被丟棄。",
+      "keywords": [
+        "16 failed attempts",
+        "collisions",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ET-Q1056",
+      "ref": "Q1056",
+      "type": "single",
+      "category": "Switching / VLAN & Trunk",
+      "image": "images/q1056.png",
+      "question_en": "Refer to the exhibit. SW_1 and SW_12 represent two companies that are merging and use separate network vendors. Which command sequence must be issued on both sides to join the two companies and pass all VLANs between them?",
+      "question_zh": "參考附圖。兩家使用不同廠牌交換器的公司合併，應在兩端執行哪一組指令以傳遞所有 VLAN？",
+      "options": [
+        "A. switchport mode trunk / switchport trunk encapsulation dot1q",
+        "B. switchport mode trunk / switchport trunk allowed vlan all / switchport dot1q ethertype 0800",
+        "C. switchport mode dynamic desirable / switchport trunk allowed vlan all / switchport trunk native vlan 7",
+        "D. switchport dynamic auto / switchport nonegotiate"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists C, while the community vote is 97% A. Multi-vendor switches require IEEE standard 802.1Q trunking ('switchport trunk encapsulation dot1q' and 'switchport mode trunk'), not Cisco-proprietary DTP (dynamic desirable).",
+      "explanation_zh": "註：題庫官方誤標為 C，社群投票 97% 支持 A。跨廠牌交換器互連必須使用開放標準 802.1Q Trunk（dot1q），而非 Cisco 專有的 DTP（dynamic desirable）。",
+      "keywords": [
+        "dot1q",
+        "multi-vendor",
+        "trunk"
+      ]
+    },
+    {
+      "id": "ET-Q1057",
+      "ref": "Q1057",
+      "type": "single",
+      "category": "Security / Port Security",
+      "question_en": "An engineer is configuring a switch port that is connected to a VoIP handset. Which command must the engineer configure to enable port security with a manually assigned MAC address of abcd.abcd.abcd on voice VLAN 4?",
+      "question_zh": "工程師要在連接 VoIP 話機的交換器埠上設定 Port Security，手動指定 MAC 位址 abcd.abcd.abcd 給 voice VLAN 4。應使用哪一個指令？",
+      "options": [
+        "A. switchport port-security mac-address abcd.abcd.abcd vlan 4",
+        "B. switchport port-security mac-address abcd.abcd.abcd vlan voice",
+        "C. switchport port-security mac-address abcd.abcd.abcd",
+        "D. switchport port-security mac-address sticky abcd.abcd.abcd vlan 4"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "ExamTopics lists C (community split: C 50%, A 31%, B 19%). Note that standard Cisco IOS syntax for binding a static MAC on a voice VLAN is 'switchport port-security mac-address <mac> vlan voice' or 'vlan access' depending on platform, while C applies it globally on the port.",
+      "explanation_zh": "註：題庫官方答案為 C（社群投票 C 50%、A 31%、B 19%），在部分平台也支援加上 vlan voice。",
+      "keywords": [
+        "port-security",
+        "VoIP",
+        "mac-address"
+      ]
+    },
+    {
+      "id": "ET-Q1058",
+      "ref": "Q1058 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / IPv4 & IPv6 Addressing",
+      "image": "images/q1058.png",
+      "question_en": "SIMULATION - Configure IPv4 and IPv6 on R1 and R2 E0/1:\n1. Use the next usable /28 from 192.168.180.0/24 (192.168.180.0/28 is unavailable → use 192.168.180.16/28).\n2. R1 gets first usable host IP (.17); R2 gets last usable host IP (.30).\n3. Configure IPv6 /64 from 2001:0db8:acca::/48 as shown in topology and verify ping.",
+      "question_zh": "實作題 (LAB) - R1/R2 e0/1 IPv4 與 IPv6 設定任務：\n1. 從 192.168.180.0/24 取下一個可用 /28（192.168.180.16/28）。\n2. R1 設第一個可用 IP（.17），R2 設最後一個可用 IP（.30）。\n3. 設定 IPv6 /64 並驗證 ping 通。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1058 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1058 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "IPv4 /28",
+        "IPv6 /64"
+      ]
+    },
+    {
+      "id": "ET-Q1059",
+      "ref": "Q1059 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / VLAN & Trunk",
+      "image": "images/q1059.png",
+      "question_en": "SIMULATION - Configure Sw1, Sw2, and Sw3 with VLAN 202 (MARKETING) and VLAN 303 (FINANCE), assign PC access ports, and configure e0/2 and e0/3 as 802.1Q trunks permitting only the required VLANs. Do not modify VTP.",
+      "question_zh": "實作題 (LAB) - Sw1/Sw2/Sw3 設定 VLAN 202（MARKETING）與 VLAN 303（FINANCE），指派 PC 存取埠，並將 e0/2、e0/3 設為 802.1Q Trunk 僅允許必要 VLAN。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1059 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1059 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "VLAN 202",
+        "VLAN 303",
+        "802.1Q trunk"
+      ]
+    },
+    {
+      "id": "ET-Q1060",
+      "ref": "Q1060 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / Security & ACL",
+      "image": "images/q1060.png",
+      "question_en": "SIMULATION - Sw101 & Sw102 tasks:\n1. Local user 'support' / 'max2learn' (Telnet only on VTY 0-4, exec privilege).\n2. Named ACL 'ENT_ACL' on Sw101 filtering ping and Telnet from VLAN 200.\n3. Port security on Sw102 e0/0: max 4 dynamic MACs, violation restrict/protect (drop without notification).",
+      "question_zh": "實作題 (LAB) - Sw101 與 Sw102 安全設定任務：\n1. 建立本地帳號 support / max2learn（VTY 0-4 僅允許 Telnet）。\n2. 建立具名 ACL ENT_ACL 過濾 VLAN 200 的 ping 與 Telnet。\n3. Sw102 e0/0 設定 Port Security（最多 4 個動態 MAC、丟棄且不發通知 = protect）。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1060 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1060 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "Named ACL",
+        "port-security",
+        "protect"
+      ]
+    },
+    {
+      "id": "ET-Q1061",
+      "ref": "Q1061 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / Security & DHCP Snooping",
+      "image": "images/q1061.png",
+      "question_en": "SIMULATION - Gw1 & Sw1 tasks:\n1. Local user 'wheel' / 'lock3path' using scrypt, Telnet only on VTY 0-4.\n2. Named ACL 'CORP_ACL' on Gw1 allowing BOOTP and HTTPS from VLAN 10, denying & logging all else.\n3. Sw1: Enable DHCP Snooping on VLAN 10, disable Option-82, enable MAC verification, trust uplink interfaces.",
+      "question_zh": "實作題 (LAB) - Gw1 與 Sw1 安全任務：\n1. 建立本地帳號 wheel（scrypt 加密、VTY 0-4 僅 Telnet）。\n2. Gw1 建立具名 ACL CORP_ACL（允許 BOOTP 與 HTTPS，其餘拒絕並記錄）。\n3. Sw1 啟用 VLAN 10 DHCP Snooping、停用 Option-82、啟用 MAC 驗證並設定信任埠。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1061 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1061 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "scrypt",
+        "CORP_ACL",
+        "DHCP snooping"
+      ]
+    },
+    {
+      "id": "ET-Q1062",
+      "ref": "Q1062",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1062.png",
+      "question_en": "What is represented by the word \"LB20\" within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，\"LB20\" 代表什麼？",
+      "options": [
+        "A. value",
+        "B. array",
+        "C. object",
+        "D. key"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "In JSON key-value pairs (\"key\": \"value\"), the item to the right of the colon (\"LB20\") is a value.",
+      "explanation_zh": "在 JSON 的鍵值對（\"key\": \"value\"）中，冒號右側的 \"LB20\" 代表值（value）。",
+      "keywords": [
+        "JSON",
+        "value",
+        "key"
+      ]
+    },
+    {
+      "id": "ET-Q1063",
+      "ref": "Q1063",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1063.png",
+      "question_en": "What is represented beginning with line 1 and ending with line 5 within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，第 1 行到第 5 行代表什麼？",
+      "options": [
+        "A. key",
+        "B. object",
+        "C. array",
+        "D. value"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 100% C (array). Square brackets [ ] spanning lines 1–5 represent a JSON array.",
+      "explanation_zh": "註：題庫官方誤標為 D，社群投票 100% 支持 C（array）。第 1～5 行由方括號 [ ] 包起來的區塊代表 JSON 陣列。",
+      "keywords": [
+        "JSON",
+        "array",
+        "square brackets"
+      ]
+    },
+    {
+      "id": "ET-Q1064",
+      "ref": "Q1064",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1064.png",
+      "question_en": "What is represented by the word \"IDS\" within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，\"IDS\" 代表什麼？",
+      "options": [
+        "A. object",
+        "B. value",
+        "C. array",
+        "D. key"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "The identifier to the left of the colon (\"IDS\": ...) is a JSON key.",
+      "explanation_zh": "位於冒號左側的 \"IDS\" 代表鍵（key）。",
+      "keywords": [
+        "JSON",
+        "key"
+      ]
+    },
+    {
+      "id": "ET-Q1065",
+      "ref": "Q1065",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1065.png",
+      "question_en": "What is represented in line 4 within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，第 4 行代表什麼？",
+      "options": [
+        "A. object",
+        "B. array",
+        "C. key",
+        "D. value"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "In JSON, a block enclosed in curly braces { } represents an object.",
+      "explanation_zh": "在 JSON 中，以大括號 { } 包住的區塊代表物件（object）。",
+      "keywords": [
+        "JSON",
+        "object",
+        "curly braces"
+      ]
+    },
+    {
+      "id": "ET-Q1066",
+      "ref": "Q1066",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1066.png",
+      "question_en": "What is represented by the word \"port\" within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，\"port\" 代表什麼？",
+      "options": [
+        "A. key",
+        "B. value",
+        "C. array",
+        "D. object"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "The identifier to the left of the colon (\"port\": ...) is a JSON key.",
+      "explanation_zh": "位於冒號左側的 \"port\" 代表鍵（key）。",
+      "keywords": [
+        "JSON",
+        "key"
+      ]
+    },
+    {
+      "id": "ET-Q1067",
+      "ref": "Q1067",
+      "type": "single",
+      "category": "Wireless / WLC",
+      "question_en": "What provides connection redundancy, increased bandwidth, and load sharing between a wireless LAN controller and a Layer 2 switch?",
+      "question_zh": "哪一項技術能在 WLC 與 Layer 2 交換器之間提供連線備援、增加頻寬與負載分擔？",
+      "options": [
+        "A. first hop redundancy",
+        "B. VLAN trunking",
+        "C. tunneling",
+        "D. link aggregation"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Link Aggregation (LAG / EtherChannel) bundles multiple physical links between a WLC and a switch for redundancy, bandwidth, and load sharing.",
+      "explanation_zh": "鏈路聚合（Link Aggregation / LAG）將多條實體線路綁定成單一邏輯通道，提供備援、更高頻寬與負載分擔。",
+      "keywords": [
+        "LAG",
+        "link aggregation",
+        "WLC"
+      ]
+    },
+    {
+      "id": "ET-Q1068",
+      "ref": "Q1068 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1068.png",
+      "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
+      "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its IPv6 addresses inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1069",
+      "ref": "Q1069",
+      "type": "single",
+      "category": "IP Routing",
+      "image": "images/q1069.png",
+      "question_en": "Which interface is used to send traffic to the destination network?",
+      "question_zh": "參考附圖，路由器會使用哪一個介面將流量送到目的地網段？",
+      "options": [
+        "A. F0/5",
+        "B. F0/6",
+        "C. F0/12",
+        "D. F0/9"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Applying longest prefix match against the exhibit's routing table selects interface F0/12.",
+      "explanation_zh": "依最長前綴匹配原則比對附圖路由表，應選擇介面 F0/12。",
+      "keywords": [
+        "longest prefix match",
+        "routing table"
+      ]
+    },
+    {
+      "id": "ET-Q1070",
+      "ref": "Q1070",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "What is the purpose of an SSID?",
+      "question_zh": "SSID（服務集識別碼）的目的是什麼？",
+      "options": [
+        "A. It identifies an individual access point on a WLAN.",
+        "B. It differentiates traffic entering access points.",
+        "C. It provides network security.",
+        "D. It identifies a WLAN."
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "An SSID (Service Set Identifier) uniquely identifies a wireless LAN (WLAN) network name.",
+      "explanation_zh": "SSID（服務集識別碼）用來識別一個無線區域網路（WLAN）。",
+      "keywords": [
+        "SSID",
+        "WLAN"
+      ]
+    },
+    {
+      "id": "ET-Q1071",
+      "ref": "Q1071",
+      "type": "multi",
+      "category": "Security / Threats",
+      "question_en": "Which two types of attack are categorized as social engineering? (Choose two.)",
+      "question_zh": "哪兩種攻擊類型歸類於社交工程（social engineering）？（選兩項）",
+      "options": [
+        "A. phoning",
+        "B. malvertising",
+        "C. probing",
+        "D. pharming",
+        "E. phishing"
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation_en": "Phishing (fraudulent emails/messages) and pharming (redirecting users to fake websites) are classic social engineering/deception attacks.",
+      "explanation_zh": "網路釣魚（phishing）與網址嫁接/假冒網站誘導（pharming）皆屬於社交工程/欺騙類攻擊。",
+      "keywords": [
+        "social engineering",
+        "phishing",
+        "pharming"
+      ]
+    },
+    {
+      "id": "ET-Q1072",
+      "ref": "Q1072 (SIMULATION)",
+      "type": "single",
+      "category": "Lab / Static Routing",
+      "image": "images/q1072.png",
+      "question_en": "SIMULATION - Configure static routing between Internet subnet 172.20.20.128/25 and SW1 LAN 192.168.0.0/24:\n1. R2 reachability to SW1 LAN.\n2. R1 default route to Internet.\n3. Single static route on R2 to Internet (no default route allowed).\n4. R1 static route to SW1 LAN (primary E0/1, floating backup E0/2 with minimal AD).",
+      "question_zh": "實作題 (LAB) - R1/R2 靜態與浮動靜態路由任務：\n1. R2 設定通往 SW1 LAN（192.168.0.0/24）的路由。\n2. R1 設定通往 Internet 的預設路由。\n3. R2 設定單一靜態路由通往 172.20.20.128/25（不可用預設路由）。\n4. R1 通往 SW1 LAN 主路徑走 e0/1、浮動備援走 e0/2（使用最小可用 AD = 2）。",
+      "options": [
+        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Placeholder for Q1072 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
+      "explanation_zh": "此為 Q1072 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
+      "keywords": [
+        "SIMULATION",
+        "static route",
+        "floating static route"
+      ]
+    },
+    {
+      "id": "ET-Q1073",
+      "ref": "Q1073",
+      "type": "single",
+      "category": "Automation / SDN",
+      "question_en": "What describes the functionality of southbound APIs?",
+      "question_zh": "下列哪一項正確描述了 Southbound API（南向介面）的功能？",
+      "options": [
+        "A. They enable communication between the controller and the network device.",
+        "B. They communicate with the management plane.",
+        "C. They use HTTP messages to communicate.",
+        "D. They convey information from the controller to the SDN applications."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Southbound APIs enable communication downward between the SDN controller and the physical or virtual network devices.",
+      "explanation_zh": "Southbound API（南向介面）負責讓 SDN 控制器向下與網路設備通訊。",
+      "keywords": [
+        "southbound API",
+        "SDN controller",
+        "network device"
+      ]
+    },
+    {
+      "id": "ET-Q1074",
+      "ref": "Q1074",
+      "type": "single",
+      "category": "OSPF",
+      "image": "images/q1074.png",
+      "question_en": "Refer to the exhibit. A network engineer is verifying the settings on a new OSPF network. All OSPF configurations use the default values unless otherwise indicated. Which router does the engineer expect will be elected as the DR when all devices boot up simultaneously?",
+      "question_zh": "參考附圖。所有 OSPF 設定除另有標示外皆為預設值。當所有設備同時開機時，哪一台路由器會被選為 DR？",
+      "options": [
+        "A. R1",
+        "B. R2",
+        "C. R3",
+        "D. R4"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "OSPF DR election chooses the highest priority (default 1; 0 never becomes DR), then the highest Router ID (manual → highest Loopback IP → highest active physical IP). Based on the exhibit, R4 wins.",
+      "explanation_zh": "OSPF 選舉 DR 先比最高優先權（預設 1，0 不參與選舉），再比最高 Router ID（手動 → 最高 Loopback IP → 最高啟用中實體 IP）。依附圖結果為 R4。",
+      "keywords": [
+        "OSPF",
+        "DR election",
+        "Router ID"
+      ]
+    },
+    {
+      "id": "ET-Q1075",
+      "ref": "Q1075",
+      "type": "single",
+      "category": "IP Services / DHCP",
+      "question_en": "Which command must be entered so that the default gateway is automatically distributed when DHCP is configured on a router?",
+      "question_zh": "在路由器上設定 DHCP Pool 時，必須輸入哪一個指令才能自動發派預設閘道（default gateway）給用戶端？",
+      "options": [
+        "A. dns-server",
+        "B. default-router",
+        "C. ip helper-address",
+        "D. default-gateway"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Inside 'ip dhcp pool' configuration mode, use 'default-router <IP>' to advertise the default gateway to DHCP clients.",
+      "explanation_zh": "在 ip dhcp pool 設定模式下，使用 default-router 指令來指定要發派給用戶端的預設閘道 IP。",
+      "keywords": [
+        "DHCP pool",
+        "default-router",
+        "default gateway"
+      ]
+    },
+    {
+      "id": "ET-Q1076",
+      "ref": "Q1076",
+      "type": "multi",
+      "category": "Security / Firewall",
+      "question_en": "What are two functions of a firewall within an enterprise? (Choose two.)",
+      "question_zh": "企業網路中防火牆的兩個主要功能是什麼？（選兩項）",
+      "options": [
+        "A. It enables traffic filtering based on URLs.",
+        "B. It serves as an endpoint for a site-to-site VPN in standalone mode.",
+        "C. It provides support as an endpoint for a remote access VPN in multiple context mode.",
+        "D. It offers Layer 2 services between hosts.",
+        "E. It enables wireless devices to connect to the network."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation_en": "Note: ExamTopics lists BC, while the community vote favors AB (70%) and AC (30%). Next-generation firewalls (NGFW) perform URL filtering (A) and serve as site-to-site VPN endpoints (B).",
+      "explanation_zh": "註：題庫官方標示 BC，社群投票 70% 支持 AB、30% 支持 AC。次世代防火牆支援 URL 過濾（A）並可作為站點對站點（site-to-site）VPN 的端點（B）。",
+      "keywords": [
+        "firewall",
+        "URL filtering",
+        "site-to-site VPN"
+      ]
+    },
+    {
+      "id": "ET-Q1077",
+      "ref": "Q1077",
+      "type": "single",
+      "category": "Wireless / WLC",
+      "question_en": "What is the maximum number of concurrent Telnet sessions that a Cisco WLC supports?",
+      "question_zh": "Cisco WLC 最多支援同時幾個並行的 Telnet 連線階段（sessions）？",
+      "options": [
+        "A. 3",
+        "B. 5",
+        "C. 6",
+        "D. 15"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "A Cisco Wireless LAN Controller (AireOS) supports up to 5 concurrent Telnet (or SSH) sessions.",
+      "explanation_zh": "Cisco WLC（AireOS）預設最多支援同時 5 個並行的 Telnet（或 SSH）管理連線。",
+      "keywords": [
+        "WLC",
+        "Telnet",
+        "concurrent sessions",
+        "5"
+      ]
+    },
+    {
+      "id": "ET-Q1078",
+      "ref": "Q1078",
+      "type": "single",
+      "category": "Wireless",
+      "question_en": "Which 802.11 management frame type is sent when a client roams between access points on the same SSID?",
+      "question_zh": "當無線用戶端在同一個 SSID 的不同 AP 之間漫遊（roam）時，會發送哪一種 802.11 管理訊框？",
+      "options": [
+        "A. Reassociation Request",
+        "B. Authentication Request",
+        "C. Association Request",
+        "D. Probe Request"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "When roaming from one AP to another within the same ESS/SSID, the client sends a Reassociation Request management frame to the new AP.",
+      "explanation_zh": "當用戶端在同一個 SSID（ESS）內從舊 AP 漫遊到新 AP 時，會向新 AP 發送 Reassociation Request（重新關聯請求）管理訊框。",
+      "keywords": [
+        "802.11",
+        "Reassociation Request",
+        "roaming"
+      ]
+    },
+    {
+      "id": "ET-Q1079",
+      "ref": "Q1079",
+      "type": "single",
+      "category": "Automation / SDN",
+      "question_en": "What is a functionality of the control plane in the network?",
+      "question_zh": "網路設備中「控制平面」（control plane）的功能是什麼？",
+      "options": [
+        "A. It looks up an egress interface in the forwarding information base.",
+        "B. It forwards traffic to the next hop.",
+        "C. It exchanges topology information with other routers.",
+        "D. It provides CLI access to the network device."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "The control plane runs routing protocols (such as OSPF/BGP) to exchange topology information and build the routing table.",
+      "explanation_zh": "控制平面負責運行路由協定（如 OSPF、BGP），與其他路由器交換拓撲資訊並建立路由表。",
+      "keywords": [
+        "control plane",
+        "topology information",
+        "routing protocols"
+      ]
+    },
+    {
+      "id": "ET-Q1080",
+      "ref": "Q1080",
+      "type": "single",
+      "category": "Switching / STP",
+      "image": "images/q1080.png",
+      "question_en": "Refer to the exhibit. All switches are configured with the default STP priorities. During the STP elections, which switch becomes the root bridge if all interfaces are in the same VLAN?",
+      "question_zh": "參考附圖。所有交換器皆為預設 STP 優先權（32768），若所有介面都在同一個 VLAN，哪一台交換器會被選為 Root Bridge？",
+      "options": [
+        "A. MDF-DC-1: 0d:E0:43:96:02:30",
+        "B. MDF-DC-2: 0d:0E:18:1B:05:97",
+        "C. MDF-DC-4: 0d:E0:19:A1:B3:19",
+        "D. MDF-DC-3: 0d:0E:18:2A:3C:9D"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "When STP priorities tie, the switch with the lowest MAC address becomes the root bridge. Comparing hex values: 0d:0E:18:1B:05:97 (MDF-DC-2) is the lowest.",
+      "explanation_zh": "當 STP 優先權相同時，MAC 位址最小者當選 Root Bridge。比較十六進位數值：0d:0E:18:1B:05:97（MDF-DC-2）最小。",
+      "keywords": [
+        "STP",
+        "root bridge",
+        "lowest MAC address"
+      ]
+    },
+    {
+      "id": "ET-Q1081",
+      "ref": "Q1081 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1081.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1082",
+      "ref": "Q1082",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1082.png",
+      "question_en": "What is represented by the word \"VPN11\" within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，\"VPN11\" 代表什麼？",
+      "options": [
+        "A. key",
+        "B. array",
+        "C. object",
+        "D. value"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "In JSON key-value pairs, \"VPN11\" appears to the right of the colon, making it a value.",
+      "explanation_zh": "在 JSON 鍵值對中，位於冒號右側的 \"VPN11\" 代表值（value）。",
+      "keywords": [
+        "JSON",
+        "value"
+      ]
+    },
+    {
+      "id": "ET-Q1083",
+      "ref": "Q1083",
+      "type": "single",
+      "category": "Switching / STP",
+      "question_en": "Which port type supports the spanning-tree portfast command without additional configuration?",
+      "question_zh": "哪一種連接埠類型不需額外關鍵字即可支援 spanning-tree portfast 指令？",
+      "options": [
+        "A. Layer 3 main interfaces",
+        "B. Layer 3 subinterfaces",
+        "C. trunk ports",
+        "D. access ports"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Access ports support 'spanning-tree portfast' directly. Trunk ports require the additional 'trunk' keyword ('spanning-tree portfast trunk').",
+      "explanation_zh": "Access 埠直接支援 spanning-tree portfast；Trunk 埠則必須額外加上 trunk 關鍵字（spanning-tree portfast trunk）。",
+      "keywords": [
+        "PortFast",
+        "access ports",
+        "trunk"
+      ]
+    },
+    {
+      "id": "ET-Q1084",
+      "ref": "Q1084",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1084.png",
+      "question_en": "What is represented by the word \"R29\" within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，\"R29\" 代表什麼？",
+      "options": [
+        "A. array",
+        "B. key",
+        "C. object",
+        "D. value"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "\"R29\" appears on the right side of the colon in a key-value pair, so it is a value.",
+      "explanation_zh": "\"R29\" 位於鍵值對冒號右側，因此代表值（value）。",
+      "keywords": [
+        "JSON",
+        "value"
+      ]
+    },
+    {
+      "id": "ET-Q1085",
+      "ref": "Q1085",
+      "type": "single",
+      "category": "Automation / JSON",
+      "image": "images/q1085.png",
+      "question_en": "What is represented in line 2 within this JSON schema?",
+      "question_zh": "在這個 JSON 結構中，第 2 行代表什麼？",
+      "options": [
+        "A. object",
+        "B. value",
+        "C. key",
+        "D. array"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "In JSON, a structure enclosed in curly braces { } represents an object.",
+      "explanation_zh": "在 JSON 中以大括號 { } 包住的區塊代表物件（object）。",
+      "keywords": [
+        "JSON",
+        "object"
+      ]
+    },
+    {
+      "id": "ET-Q1086",
+      "ref": "Q1086 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1086.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1087",
+      "ref": "Q1087 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1087.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1088",
+      "ref": "Q1088 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1088.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1089",
+      "ref": "Q1089 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1089.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1090",
+      "ref": "Q1090 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1090.png",
+      "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
+      "question_zh": "拖曳題 - 將左側 IPv6 位址配對到右側對應的位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1091",
+      "ref": "Q1091 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1091.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1092",
+      "ref": "Q1092 (Drag & Drop)",
+      "type": "single",
+      "category": "IPv6",
+      "image": "images/q1092.png",
+      "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
+      "question_zh": "拖曳題 - 將左側 IPv6 位址配對到右側對應的位址類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "IPv6",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1093",
+      "ref": "Q1093 (Drag & Drop)",
+      "type": "single",
+      "category": "Network Fundamentals / Cabling",
+      "image": "images/q1093.png",
+      "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
+      "options": [
+        "A. Please refer to the exhibit image for drag-and-drop matching"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
+      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
+      "keywords": [
+        "cabling",
+        "drag and drop"
+      ]
+    },
+    {
+      "id": "ET-Q1094",
+      "ref": "Q1094",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特徵？",
+      "options": [
+        "A. is used without allocation from a regional internet authority",
+        "B. is used when traffic on the subnet must traverse a site-to-site VPN to an outside organization",
+        "C. reduces the forwarding table on network routers",
+        "D. provides unlimited address ranges"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Private IPv4 addresses (RFC 1918) can be freely used internally without allocation or registration from a Regional Internet Registry (RIR).",
+      "explanation_zh": "私有 IPv4 位址（RFC 1918）不需向區域網際網路註冊機構（RIR）申請即可在內部自由使用。",
+      "keywords": [
+        "private IPv4",
+        "RFC 1918",
+        "RIR"
+      ]
+    },
+    {
+      "id": "ET-Q1095",
+      "ref": "Q1095",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1095.png",
+      "question_en": "Which interface condition is occurring in this output?",
+      "question_zh": "根據附圖的介面輸出，目前正在發生哪一種狀況？",
+      "options": [
+        "A. bad NIC",
+        "B. high throughput",
+        "C. queueing",
+        "D. broadcast storm"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation_en": "Note: ExamTopics lists C, while the community vote favors A (bad NIC, 68%) over C (32%). Check the CRC / input errors vs output queue drops in the exhibit image.",
+      "explanation_zh": "註：題庫官方標示 C，但社群投票 68% 支持 A（bad NIC）、32% 支持 C。請對照附圖確認 CRC/input errors 與 queue drops 計數。",
+      "keywords": [
+        "troubleshooting",
+        "bad NIC",
+        "queueing"
+      ]
+    },
+    {
+      "id": "ET-Q1096",
+      "ref": "Q1096",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特徵？",
+      "options": [
+        "A. is used when the ISP requires the new subnet to be advertised to the internet for web services",
+        "B. provides unlimited address ranges",
+        "C. is used when the network has multiple endpoint listeners",
+        "D. alleviates the shortage of IPv4 addresses"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation_en": "Private IPv4 addresses (RFC 1918) alleviate the global shortage of public IPv4 addresses by allowing reuse inside private networks.",
+      "explanation_zh": "私有 IPv4 位址藉由在各企業內部重複使用，緩解公有 IPv4 位址短缺的問題。",
+      "keywords": [
+        "private IPv4",
+        "shortage",
+        "RFC 1918"
+      ]
+    },
+    {
+      "id": "ET-Q1097",
+      "ref": "Q1097",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特徵？",
+      "options": [
+        "A. is used when traffic on the subnet must traverse a site-to-site VPN to an outside organization",
+        "B. allows endpoints to communicate across public network boundaries",
+        "C. is used on hosts that communicate only with other internal hosts",
+        "D. reduces network complexity"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Private IPv4 addresses are designed for internal hosts that communicate only within the local enterprise network (or via NAT to reach the Internet).",
+      "explanation_zh": "私有 IPv4 位址主要用於僅與其他內部主機通訊的內部設備（對外則需透過 NAT 轉換）。",
+      "keywords": [
+        "private IPv4",
+        "internal hosts"
+      ]
+    },
+    {
+      "id": "ET-Q1098",
+      "ref": "Q1098",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特徵？",
+      "options": [
+        "A. traverses the internet when an outbound ACL is applied",
+        "B. alleviates the shortage of IPv4 addresses",
+        "C. is used when the ISP requires the new subnet to be advertised to the internet for web services",
+        "D. enables secure connectivity over the internet"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Private IPv4 addresses help alleviate the shortage of globally unique public IPv4 addresses.",
+      "explanation_zh": "私有 IPv4 位址有助於緩解全球唯一公有 IPv4 位址不足的問題。",
+      "keywords": [
+        "private IPv4",
+        "shortage"
+      ]
+    },
+    {
+      "id": "ET-Q1099",
+      "ref": "Q1099",
+      "type": "single",
+      "category": "Network Fundamentals / Troubleshooting",
+      "image": "images/q1099.png",
+      "question_en": "Which interface condition is occurring in this output?",
+      "question_zh": "根據附圖的介面輸出，目前正在發生哪一種狀況？",
+      "options": [
+        "A. broadcast storm",
+        "B. duplex mismatch",
+        "C. high throughput",
+        "D. queueing"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation_en": "Note: ExamTopics lists D, while the community vote is 92% C (high throughput). Check the input/output bit rates and error counters in the exhibit image.",
+      "explanation_zh": "註：題庫官方標示 D，但社群投票 92% 支持 C（high throughput）。請對照附圖中的傳輸速率與錯誤計數確認。",
+      "keywords": [
+        "troubleshooting",
+        "high throughput",
+        "queueing"
+      ]
+    },
+    {
+      "id": "ET-Q1100",
+      "ref": "Q1100",
+      "type": "single",
+      "category": "IPv4 Addressing",
+      "question_en": "What is a characteristic of private IPv4 addressing?",
+      "question_zh": "私有 IPv4 位址有什麼特徵？",
+      "options": [
+        "A. is used when the ISP requires the new subnet to be advertised to the internet for web services",
+        "B. allows multiple companies to use the same addresses without conflict",
+        "C. is used on the external interface of a firewall",
+        "D. allows endpoints to communicate across public network boundaries"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation_en": "Private IPv4 addresses allow multiple separate organizations to reuse the exact same IP ranges internally without conflicting with one another.",
+      "explanation_zh": "私有 IPv4 位址允許多家不同的公司內部重複使用相同的 IP 網段而不會互相衝突。",
+      "keywords": [
+        "private IPv4",
+        "multiple companies",
+        "RFC 1918"
+      ]
+    }
+  ]
+}
