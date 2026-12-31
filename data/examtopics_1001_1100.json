@@ -715,10 +715,11 @@
         "device hardware that runs without embedded management features",
         "to automatically install or deploy a configuration or update"
       ],
-      "answer": {
+	  "answer": {
         "0": 0,
         "1": 2,
         "2": 4,
+        "3": 3,
         "4": 1
       },
       "explanation_en": "Note: The PDF's official answer image is heavily scrambled/wrong! Standard definitions:\n• agent → daemon that determines when the central authority has updates available\n• push → model in which the central server sends updates to nodes on an as-needed basis\n• agentless → easy-to-manage deployment option that may lack scalability\n• provision → to automatically install or deploy a configuration or update\n(Note: 'device hardware that runs without embedded management features' typically describes bare metal/unmanaged hardware, and 'post' is a distractor.)",
