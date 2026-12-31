@@ -8,6 +8,7 @@
       "ref": "Q1001 (Drag & Drop)",
       "type": "dragdrop",
       "category": "Automation / SDN",
+	  "image": "images/q1001.png",
       "question_en": "DRAG DROP - Drag and drop the characteristics of northbound APIs from the left onto any position on the right. Not all characteristics are used.",
       "question_zh": "拖曳題 - 將左側屬於 Northbound API（北向介面）的特性配對到右側（並非所有選項都會用到）。",
       "items": [
