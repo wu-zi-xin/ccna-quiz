@@ -36,6 +36,69 @@
       "explanation_en": "Repeat the exact same commands from SW-1 on SW-2, and from SW-3 on SW-4. Always remember to save with 'wr' or 'copy run start' before exiting the lab.",
       "explanation_zh": "SW-2 的設定與 SW-1 完全相同；SW-4 的設定與 SW-3 完全相同。做完所有設定後記得一定要存檔（wr 或 copy run start）。",
       "keywords": ["LACP", "channel-group active", "Po34", "native vlan 99", "allowed vlan"]
+    },
+	{
+      "id": "ET-Q1041",
+      "ref": "Q1041 (SIMULATION)",
+      "type": "lab",
+      "category": "Lab / EtherChannel",
+      "image": "images/q1041.png",
+      "question_en": "SIMULATION - Physical connectivity is implemented between SW1 and SW2.\n1. Configure an LACP EtherChannel and number it as 44 using Ethernet0/0 and Ethernet0/1 on both sides. The LACP mode must match on both ends.\n2. Configure the EtherChannel as a trunk link with 802.1q tags.\n3. Configure VLAN 'MONITORING' (assumed VLAN 746) as the untagged (native) VLAN of the EtherChannel.\n4. Save configurations to NVRAM.",
+      "question_zh": "實作題 (LAB) - SW1 與 SW2 設定任務：\n1. 在 e0/0 與 e0/1 建立編號 44 的 LACP EtherChannel（兩端模式需匹配，此處統一用 active）。\n2. 將該 EtherChannel 設為 802.1Q Trunk 鏈路。\n3. 將 VLAN 'MONITORING'（假設為 VLAN 746，考試時請先下 show vlan 確認實際 ID）設為該 EtherChannel 的 untagged（native）VLAN。\n4. 啟用介面並儲存設定至 NVRAM。",
+      "steps": [
+        { "prompt": "SW1>", "cmd": "en", "aliases": ["enable"], "hint": "進入 SW1 特權模式" },
+        { "prompt": "SW1#", "cmd": "conf t", "aliases": ["config t", "configure terminal"], "hint": "進入全域設定模式" },
+        { "prompt": "SW1(config)#", "cmd": "int range e0/0-1", "aliases": ["interface range eth0/0-1", "interface range e0/0-1", "int range eth0/0-1", "interface range e0/0 - 1"], "hint": "同時選取 e0/0 與 e0/1 介面" },
+        { "prompt": "SW1(config-if-range)#", "cmd": "channel-group 44 mode active", "hint": "建立編號 44 的 LACP EtherChannel（主動協商）" },
+        { "prompt": "SW1(config-if-range)#", "cmd": "int po44", "aliases": ["interface port-channel 44", "interface port44", "int port-channel 44"], "hint": "進入邏輯介面 Port-channel 44" },
+        { "prompt": "SW1(config-if)#", "cmd": "switchport trunk encapsulation dot1q", "hint": "指定 802.1Q Trunk 封裝" },
+        { "prompt": "SW1(config-if)#", "cmd": "switchport mode trunk", "hint": "將 Po44 設為 Trunk 模式" },
+        { "prompt": "SW1(config-if)#", "cmd": "switchport trunk native vlan 746", "hint": "將 MONITORING (VLAN 746) 設為 Native VLAN" },
+        { "prompt": "SW1(config-if)#", "cmd": "no shut", "aliases": ["no shutdown"], "hint": "確保 Port-channel 44 啟用" },
+        { "prompt": "SW1(config-if)#", "cmd": "end", "hint": "回到特權模式" },
+        { "prompt": "SW1#", "cmd": "wr", "aliases": ["write", "write memory", "copy run start", "copy running-config startup-config"], "hint": "儲存 SW1 設定至 NVRAM" },
+
+        { "prompt": "SW2>", "cmd": "en", "aliases": ["enable"], "hint": "進入 SW2 特權模式" },
+        { "prompt": "SW2#", "cmd": "conf t", "aliases": ["config t", "configure terminal"], "hint": "進入全域設定模式" },
+        { "prompt": "SW2(config)#", "cmd": "int range e0/0-1", "aliases": ["interface range eth0/0-1", "interface range e0/0-1", "int range eth0/0-1", "interface range e0/0 - 1"], "hint": "同時選取 e0/0 與 e0/1 介面" },
+        { "prompt": "SW2(config-if-range)#", "cmd": "channel-group 44 mode active", "hint": "建立編號 44 的 LACP EtherChannel（與 SW1 模式一致）" },
+        { "prompt": "SW2(config-if-range)#", "cmd": "int po44", "aliases": ["interface port-channel 44", "interface port44", "int port-channel 44"], "hint": "進入邏輯介面 Port-channel 44" },
+        { "prompt": "SW2(config-if)#", "cmd": "switchport trunk encapsulation dot1q", "hint": "指定 802.1Q Trunk 封裝" },
+        { "prompt": "SW2(config-if)#", "cmd": "switchport mode trunk", "hint": "將 Po44 設為 Trunk 模式" },
+        { "prompt": "SW2(config-if)#", "cmd": "switchport trunk native vlan 746", "hint": "將 MONITORING (VLAN 746) 設為 Native VLAN" },
+        { "prompt": "SW2(config-if)#", "cmd": "no shut", "aliases": ["no shutdown"], "hint": "確保 Port-channel 44 啟用" },
+        { "prompt": "SW2(config-if)#", "cmd": "end", "hint": "回到特權模式" },
+        { "prompt": "SW2#", "cmd": "wr", "aliases": ["write", "write memory", "copy run start", "copy running-config startup-config"], "hint": "儲存 SW2 設定至 NVRAM" }
+      ],
+      "explanation_en": "Configure both SW1 and SW2 identically: bundle e0/0–e0/1 into channel-group 44 using LACP mode active, then configure Port-channel 44 with 802.1Q encapsulation, trunk mode, and native VLAN 746 (assumed ID for MONITORING). Save to NVRAM.",
+      "explanation_zh": "SW1 與 SW2 設定完全相同：\n• 將 e0/0–e0/1 綁定為 channel-group 44（mode active）\n• 在 Port-channel 44 設定 dot1q 封裝、trunk 模式與 native vlan 746（假設為 MONITORING 的 VLAN ID）\n• 最後記得 no shut 並存檔（wr 或 copy run start）。\n（註：原 PDF 解答圖誤植為 naïve vlan，正確指令為 native vlan。）",
+      "keywords": ["LACP", "EtherChannel 44", "dot1q", "native vlan"]
+    },
+	{
+      "id": "ET-Q1043",
+      "ref": "Q1043 (SIMULATION)",
+      "type": "lab",
+      "category": "Lab / Static Routing",
+      "image": "images/q1043.png",
+      "question_en": "SIMULATION - Connectivity between four routers has been established.\n1. Configure static routing using host routes to establish connectivity from router R3 to the router R1 Loopback address (192.168.1.1) using the source IP of 209.165.200.230.\n2. Configure an IPv4 default route on router R2 destined for router R4 (209.165.202.130).\n3. Configure an IPv6 default route on router R2 destined for router R4 (2001:db8:abcd::2).\n4. Save configurations to NVRAM.",
+      "question_zh": "實作題 (LAB) - 四台路由器靜態路由任務：\n1. 在 R3 設定主機路由（/32）連通 R1 的 Loopback 位址 192.168.1.1（下一跳為 R2 的 209.165.200.229）。\n2. 在 R2 設定指向 R4（209.165.202.130）的 IPv4 預設路由。\n3. 在 R2 設定指向 R4（2001:db8:abcd::2）的 IPv6 預設路由。\n4. 儲存設定至 NVRAM。",
+      "steps": [
+        { "prompt": "R3>", "cmd": "en", "aliases": ["enable"], "hint": "進入 R3 特權模式" },
+        { "prompt": "R3#", "cmd": "conf t", "aliases": ["config t", "configure terminal"], "hint": "進入全域設定模式" },
+        { "prompt": "R3(config)#", "cmd": "ip route 192.168.1.1 255.255.255.255 209.165.200.229", "hint": "設定通往 R1 Loopback1 (192.168.1.1/32) 的主機路由，下一跳為 R2 (209.165.200.229)" },
+        { "prompt": "R3(config)#", "cmd": "end", "hint": "回到特權模式" },
+        { "prompt": "R3#", "cmd": "copy run start", "aliases": ["copy running-config startup-config", "copy running start", "wr", "write"], "hint": "儲存 R3 設定至 NVRAM" },
+
+        { "prompt": "R2>", "cmd": "en", "aliases": ["enable"], "hint": "進入 R2 特權模式" },
+        { "prompt": "R2#", "cmd": "conf t", "aliases": ["config t", "configure terminal"], "hint": "進入全域設定模式" },
+        { "prompt": "R2(config)#", "cmd": "ip route 0.0.0.0 0.0.0.0 209.165.202.130", "hint": "設定指向 R4 (209.165.202.130) 的 IPv4 預設路由" },
+        { "prompt": "R2(config)#", "cmd": "ipv6 route ::/0 2001:db8:abcd::2", "hint": "設定指向 R4 (2001:db8:abcd::2) 的 IPv6 預設路由" },
+        { "prompt": "R2(config)#", "cmd": "end", "hint": "回到特權模式" },
+        { "prompt": "R2#", "cmd": "copy run start", "aliases": ["copy running-config startup-config", "copy running start", "wr", "write"], "hint": "儲存 R2 設定至 NVRAM" }
+      ],
+      "explanation_en": "On R3, add a /32 host route toward R1's Loopback1 (192.168.1.1) via R2's E0/1 IP (209.165.200.229). On R2, configure both IPv4 (0.0.0.0/0) and IPv6 (::/0) default routes pointing to R4's E0/2 addresses (209.165.202.130 and 2001:db8:abcd::2). Save configurations on both routers.",
+      "explanation_zh": "設定重點：\n• R3：加入前往 R1 Loopback1（192.168.1.1/32）的主機路由，下一跳指向 R2 的 E0/1（209.165.200.229）。\n• R2：設定 IPv4 預設路由（0.0.0.0 0.0.0.0）指向 209.165.202.130，以及 IPv6 預設路由（::/0）指向 2001:db8:abcd::2。\n• 兩台完成後皆需存檔至 NVRAM。",
+      "keywords": ["host route", "/32", "IPv4 default route", "IPv6 default route"]
     }
   ]
 }

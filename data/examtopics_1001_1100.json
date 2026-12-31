@@ -3,27 +3,34 @@
   "title": "ExamTopics 200-301 (Q1001–Q1100)",
   "source": "q1000_1100.txt",
   "questions": [
-    {
+{
       "id": "ET-Q1001",
       "ref": "Q1001 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Automation / SDN",
-      "image": "images/q1001.png",
       "question_en": "DRAG DROP - Drag and drop the characteristics of northbound APIs from the left onto any position on the right. Not all characteristics are used.",
       "question_zh": "拖曳題 - 將左側屬於 Northbound API（北向介面）的特性配對到右側（並非所有選項都會用到）。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "supports automation",
+        "communicates between the SDN controller and the application plane",
+        "communicates between the SDN controller and the data plane",
+        "supports data sharing between systems",
+        "supports network virtualization protocols",
+        "supports REST-based requirements",
+        "uses OpenFlow to interface between the data and control planes"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Northbound APIs"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
-      "keywords": [
-        "northbound API",
-        "SDN",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 0,
+        "3": 0,
+        "5": 0
+      },
+      "explanation_en": "Northbound APIs communicate between the SDN controller and the application plane, support automation, data sharing between systems, and REST-based requirements. (Data-plane communication, virtualization protocols, and OpenFlow describe southbound APIs.)",
+      "explanation_zh": "Northbound API（北向介面）的特性包含：支援自動化（supports automation）、在 SDN 控制器與應用平面之間通訊、支援系統間資料共享，以及支援 REST 架構需求。（其餘三項屬於 Southbound 南向介面，留空不選。）",
+      "keywords": ["northbound API", "SDN", "REST", "automation"]
     },
     {
       "id": "ET-Q1002",
@@ -172,26 +179,36 @@
         "networking hardware"
       ]
     },
-    {
+{
       "id": "ET-Q1008",
       "ref": "Q1008 (Drag & Drop)",
-      "type": "single",
-      "category": "Automation / SDN",
-      "image": "images/q1008.png",
+      "type": "dragdrop",
+      "category": "Automation / DNA Center",
       "question_en": "DRAG DROP - Drag and drop the statements about device management from the left onto the corresponding types on the right.",
-      "question_zh": "拖曳題 - 將左側關於設備管理的敘述配對到右側對應的類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側關於設備管理的敘述配對到右側對應的管理類型。",
+      "items": [
+        "leverages Cisco Prime Infrastructure",
+        "reduces the workload for enterprise customers",
+        "requires manual configuration of complex protocols",
+        "lacks support for SDA",
+        "uses algorithms to detect security threats",
+        "uses northbound APIs"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Traditional Campus Device Management",
+        "Cisco DNA Center"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
-      "keywords": [
-        "device management",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "explanation_en": "Note: The PDF's official answer image swapped two items! Correct mapping:\n• Traditional Campus Device Management: leverages Cisco Prime Infrastructure, requires manual configuration of complex protocols, lacks support for SDA.\n• Cisco DNA Center: reduces the workload for enterprise customers, uses algorithms to detect security threats, uses northbound APIs.",
+      "explanation_zh": "註：原 PDF 官方解答圖將兩項放反了！已修正為正確對應：\n• Traditional Campus Device Management（傳統管理）：使用 Cisco Prime Infrastructure、需手動設定複雜協定、缺乏對 SDA 的支援。\n• Cisco DNA Center：減輕企業客戶工作負擔、使用演算法偵測資安威脅、使用北向 API。",
+      "keywords": ["Cisco DNA Center", "Traditional", "SDA", "Cisco Prime"]
     },
     {
       "id": "ET-Q1009",
@@ -415,26 +432,33 @@
         "playbook"
       ]
     },
-    {
+{
       "id": "ET-Q1018",
       "ref": "Q1018 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Automation / Ansible",
-      "image": "images/q1018.png",
       "question_en": "DRAG DROP - Drag and drop the Ansible features from the left to the right. Not all features are used.",
       "question_zh": "拖曳題 - 將左側屬於 Ansible 的特性配對到右側（並非所有選項都會用到）。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "executes modules via SSH by default",
+        "uses the YAML language",
+        "uses agents to manage hosts",
+        "pushes configurations to the client",
+        "requires clients to pull configurations from the server",
+        "operates without agents"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Ansible"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "Ansible",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 0,
+        "3": 0,
+        "5": 0
+      },
+      "explanation_en": "Ansible is agentless (operates without agents), uses YAML playbooks, pushes configurations to clients, and executes modules via SSH by default. (Agent-based and pull models describe Chef/Puppet.)",
+      "explanation_zh": "Ansible 的四大核心特性：預設透過 SSH 執行模組、使用 YAML 語言、採用 Push（推送）模式，以及無代理程式（agentless）。（使用 Agent 與 Pull 模式屬於 Chef/Puppet，留空不選。）",
+      "keywords": ["Ansible", "agentless", "YAML", "SSH", "push"]
     },
     {
       "id": "ET-Q1019",
@@ -485,26 +509,36 @@
         "string"
       ]
     },
-    {
+{
       "id": "ET-Q1021",
       "ref": "Q1021 (Drag & Drop)",
-      "type": "single",
-      "category": "Automation / SDN",
-      "image": "images/q1021.png",
+      "type": "dragdrop",
+      "category": "Automation / DNA Center",
       "question_en": "DRAG DROP - Drag and drop the use cases of device-management technologies from the left onto the corresponding types on the right.",
       "question_zh": "拖曳題 - 將左側設備管理技術的使用情境配對到右側對應的類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "overlay and underlay configuration",
+        "routed access deployment",
+        "STP deployment",
+        "VLAN and HSRP configuration",
+        "VXLAN and LISP configuration",
+        "configuration via console"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Cisco DNA Center",
+        "Traditional"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "device management",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "explanation_en": "Cisco DNA Center (SD-Access) uses overlay/underlay networks, routed access deployment, and VXLAN/LISP. Traditional management relies on STP, VLAN/HSRP, and CLI console configuration.",
+      "explanation_zh": "• Cisco DNA Center（SD-Access）：overlay 與 underlay 設定、routed access 部署、VXLAN 與 LISP 設定。\n• Traditional（傳統管理）：STP 部署、VLAN 與 HSRP 設定、透過 Console 進行設定。",
+      "keywords": ["Cisco DNA Center", "VXLAN", "LISP", "overlay", "underlay"]
     },
     {
       "id": "ET-Q1022",
@@ -556,26 +590,36 @@
         "single pane of glass"
       ]
     },
-    {
+{
       "id": "ET-Q1024",
       "ref": "Q1024 (Drag & Drop)",
-      "type": "single",
-      "category": "Automation / SDN",
-      "image": "images/q1024.png",
+      "type": "dragdrop",
+      "category": "Automation / DNA Center",
       "question_en": "DRAG DROP - Drag and drop the statements about device management from the left onto the corresponding device-management types on the right.",
       "question_zh": "拖曳題 - 將左側關於設備管理的敘述配對到右側對應的設備管理類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "It uses multiple tools and applications to analyze and troubleshoot different types of data.",
+        "It manages device configurations on a per-device basis.",
+        "It provides a single interface for network security and analytics.",
+        "Security is managed near the perimeter of the network with firewalls, VPNs, and IPS.",
+        "It supports CLI templates to apply a consistent configuration to multiple devices.",
+        "It uses NetFlow to analyze potential security threats and take appropriate action on that traffic."
       ],
-      "answer": [
-        0
+      "targets": [
+        "Cisco DNA Center Device Management",
+        "Traditional Device Management"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "device management",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "explanation_en": "Cisco DNA Center provides a single interface for security/analytics, CLI templates for consistent multi-device configs, and NetFlow threat analysis. Traditional management is per-device, uses multiple disconnected tools, and handles security mainly at the perimeter (firewalls/VPN/IPS).",
+      "explanation_zh": "• Cisco DNA Center：單一介面整合資安與分析、支援 CLI 範本批次套用一致設定、利用 NetFlow 分析潛在資安威脅。\n• Traditional（傳統管理）：逐台設備管理、在網路邊界（防火牆/VPN/IPS）管理資安、使用多種獨立工具分析排錯。",
+      "keywords": ["Cisco DNA Center", "CLI templates", "NetFlow", "Traditional"]
     },
     {
       "id": "ET-Q1025",
@@ -648,26 +692,37 @@
         "square brackets"
       ]
     },
-    {
+{
       "id": "ET-Q1028",
       "ref": "Q1028 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Automation / Config Mgmt",
-      "image": "images/q1028.png",
       "question_en": "DRAG DROP - Drag and drop the configuration management terms from the left onto the descriptions on the right. Not all terms are used.",
       "question_zh": "拖曳題 - 將左側組態管理術語配對到右側對應的描述（並非所有選項都會用到）。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "agent",
+        "agentless",
+        "provision",
+        "pull",
+        "push",
+        "post"
       ],
-      "answer": [
-        0
+      "targets": [
+        "daemon that determines when the central authority has updates available",
+        "model in which the central server sends updates to nodes on an as-needed basis",
+        "easy-to-manage deployment option that may lack scalability",
+        "device hardware that runs without embedded management features",
+        "to automatically install or deploy a configuration or update"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
-      "keywords": [
-        "configuration management",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 2,
+        "2": 4,
+        "4": 1
+      },
+      "explanation_en": "Note: The PDF's official answer image is heavily scrambled/wrong! Standard definitions:\n• agent → daemon that determines when the central authority has updates available\n• push → model in which the central server sends updates to nodes on an as-needed basis\n• agentless → easy-to-manage deployment option that may lack scalability\n• provision → to automatically install or deploy a configuration or update\n(Note: 'device hardware that runs without embedded management features' typically describes bare metal/unmanaged hardware, and 'post' is a distractor.)",
+      "explanation_zh": "註：原 PDF 官方解答圖幾乎全錯！已依標準定義修正：\n• agent：判斷中央伺服器是否有更新的常駐程式（daemon）\n• push：由中央伺服器視需要主動將更新推送至節點的模式\n• agentless：易於管理但大規模擴展性較受限的部署方式\n• provision：自動安裝或部署設定與更新\n（註：「post」為干擾項，第 4 項描述實務上較接近 bare metal 裸機設備。）",
+      "keywords": ["agent", "agentless", "provision", "push", "pull"]
     },
     {
       "id": "ET-Q1029",
@@ -969,29 +1024,6 @@
       ]
     },
     {
-      "id": "ET-Q1041",
-      "ref": "Q1041 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / EtherChannel",
-      "image": "images/q1041.png",
-      "question_en": "SIMULATION - Physical connectivity is implemented between SW1 and SW2.\n1. Configure an LACP EtherChannel numbered 44 between SW1 and SW2 using Ethernet0/0 and Ethernet0/1 (matching LACP mode).\n2. Configure the EtherChannel as a trunk link with 802.1q tags.\n3. Configure VLAN 'MONITORING' as the untagged (native) VLAN of the EtherChannel.",
-      "question_zh": "實作題 (LAB) - SW1 與 SW2 設定任務：\n1. 在 e0/0 與 e0/1 建立編號 44 的 LACP EtherChannel（兩端模式需匹配）。\n2. 將該 EtherChannel 設為 802.1Q Trunk。\n3. 將 VLAN 'MONITORING' 設為該 EtherChannel 的 untagged（native）VLAN。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1041 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1041 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "LACP",
-        "EtherChannel 44",
-        "native VLAN"
-      ]
-    },
-    {
       "id": "ET-Q1042",
       "ref": "Q1042",
       "type": "single",
@@ -1013,29 +1045,6 @@
         "Syslog",
         "severity level",
         "filtering"
-      ]
-    },
-    {
-      "id": "ET-Q1043",
-      "ref": "Q1043 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / Static Routing",
-      "image": "images/q1043.png",
-      "question_en": "SIMULATION - Connectivity between four routers has been established.\n1. Configure static routing using host routes from R3 to R1's Loopback address using source IP 209.165.200.230.\n2. Configure an IPv4 default route on R2 destined for R4.\n3. Configure an IPv6 default route on R2 destined for R4.",
-      "question_zh": "實作題 (LAB) - 四台路由器靜態路由任務：\n1. 使用主機路由（host route）建立 R3 到 R1 Loopback 的連線（來源 IP 209.165.200.230）。\n2. 在 R2 設定指向 R4 的 IPv4 預設路由。\n3. 在 R2 設定指向 R4 的 IPv6 預設路由。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1043 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1043 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "host route",
-        "IPv4 default route",
-        "IPv6 default route"
       ]
     },
     {
@@ -1238,30 +1247,6 @@
       ]
     },
     {
-      "id": "ET-Q1052",
-      "ref": "Q1052 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / IP Services & SSH",
-      "image": "images/q1052.png",
-      "question_en": "SIMULATION - Configure NAT, NTP, DHCP, and SSH services across R1, R2, and R3:\n1. On R2, NAT traffic from R3 to R1's Loopback using R2's E0/0 IP and a standard ACL named PUBNET.\n2. Configure R1 as NTP server (midnight May 1, 2018) and R2 as NTP client using R1's E0/2 IP.\n3. Configure R1 as DHCP server for 10.1.3.0/24 (pool NETPOOL, exclude 1-10) so R3 E0/2 gets 10.1.3.11.\n4. Configure SSH only on R3 (user netadmin / password N3t4ccess, RSA 1024) and verify from R1.",
-      "question_zh": "實作題 (LAB) - R1/R2/R3 綜合服務任務：\n1. 在 R2 使用標準具名 ACL PUBNET，將 R3 往 R1 Loopback 的流量 NAT 成 R2 e0/0 IP。\n2. R1 設為 NTP server（2018/5/1 00:00），R2 設為 NTP client 指向 R1 e0/2。\n3. R1 設為 DHCP server（pool NETPOOL、10.1.3.0/24、排除 1-10）。\n4. R3 僅允許 SSH 登入（netadmin / N3t4ccess、RSA 1024）。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1052 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1052 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "NAT",
-        "NTP",
-        "DHCP",
-        "SSH"
-      ]
-    },
-    {
       "id": "ET-Q1053",
       "ref": "Q1053",
       "type": "single",
@@ -1285,29 +1270,6 @@
         "no switchport",
         "LACP",
         "mode active"
-      ]
-    },
-    {
-      "id": "ET-Q1054",
-      "ref": "Q1054 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / VLAN & Voice",
-      "image": "images/q1054.png",
-      "question_en": "SIMULATION - Configure SW1 and SW2:\n1. Create VLAN 12 (Compute) and VLAN 34 (Telephony) where required.\n2. Configure SW2 E0/1 to use existing VLAN 'Available'.\n3. Configure the inter-switch link using access ports.\n4. Configure SW1 E0/1 with data and voice VLANs.\n5. Disable CDP on SW2 E0/1 only.",
-      "question_zh": "實作題 (LAB) - SW1 與 SW2 設定任務：\n1. 建立 VLAN 12（Compute）與 VLAN 34（Telephony）。\n2. SW2 e0/1 使用現有 VLAN Available。\n3. 交換器互連使用 access 埠。\n4. SW1 e0/1 設定 data 與 voice VLAN。\n5. 僅在 SW2 e0/1 關閉 CDP。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1054 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1054 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "VLAN",
-        "voice VLAN",
-        "CDP"
       ]
     },
     {
@@ -1382,97 +1344,6 @@
         "port-security",
         "VoIP",
         "mac-address"
-      ]
-    },
-    {
-      "id": "ET-Q1058",
-      "ref": "Q1058 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / IPv4 & IPv6 Addressing",
-      "image": "images/q1058.png",
-      "question_en": "SIMULATION - Configure IPv4 and IPv6 on R1 and R2 E0/1:\n1. Use the next usable /28 from 192.168.180.0/24 (192.168.180.0/28 is unavailable → use 192.168.180.16/28).\n2. R1 gets first usable host IP (.17); R2 gets last usable host IP (.30).\n3. Configure IPv6 /64 from 2001:0db8:acca::/48 as shown in topology and verify ping.",
-      "question_zh": "實作題 (LAB) - R1/R2 e0/1 IPv4 與 IPv6 設定任務：\n1. 從 192.168.180.0/24 取下一個可用 /28（192.168.180.16/28）。\n2. R1 設第一個可用 IP（.17），R2 設最後一個可用 IP（.30）。\n3. 設定 IPv6 /64 並驗證 ping 通。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1058 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1058 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "IPv4 /28",
-        "IPv6 /64"
-      ]
-    },
-    {
-      "id": "ET-Q1059",
-      "ref": "Q1059 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / VLAN & Trunk",
-      "image": "images/q1059.png",
-      "question_en": "SIMULATION - Configure Sw1, Sw2, and Sw3 with VLAN 202 (MARKETING) and VLAN 303 (FINANCE), assign PC access ports, and configure e0/2 and e0/3 as 802.1Q trunks permitting only the required VLANs. Do not modify VTP.",
-      "question_zh": "實作題 (LAB) - Sw1/Sw2/Sw3 設定 VLAN 202（MARKETING）與 VLAN 303（FINANCE），指派 PC 存取埠，並將 e0/2、e0/3 設為 802.1Q Trunk 僅允許必要 VLAN。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1059 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1059 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "VLAN 202",
-        "VLAN 303",
-        "802.1Q trunk"
-      ]
-    },
-    {
-      "id": "ET-Q1060",
-      "ref": "Q1060 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / Security & ACL",
-      "image": "images/q1060.png",
-      "question_en": "SIMULATION - Sw101 & Sw102 tasks:\n1. Local user 'support' / 'max2learn' (Telnet only on VTY 0-4, exec privilege).\n2. Named ACL 'ENT_ACL' on Sw101 filtering ping and Telnet from VLAN 200.\n3. Port security on Sw102 e0/0: max 4 dynamic MACs, violation restrict/protect (drop without notification).",
-      "question_zh": "實作題 (LAB) - Sw101 與 Sw102 安全設定任務：\n1. 建立本地帳號 support / max2learn（VTY 0-4 僅允許 Telnet）。\n2. 建立具名 ACL ENT_ACL 過濾 VLAN 200 的 ping 與 Telnet。\n3. Sw102 e0/0 設定 Port Security（最多 4 個動態 MAC、丟棄且不發通知 = protect）。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1060 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1060 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "Named ACL",
-        "port-security",
-        "protect"
-      ]
-    },
-    {
-      "id": "ET-Q1061",
-      "ref": "Q1061 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / Security & DHCP Snooping",
-      "image": "images/q1061.png",
-      "question_en": "SIMULATION - Gw1 & Sw1 tasks:\n1. Local user 'wheel' / 'lock3path' using scrypt, Telnet only on VTY 0-4.\n2. Named ACL 'CORP_ACL' on Gw1 allowing BOOTP and HTTPS from VLAN 10, denying & logging all else.\n3. Sw1: Enable DHCP Snooping on VLAN 10, disable Option-82, enable MAC verification, trust uplink interfaces.",
-      "question_zh": "實作題 (LAB) - Gw1 與 Sw1 安全任務：\n1. 建立本地帳號 wheel（scrypt 加密、VTY 0-4 僅 Telnet）。\n2. Gw1 建立具名 ACL CORP_ACL（允許 BOOTP 與 HTTPS，其餘拒絕並記錄）。\n3. Sw1 啟用 VLAN 10 DHCP Snooping、停用 Option-82、啟用 MAC 驗證並設定信任埠。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1061 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1061 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "scrypt",
-        "CORP_ACL",
-        "DHCP snooping"
       ]
     },
     {
@@ -1717,28 +1588,6 @@
       ]
     },
     {
-      "id": "ET-Q1072",
-      "ref": "Q1072 (SIMULATION)",
-      "type": "single",
-      "category": "Lab / Static Routing",
-      "image": "images/q1072.png",
-      "question_en": "SIMULATION - Configure static routing between Internet subnet 172.20.20.128/25 and SW1 LAN 192.168.0.0/24:\n1. R2 reachability to SW1 LAN.\n2. R1 default route to Internet.\n3. Single static route on R2 to Internet (no default route allowed).\n4. R1 static route to SW1 LAN (primary E0/1, floating backup E0/2 with minimal AD).",
-      "question_zh": "實作題 (LAB) - R1/R2 靜態與浮動靜態路由任務：\n1. R2 設定通往 SW1 LAN（192.168.0.0/24）的路由。\n2. R1 設定通往 Internet 的預設路由。\n3. R2 設定單一靜態路由通往 172.20.20.128/25（不可用預設路由）。\n4. R1 通往 SW1 LAN 主路徑走 e0/1、浮動備援走 e0/2（使用最小可用 AD = 2）。",
-      "options": [
-        "A. Placeholder - Please provide topology/answer screenshots to convert into interactive CLI Lab"
-      ],
-      "answer": [
-        0
-      ],
-      "explanation_en": "Placeholder for Q1072 SIMULATION Lab. Send screenshots of the topology and answer key to convert this item into an interactive step-by-step CLI lab.",
-      "explanation_zh": "此為 Q1072 實作題佔位標記。等你截圖貼上拓撲與解答後，再幫你轉成可逐步輸入指令驗證的互動式 Lab。",
-      "keywords": [
-        "SIMULATION",
-        "static route",
-        "floating static route"
-      ]
-    },
-    {
       "id": "ET-Q1073",
       "ref": "Q1073",
       "type": "single",
@@ -1935,26 +1784,32 @@
         "lowest MAC address"
       ]
     },
-    {
+{
       "id": "ET-Q1081",
       "ref": "Q1081 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1081.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型（copper / single-mode fiber）。",
+      "items": [
+        "contains a single solid conductor",
+        "is typically used for DWDM optical systems spanning long distances",
+        "eliminates distortion from overlapping light pulses",
+        "is affected by electrical and magnetic interference"
       ],
-      "answer": [
-        0
+      "targets": [
+        "copper",
+        "single-mode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Copper contains a single solid conductor (e.g. coaxial/copper core) and is affected by EMI/RFI. Single-mode fiber eliminates modal dispersion (overlapping light pulses) and is used for long-distance DWDM optical systems.",
+      "explanation_zh": "• copper（銅纜）：包含單一實心導體、易受電磁干擾（EMI）。\n• single-mode fiber（單模光纖）：用於長距離 DWDM 光學系統、消除光脈衝重疊失真（模態色散）。",
+      "keywords": ["copper", "single-mode fiber", "DWDM", "EMI"]
     },
     {
       "id": "ET-Q1082",
@@ -2052,173 +1907,225 @@
         "object"
       ]
     },
-    {
+{
       "id": "ET-Q1086",
       "ref": "Q1086 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1086.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型（copper / single-mode fiber）。",
+      "items": [
+        "contains a single solid conductor",
+        "is typically used for DWDM optical systems spanning long distances",
+        "uses a single wavelength of light",
+        "transmits data in the form of electronic signals"
       ],
-      "answer": [
-        0
+      "targets": [
+        "copper",
+        "single-mode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Copper transmits electronic signals and contains a single solid conductor. Single-mode fiber uses a single wavelength/mode of light and is typically used for long-distance DWDM optical systems.",
+      "explanation_zh": "• copper（銅纜）：包含單一實心導體、以電子訊號傳輸資料。\n• single-mode fiber（單模光纖）：用於長距離 DWDM 光學系統、使用單一波長光訊號。",
+      "keywords": ["copper", "single-mode fiber", "single wavelength"]
     },
-    {
+{
       "id": "ET-Q1087",
       "ref": "Q1087 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1087.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型（copper / multimode fiber）。",
+      "items": [
+        "is typically used in small office applications",
+        "is typically used for internal datacenter connectivity",
+        "has increased attenuation over long distances",
+        "is comprised of shielded and unshielded twisted pairs"
       ],
-      "answer": [
-        0
+      "targets": [
+        "copper",
+        "multimode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Copper (STP/UTP twisted pairs) is typically used in small office applications. Multimode fiber is used for internal datacenter connectivity and suffers increased attenuation/dispersion over long distances.",
+      "explanation_zh": "• copper（銅纜）：常用於小型辦公室環境、由屏蔽（STP）與非屏蔽（UTP）雙絞線組成。\n• multimode fiber（多模光纖）：常用於資料中心內部互連、長距離衰減與色散較高。",
+      "keywords": ["copper", "multimode fiber", "STP", "UTP"]
     },
-    {
+{
       "id": "ET-Q1088",
       "ref": "Q1088 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1088.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型（single-mode fiber / copper）。",
+      "items": [
+        "is ideal longer distances with little loss of integrity",
+        "is not easily broken",
+        "contains a single solid conductor",
+        "has minimal light reflection as it travels down the core"
       ],
-      "answer": [
-        0
+      "targets": [
+        "single-mode fiber",
+        "copper"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Single-mode fiber is ideal for longer distances with minimal signal loss and minimal light reflection in the core. Copper is not easily broken and contains a single solid conductor.",
+      "explanation_zh": "• single-mode fiber（單模光纖）：適合長距離傳輸且訊號損耗極低、光在纖芯中反射極少。\n• copper（銅纜）：不易折斷、包含單一實心導體。",
+      "keywords": ["single-mode fiber", "copper", "long distance"]
     },
-    {
+{
       "id": "ET-Q1089",
       "ref": "Q1089 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1089.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的光纖類型（single-mode fiber / multimode fiber）。",
+      "items": [
+        "uses a single wavelength on light",
+        "becomes distorted at longer lengths",
+        "transmits data up to 100 Gbits which degrades over distance",
+        "has minimal light reflection as it travels down the core"
       ],
-      "answer": [
-        0
+      "targets": [
+        "single-mode fiber",
+        "multimode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Single-mode fiber uses a single wavelength of light (laser) and has minimal light reflection inside the core. Multimode fiber becomes distorted at longer lengths due to modal dispersion and supports high speeds (up to 100 Gbps) over shorter distances before degrading.",
+      "explanation_zh": "• single-mode fiber（單模光纖）：使用單一波長光訊號、光在纖芯內反射極少。\n• multimode fiber（多模光纖）：長距離容易失真（模態色散）、最高可傳 100 Gbps 但隨距離增加訊號會衰減。",
+      "keywords": ["single-mode fiber", "multimode fiber", "modal dispersion"]
     },
-    {
+{
       "id": "ET-Q1090",
       "ref": "Q1090 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1090.png",
       "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
-      "question_zh": "拖曳題 - 將左側 IPv6 位址配對到右側對應的位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
+      "items": [
+        "ff00:c279:edd5:99c4:b0de:fc11:4b12:12",
+        "fe80:e6ab:b5f9:c358:ea58:0029:b4db:7",
+        "fc00:1664:bc95:3c7a:c300:c468:3969:3",
+        "2000:2eb8:3e5f:376c:da66:bf1d:d36a:1"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Global Unicast",
+        "Unique Local",
+        "Link-Local Unicast",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "IPv6 prefixes:\n• 2000::/3 (2000:...) → Global Unicast\n• FC00::/7 (fc00:...) → Unique Local\n• FE80::/10 (fe80:...) → Link-Local Unicast\n• FF00::/8 (ff00:...) → Multicast",
+      "explanation_zh": "IPv6 前綴對應：\n• 2000:...（2000::/3）→ Global Unicast（全球單播）\n• fc00:...（FC00::/7）→ Unique Local（唯一區域位址）\n• fe80:...（FE80::/10）→ Link-Local Unicast（鏈路本地位址）\n• ff00:...（FF00::/8）→ Multicast（多播）",
+      "keywords": ["IPv6", "Global Unicast", "Unique Local", "Link-Local", "Multicast"]
     },
-    {
+{
       "id": "ET-Q1091",
       "ref": "Q1091 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1091.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型（single-mode fiber / copper）。",
+      "items": [
+        "uses a single wavelength of light",
+        "is comprised of shielded and unshielded twisted pairs",
+        "contains a conductor, bedding, and sheathing",
+        "has a core diameter of 9 microns"
       ],
-      "answer": [
-        0
+      "targets": [
+        "single-mode fiber",
+        "copper"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Single-mode fiber uses a single wavelength of light and has a 9-micron core diameter. Copper cabling consists of shielded/unshielded twisted pairs (STP/UTP) and contains a conductor, bedding, and sheathing.",
+      "explanation_zh": "• single-mode fiber（單模光纖）：使用單一波長光訊號、纖芯直徑為 9 微米（9 microns）。\n• copper（銅纜）：由屏蔽/非屏蔽雙絞線（STP/UTP）組成、包含導體、襯墊與外被。",
+      "keywords": ["single-mode fiber", "9 microns", "copper", "STP", "UTP"]
     },
-    {
+{
       "id": "ET-Q1092",
       "ref": "Q1092 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1092.png",
       "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
-      "question_zh": "拖曳題 - 將左側 IPv6 位址配對到右側對應的位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
+      "items": [
+        "ff00:a648:6ad8:4591:80a2:75db:4b5f:12",
+        "fe80:9885:e8c7:6f41:ac11:b954:cc04:7",
+        "fc00:6fd1:6158:034c:6144:eafe:8da6:3",
+        "2000:fda9:65b0:e8c0:1d84:6369:2daa:1"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Global Unicast",
+        "Unique Local",
+        "Link-Local Unicast",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "IPv6 prefixes:\n• 2000::/3 (2000:...) → Global Unicast\n• FC00::/7 (fc00:...) → Unique Local\n• FE80::/10 (fe80:...) → Link-Local Unicast\n• FF00::/8 (ff00:...) → Multicast",
+      "explanation_zh": "IPv6 前綴對應：\n• 2000:...（2000::/3）→ Global Unicast（全球單播）\n• fc00:...（FC00::/7）→ Unique Local（唯一區域位址）\n• fe80:...（FE80::/10）→ Link-Local Unicast（鏈路本地位址）\n• ff00:...（FF00::/8）→ Multicast（多播）",
+      "keywords": ["IPv6", "Global Unicast", "Unique Local", "Link-Local", "Multicast"]
     },
-    {
+{
       "id": "ET-Q1093",
       "ref": "Q1093 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1093.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的光纖類型（single-mode fiber / multimode fiber）。",
+      "items": [
+        "is ideal over longer distances with little loss of integrity",
+        "uses a single wavelength on light",
+        "has a core diameter of either 62.5 or 50 microns",
+        "is typically used for DWDM optical systems spanning long distances"
       ],
-      "answer": [
-        0
+      "targets": [
+        "single-mode fiber",
+        "multimode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 1
+      },
+      "explanation_en": "Per the exhibit's 2-2 split, DWDM is placed under multimode fiber. However, in real-world networking, long-distance DWDM optical systems actually use single-mode fiber (SMF), while multimode fiber (MMF) is defined by its 50 or 62.5 micron core diameter.",
+      "explanation_zh": "依題庫官方解答圖的 2-2 配對，DWDM 被放進 multimode fiber；但**實務與標準觀念上**：長距離 DWDM 光學系統是屬於 **single-mode fiber（單模光纖）**，只有 50 或 62.5 微米纖芯直徑才屬於 multimode fiber（多模光纖）。",
+      "keywords": ["single-mode fiber", "multimode fiber", "62.5 or 50 microns", "DWDM"]
     },
     {
       "id": "ET-Q1094",
