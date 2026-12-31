@@ -3,68 +3,88 @@
   "title": "ExamTopics 200-301 (Q1101–Q1200)",
   "source": "q1101_1200.txt",
   "questions": [
-    {
+{
       "id": "ET-Q1101",
       "ref": "Q1101 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1101.png",
       "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
       "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "ff00:0a7c:cf36:cd7c:6dad:44fa:c11c:12",
+        "fe80:27bb:1ef9:6b3d:b347:686f:f3b7:7",
+        "fc00:9e81:2346:4929:7fec:34e9:7b8c:3",
+        "2000:0962:6dee:8c78:93b8:c429:c78d:1"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Global Unicast",
+        "Unique Local",
+        "Link-Local Unicast",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "IPv6 prefixes:\n• 2000::/3 (2000:...) → Global Unicast\n• FC00::/7 (fc00:...) → Unique Local\n• FE80::/10 (fe80:...) → Link-Local Unicast\n• FF00::/8 (ff00:...) → Multicast",
+      "explanation_zh": "IPv6 前綴對應：\n• 2000:...（2000::/3）→ Global Unicast（全球單播）\n• fc00:...（FC00::/7）→ Unique Local（唯一區域位址）\n• fe80:...（FE80::/10）→ Link-Local Unicast（鏈路本地位址）\n• ff00:...（FF00::/8）→ Multicast（多播）",
+      "keywords": ["IPv6", "Global Unicast", "Unique Local", "Link-Local", "Multicast"]
     },
-    {
+{
       "id": "ET-Q1102",
       "ref": "Q1102 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1102.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
-      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型（Unique Local / Multicast）。",
+      "items": [
+        "may be used by multiple organizations at the same time",
+        "sends packets to a group address rather than a single address",
+        "provides one-to-many communications",
+        "allows sites to be combined without address conflicts"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Unique Local",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Unique Local addresses (FC00::/7) can be used simultaneously by multiple organizations and use a pseudo-random global ID so sites can merge without conflicts. Multicast sends packets to a group address for one-to-many communication.",
+      "explanation_zh": "• Unique Local（唯一區域位址）：可同時被多個組織使用、合併站點時不易發生位址衝突。\n• Multicast（多播）：將封包傳送至群組位址而非單一位址、提供一對多通訊。",
+      "keywords": ["IPv6", "Unique Local", "Multicast"]
     },
-    {
+{
       "id": "ET-Q1103",
       "ref": "Q1103 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1103.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
-      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型（Unique Local / Link-Local Address）。",
+      "items": [
+        "may be used by multiple organizations at the same time",
+        "attached to a single subnet",
+        "required on all IPv6 devices",
+        "is a counterpart of private IPv4 address"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Unique Local",
+        "Link-Local Address"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Unique Local addresses are the IPv6 counterpart to private IPv4 addresses and can be used by multiple organizations simultaneously. Link-Local addresses (FE80::/10) are restricted to a single subnet/link and are required on all IPv6-enabled interfaces.",
+      "explanation_zh": "• Unique Local（唯一區域位址）：可同時被多個組織使用、相當於私有 IPv4 位址。\n• Link-Local（鏈路本地位址）：僅限單一子網路/鏈路使用、所有 IPv6 設備皆必備。",
+      "keywords": ["IPv6", "Unique Local", "Link-Local"]
     },
     {
       "id": "ET-Q1104",
@@ -257,26 +277,37 @@
         "VLAN"
       ]
     },
-    {
+{
       "id": "ET-Q1112",
       "ref": "Q1112 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Security / DHCP Snooping",
-      "image": "images/q1112.png",
       "question_en": "DRAG DROP - Drag and drop the DHCP snooping terms from the left onto the descriptions on the right.",
       "question_zh": "拖曳題 - 將左側的 DHCP Snooping 術語配對到右側對應的描述。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "DHCP server",
+        "snooping binding database",
+        "spurious DHCP server",
+        "trusted",
+        "untrusted"
       ],
-      "answer": [
-        0
+      "targets": [
+        "list of hosts on the network that are unknown to the administrative domain",
+        "network component that propagates IP addresses to hosts on the network",
+        "internal device under the control of the network administrator",
+        "unknown DHCP server within an administrative domain",
+        "default state of all interfaces"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "DHCP snooping",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 3,
+        "3": 2,
+        "4": 4
+      },
+      "explanation_en": "• snooping binding database → list of hosts tracked by DHCP snooping\n• DHCP server → component that propagates IP addresses to hosts\n• trusted → internal device under the control of the network administrator\n• spurious DHCP server → unknown/rogue DHCP server\n• untrusted → default state of all interfaces when DHCP snooping is enabled",
+      "explanation_zh": "• snooping binding database：記錄未知/已配發主機資訊的綁定資料庫\n• DHCP server：發派 IP 位址給主機的網路元件\n• trusted：受網路管理員控制的內部設備埠\n• spurious DHCP server：網域內未知的偽冒 DHCP 伺服器\n• untrusted：啟用 DHCP Snooping 後所有介面的預設狀態",
+      "keywords": ["DHCP snooping", "trusted", "untrusted", "binding database"]
     },
     {
       "id": "ET-Q1113",
@@ -302,47 +333,59 @@
         "RFC 1918"
       ]
     },
-    {
+{
       "id": "ET-Q1114",
       "ref": "Q1114 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1114.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
-      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型（Unique Local / Multicast）。",
+      "items": [
+        "is a counterpart of private IPv4 addresses",
+        "sends packets to a group address rather than a single address",
+        "has a unicast source sent to a group",
+        "allows sites to be combined without address conflicts"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Unique Local",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "explanation_en": "Unique Local addresses act like private IPv4 addresses and allow sites to merge without conflicts. Multicast sends packets from a unicast source to a group destination address.",
+      "explanation_zh": "• Unique Local：相當於私有 IPv4 位址、合併站點時不易發生位址衝突。\n• Multicast：將封包傳送至群組位址、由單播來源發送至群組。",
+      "keywords": ["IPv6", "Unique Local", "Multicast"]
     },
-    {
+{
       "id": "ET-Q1115",
       "ref": "Q1115 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1115.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側光纖特性配對到右側對應的類型（multimode fiber / single-mode fiber）。",
+      "items": [
+        "uses a single wavelength on light",
+        "becomes distorted at longer lengths",
+        "is typically used for internal datacenter connectivity",
+        "has minimal light reflection as it travels down the core"
       ],
-      "answer": [
-        0
+      "targets": [
+        "multimode fiber",
+        "single-mode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Multimode fiber is typically used for internal datacenter connectivity and suffers modal distortion over longer lengths. Single-mode fiber uses a single wavelength of light with minimal reflection inside the core.",
+      "explanation_zh": "• multimode fiber（多模光纖）：常用於資料中心內部互連、長距離容易失真。\n• single-mode fiber（單模光纖）：使用單一波長光訊號、光在纖芯內反射極少。",
+      "keywords": ["multimode fiber", "single-mode fiber"]
     },
     {
       "id": "ET-Q1116",
@@ -416,26 +459,34 @@
         "broadcast"
       ]
     },
-    {
+{
       "id": "ET-Q1119",
       "ref": "Q1119 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1119.png",
       "question_en": "DRAG DROP - Drag and drop the IPv6 address from the left onto the type on the right.",
       "question_zh": "拖曳題 - 將左側的 IPv6 位址配對到右側對應的位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "items": [
+        "2000:87aa:84ab:fdd9:5ac3:41a5:ef72:1",
+        "fc00:c51f:922d:0c12:9c54:7644:28f5:3",
+        "fe80:ccc7:17f1:5d15:f611:5cea:ef92:7",
+        "ff00:520a:3e47:de13:fe6f:476e:5325:12"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Global Unicast",
+        "Link-Local Unicast",
+        "Multicast",
+        "Unique Local"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 2
+      },
+      "explanation_en": "IPv6 prefixes:\n• 2000::/3 (2000:...) → Global Unicast\n• FE80::/10 (fe80:...) → Link-Local Unicast\n• FF00::/8 (ff00:...) → Multicast\n• FC00::/7 (fc00:...) → Unique Local",
+      "explanation_zh": "IPv6 前綴對應：\n• 2000:...（2000::/3）→ Global Unicast\n• fe80:...（FE80::/10）→ Link-Local Unicast\n• ff00:...（FF00::/8）→ Multicast\n• fc00:...（FC00::/7）→ Unique Local",
+      "keywords": ["IPv6", "Global Unicast", "Link-Local", "Multicast", "Unique Local"]
     },
     {
       "id": "ET-Q1120",
@@ -561,26 +612,32 @@
         "troubleshooting"
       ]
     },
-    {
+{
       "id": "ET-Q1125",
       "ref": "Q1125 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Network Fundamentals / Cabling",
-      "image": "images/q1125.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the cable type on the right.",
-      "question_zh": "拖曳題 - 將左側線材特性配對到右側對應的線材類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側光纖特性配對到右側對應的類型（multimode fiber / single-mode fiber）。",
+      "items": [
+        "uses multiple wavelengths of light",
+        "has a core diameter of 9 microns",
+        "has increased attenuation over long distances",
+        "uses a single wavelength of light"
       ],
-      "answer": [
-        0
+      "targets": [
+        "multimode fiber",
+        "single-mode fiber"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "cabling",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Multimode fiber uses multiple wavelengths/modes of light and has higher attenuation over long distances. Single-mode fiber has a 9-micron core diameter and uses a single wavelength of light.",
+      "explanation_zh": "• multimode fiber（多模光纖）：使用多波長光訊號、長距離衰減較大。\n• single-mode fiber（單模光纖）：纖芯直徑為 9 微米、使用單一波長光訊號。",
+      "keywords": ["multimode fiber", "single-mode fiber", "9 microns"]
     },
     {
       "id": "ET-Q1126",
@@ -606,26 +663,32 @@
         "known destination"
       ]
     },
-    {
+{
       "id": "ET-Q1127",
       "ref": "Q1127 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1127.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
-      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型（Anycast / Multicast）。",
+      "items": [
+        "is assigned to multiple devices on the same network simultaneously",
+        "cannot be used as a source address",
+        "is routed to the nearest interface that has the address",
+        "provides one-to-many communications"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Anycast",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。若需改成網頁點擊配對模式，可貼圖上來補齊。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Anycast is routed to the nearest interface sharing the address and cannot be used as a source address. Multicast is assigned to multiple devices simultaneously and provides one-to-many communications.",
+      "explanation_zh": "• Anycast（任播）：路由至擁有該位址的最近介面、不可作為來源位址。\n• Multicast（多播）：同時指派給同一網路中的多個設備、提供一對多通訊。",
+      "keywords": ["IPv6", "Anycast", "Multicast"]
     },
     {
       "id": "ET-Q1128",
@@ -674,26 +737,34 @@
         "key"
       ]
     },
-    {
+{
       "id": "ET-Q1130",
       "ref": "Q1130 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "Security / AAA",
-      "image": "images/q1130.png",
       "question_en": "DRAG DROP - Drag and drop the statements about AAA services from the left to the corresponding AAA services on the right. Not all options are used.",
-      "question_zh": "拖曳題 - 將左側關於 AAA 服務的敘述配對到右側對應的 AAA 服務（並非所有選項都會用到）。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側關於 AAA 服務的敘述配對到右側對應的服務（並非所有選項都會用到）。",
+      "items": [
+        "It grants access to network assets, such as FTP servers.",
+        "It restricts the CLI commands that a user is able to perform.",
+        "It performs user validation via TACACS+.",
+        "It records the duration of each connection.",
+        "It supports User Access Reporting.",
+        "It verifies \"who you are\"."
       ],
-      "answer": [
-        0
+      "targets": [
+        "Accounting",
+        "Authorization"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "AAA",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 1,
+        "1": 1,
+        "3": 0,
+        "4": 0
+      },
+      "explanation_en": "AAA breakdown:\n• Accounting: records connection duration, supports User Access Reporting.\n• Authorization: grants access to network assets (e.g., FTP servers), restricts CLI commands.\n(User validation via TACACS+ and verifying 'who you are' describe Authentication, left unused.)",
+      "explanation_zh": "• Accounting（稽核/記帳）：記錄每次連線的持續時間、支援使用者存取報表。\n• Authorization（授權）：授予存取網路資源（如 FTP）的權限、限制使用者可執行的 CLI 指令。\n（透過 TACACS+ 驗證與確認「你是誰」屬於 Authentication 驗證，留空不選。）",
+      "keywords": ["AAA", "Accounting", "Authorization", "Authentication"]
     },
     {
       "id": "ET-Q1131",
