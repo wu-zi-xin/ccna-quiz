@@ -2241,26 +2241,32 @@
         "troubleshooting"
       ]
     },
-    {
+{
       "id": "ET-Q1190",
       "ref": "Q1190 (Drag & Drop)",
-      "type": "single",
+      "type": "dragdrop",
       "category": "IPv6",
-      "image": "images/q1190.png",
       "question_en": "DRAG DROP - Drag and drop the characteristic from the left onto the IPv6 address type on the right.",
-      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型。",
-      "options": [
-        "A. Please refer to the exhibit image for drag-and-drop matching"
+      "question_zh": "拖曳題 - 將左側的特性配對到右側對應的 IPv6 位址類型（Unique Local / Multicast）。",
+      "items": [
+        "may be used by multiple organizations at the same time",
+        "cannot be used as a source address",
+        "allows sites to be combined without address conflicts",
+        "has a unicast source sent to a group"
       ],
-      "answer": [
-        0
+      "targets": [
+        "Unique Local",
+        "Multicast"
       ],
-      "explanation_en": "This drag-and-drop question stores its options inside the PDF image. Please refer directly to the exhibit image.",
-      "explanation_zh": "這題的拖曳選項位於 PDF 圖片內，請直接參考上方附圖。",
-      "keywords": [
-        "IPv6",
-        "drag and drop"
-      ]
+      "answer": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      "explanation_en": "Unique Local addresses (FC00::/7) can be used by multiple organizations simultaneously and allow sites to be combined without address conflicts. Multicast uses a unicast source sent to a group address and cannot be used as a source IPv6 address.",
+      "explanation_zh": "• Unique Local（唯一區域位址）：可同時被多個組織使用、合併站點時不易發生位址衝突。\n• Multicast（多播）：不可作為來源 IPv6 位址、由單播來源發送至群組位址。",
+      "keywords": ["IPv6", "Unique Local", "Multicast"]
     },
     {
       "id": "ET-Q1191",
