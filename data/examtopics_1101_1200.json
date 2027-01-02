@@ -1162,14 +1162,14 @@
         "priority queue",
         "shaping"
       ],
-      "answer": {
-        "0": 2,
+	 "answer": {
+        "0": 3,
         "1": 0,
         "2": 1,
-        "3": 3
+        "3": 2
       },
-      "explanation_en": "Per the exhibit's answer mapping:\n• standard Web browsing traffic → best effort\n• video traffic → policing\n• database synchronization traffic → priority queue\n• VoIP traffic → shaping",
-      "explanation_zh": "依題庫官方解答圖配對：\n• standard Web browsing traffic → best effort（盡力而為）\n• video traffic → policing（流量管制）\n• database synchronization traffic → priority queue（優先佇列）\n• VoIP traffic → shaping（流量整形）",
+      "explanation_en": "Note: The PDF's official answer image mistakenly mapped VoIP to shaping and database sync to priority queue! Correct Cisco QoS mapping:\n• standard Web browsing traffic → best effort\n• VoIP traffic → priority queue (low latency/jitter sensitive)\n• video traffic → policing\n• database synchronization traffic → shaping (buffers bursts to avoid packet loss/retransmissions)",
+      "explanation_zh": "註：原 PDF 官方解答圖配對錯誤（誤將 VoIP 放到會造成延遲的 shaping，且將資料庫同步放到 priority queue）！正確的 Cisco QoS 觀念為：\n• standard Web browsing traffic → best effort（盡力而為）\n• VoIP traffic → priority queue（優先佇列，避免延遲與抖動）\n• video traffic → policing（流量管制，超額直接丟棄或重標記）\n• database synchronization traffic → shaping（流量整形，用 Buffer 平滑突發流量以免掉包重傳）",
       "keywords": ["QoS", "best effort", "policing", "priority queue", "shaping"]
     },
     {
