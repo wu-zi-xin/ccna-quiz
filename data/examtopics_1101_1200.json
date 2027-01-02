@@ -258,7 +258,7 @@
       "ref": "Q1111",
       "type": "single",
       "category": "Switching / VLAN & Trunk",
-      "image": "images/q1111.png",
+      "image": "images/q1111.jpeg",
       "question_en": "Refer to the exhibit. SW2 is replaced because of a hardware failure. A network engineer starts to configure SW2 by copying the fa0/1 interface configuration from SW1. Which command must be configured on the fa0/1 interface of SW2 to enable PC1 to connect to PC2?",
       "question_zh": "參考附圖。更換故障的 SW2 後，工程師將 SW1 的 Fa0/1 設定複製到 SW2。還必須在 SW2 的 Fa0/1 上輸入哪一個指令，才能讓 PC1 連通 PC2？",
       "options": [
